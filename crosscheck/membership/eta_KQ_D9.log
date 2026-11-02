@@ -1,0 +1,32 @@
+Magma V2.25-7     Sun Nov  1 2026 09:15:03 on ottawa   [Seed = 1590918595]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "eta_KQ_D9.m"
+KNOWN KQ_D9 rank_R=6 dim_omega=1 (2.0E-2s)
+KETA KQ_D9 [
+-1,
+-1,
+-v^2,
+-1/v^2
+] (file: [
+1,
+1,
+1,
+1
+])
+KATOMS KQ_D9 [
+[ 0, 0, 1, 1 ],
+[ 0, 0, 2, 2 ],
+[ 0, 2, 1, 1 ],
+[ 1, 1, 0, 0 ],
+[ 1, 1, 1, 1 ],
+[ 1, 3, 0, 0 ],
+[ 2, 0, 1, 1 ],
+[ 2, 2, 0, 0 ],
+[ 3, 1, 0, 0 ]
+]
+KSUPP KQ_D9 [
+[ 1, 1, 1, 1 ]
+]
+
+Total time: 1.300 seconds, Total memory usage: 32.09MB

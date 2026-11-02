@@ -1,0 +1,17 @@
+sigma conditions (generic q): {(q12*q24^2-q23), (q12*q23^2-q24), (q12^2*q23*q24-1)*(-1)}
+on the branch Q = {1/u, v, 1/v, u, u, v}: {0, 0, 0}
+ -- setting random seed to 7
+branch point u = 1, v = 7/4, t = {2, -17/11, -3}
+  A3 Hilbert function 0..6: {1, 3, 6, 10, 15, 21, 28}  (polynomial ring in 3 vars: 1,3,6,10,15,21,28)
+  D7 Hilbert function 0..5: {1, 4, 10, 20, 35, 56}  (4 vars: 1,4,10,20,35,56)
+branch point u = -16/5, v = 23/4, t = {15/13, -7/4, 29/7}
+  A3 Hilbert function 0..6: {1, 3, 6, 10, 15, 21, 28}  (polynomial ring in 3 vars: 1,3,6,10,15,21,28)
+  D7 Hilbert function 0..5: {1, 4, 10, 20, 35, 56}  (4 vars: 1,4,10,20,35,56)
+A3 at random (q13, q14, q34) = {-23/12, -9/4, -6}: HF 0..5 {1, 3, 6, 9, 9, 0}
+A3 at random (q13, q14, q34) = {-25/2, 20/7, -4/5}: HF 0..5 {1, 3, 6, 9, 9, 0}
+A3 with q13 q14 = 1, q34 random: HF 0..5 {1, 3, 6, 9, 9, 5}
+A3 with q34 = q13, q14 random:   HF 0..5 {1, 3, 6, 9, 9, 5}
+point scheme of A3 on the branch: det M = -v*t3*y1^3+v^2*t2*y3^3+(v*t1*t2*t3-v^3+1)*y1*y3*y4-v*t1*y4^3
+  at (u, v, t1, t2, t3) = {14/11, -11/10, 26/7, -25/7, -11/13}: cubic singular locus empty? true
+  at (u, v, t1, t2, t3) = {11, 8/7, -2, 22/13, -25/9}: cubic singular locus empty? true
+  at (u, v, t1, t2, t3) = {25/9, -9/4, 25/12, 25/13, 3/4}: cubic singular locus empty? true

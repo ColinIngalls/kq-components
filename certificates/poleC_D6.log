@@ -1,0 +1,14 @@
+==== coset +v (b0025): Q = {v, u, 1/u, 1/(u*v^2), u, v}
+flatness ideal in Q[C,u,v] (t, s, u, v != 0 saturated): {C*u^3*v^3-C*u*v^2-u^2*v-1}
+naive pair (C = 0) flat exactly on: {u^2*v+1}
+  live condition for gamma1 = (-1,-1,1,1) (x3x4 in r12): {v-1}
+  live condition for w = (1,-1,-1,1) (x1x4 in r23): {u^2*v-1}
+  live condition for g = (-1,-1,0,2) (x4^2 in r12): {}
+  live condition for d = (2,0,-1,-1) (x1^2 in r34): {}
+==== coset -v (b0026): Q = {-v, u, 1/u, 1/(u*v^2), u, v}
+flatness ideal in Q[C,u,v] (t, s, u, v != 0 saturated): {C*u*v^2+1}
+naive pair (C = 0) flat exactly on: {1}
+  live condition for gamma1 = (-1,-1,1,1) (x3x4 in r12): {v-1}
+  live condition for w = (1,-1,-1,1) (x1x4 in r23): {1}
+  live condition for g = (-1,-1,0,2) (x4^2 in r12): {}
+  live condition for d = (2,0,-1,-1) (x1^2 in r34): {}

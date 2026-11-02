@@ -1,0 +1,4 @@
+FAM F40 st080_2211_5 N 2 vars {s1, p_2, p_3, p_4, p_5, p_1}
+   HIT dim 4 rank 1 allq_nonzero false: {z+1, s1*p_5-p_4, p_3*p_4-p_2*p_5, s1*p_3-p_2}
+   HIT dim 4 rank 1 allq_nonzero false: {z+1, s1*p_5+p_4, p_3*p_4-p_2*p_5, s1*p_3+p_2}
+EXIT 0

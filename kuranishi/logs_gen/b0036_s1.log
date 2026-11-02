@@ -1,0 +1,7 @@
+ -- setting random seed to 1
+p 1000003 seed 1 point {-493832, -86389}
+syzygy dim at the point: 4
+pivots {2, 3, 7, 15}
+gauge directions {}; rank 0; slice c = 0: {}
+#c 15  #Y 46  #eqs 262, setup .0490238 s
+EXIT 143

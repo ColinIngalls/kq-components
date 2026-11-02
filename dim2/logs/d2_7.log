@@ -1,0 +1,71 @@
+Magma V2.25-7     Sat Oct 31 2026 08:45:41 on ottawa   [Seed = 984986134]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "d2.m"
+Loading "../kq_lib.m"
+Loading "../branches_data.m"
+Loading "d2_data.m"
+
+=== CLASS b32  N=3  S=[
+[ -1, 0, -1, 2 ],
+[ -1, 0, 2, -1 ],
+[ 2, 0, -1, -1 ]
+]  Q0=[
+-1/25*zeta_3,
+-16/31,
+-31/16,
+-25*zeta_3,
+-25,
+-16/31
+]
+SUB b32 S'=[] cosetdim=6 genlive=[] hh2=[] nterms=0 naive_flat=true fibre_pred=6 (0.3s)
+SUB b32 S'=[
+[ -1, 0, -1, 2 ],
+[ -1, 0, 2, -1 ],
+[ 2, 0, -1, -1 ]
+] cosetdim=2 genlive=[
+[ -1, 0, -1, 2 ],
+[ -1, 0, 2, -1 ],
+[ 2, 0, -1, -1 ]
+] hh2=[ 1, 1, 1 ] nterms=3 naive_flat=true fibre_pred=5 (0.3s)
+SUB b32 S'=[
+[ -1, 0, -1, 2 ],
+[ -1, 0, 2, -1 ]
+] cosetdim=2 genlive=[
+[ -1, 0, -1, 2 ],
+[ -1, 0, 2, -1 ],
+[ 2, 0, -1, -1 ]
+] hh2=[ 1, 1 ] nterms=2 naive_flat=true fibre_pred=4 (0.2s)
+SUB b32 S'=[
+[ -1, 0, 2, -1 ]
+] cosetdim=4 genlive=[
+[ -1, 0, 2, -1 ]
+] hh2=[ 1 ] nterms=1 naive_flat=true fibre_pred=5 (0.1s)
+SUB b32 S'=[
+[ -1, 0, 2, -1 ],
+[ 2, 0, -1, -1 ]
+] cosetdim=2 genlive=[
+[ -1, 0, -1, 2 ],
+[ -1, 0, 2, -1 ],
+[ 2, 0, -1, -1 ]
+] hh2=[ 1, 1 ] nterms=2 naive_flat=true fibre_pred=4 (0.1s)
+SUB b32 S'=[
+[ 2, 0, -1, -1 ]
+] cosetdim=4 genlive=[
+[ 2, 0, -1, -1 ]
+] hh2=[ 1 ] nterms=1 naive_flat=true fibre_pred=5 (0.2s)
+SUB b32 S'=[
+[ -1, 0, -1, 2 ],
+[ 2, 0, -1, -1 ]
+] cosetdim=2 genlive=[
+[ -1, 0, -1, 2 ],
+[ -1, 0, 2, -1 ],
+[ 2, 0, -1, -1 ]
+] hh2=[ 1, 1 ] nterms=2 naive_flat=true fibre_pred=4 (0.1s)
+SUB b32 S'=[
+[ -1, 0, -1, 2 ]
+] cosetdim=4 genlive=[
+[ -1, 0, -1, 2 ]
+] hh2=[ 1 ] nterms=1 naive_flat=true fibre_pred=5 (0.1s)
+
+Total time: 2.040 seconds, Total memory usage: 32.09MB

@@ -1,0 +1,11 @@
+ -- setting random seed to 1
+p 1000003 seed 1 point {-493832, -86389}
+syzygy dim at the point: 4
+pivots {2, 3, 7, 15}
+gauge directions {}; rank 0; slice c = 0: {}
+#c 3  #Y 28  #eqs 260, setup .0231041 s
+gb: 33 elements, codim 33, .024395 s
+components 1, .0534147 s
+COMP fibre dim 2 (+ 0 gauge + 2 u) c_identically0 false meets_t0 true
+   c-part: {c_3-176354*y_169, c_2+126135*y_180, c_1+86389*y_48}
+KURVERDICT DONE 1 .0554071 s

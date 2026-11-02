@@ -1,0 +1,2206 @@
+Magma V2.25-7     Thu Oct 29 2026 09:49:35 on ottawa   [Seed = 126755754]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "task1.m"
+Loading "kq_lib.m"
+Loading "branches_data.m"
+PB 1585 1 1 0
+PB 1585 1 16 0
+PB 1585 1 23 0
+PB 1585 16 16 0
+PB 1585 16 23 0
+PB 1585 23 23 0
+BRDONE 1585 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1586 1 1 0
+PB 1586 1 16 0
+PB 1586 1 23 0
+PB 1586 16 16 0
+PB 1586 16 23 0
+PB 1586 23 23 0
+BRDONE 1586 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1587 1 1 0
+PB 1587 1 16 0
+PB 1587 1 23 0
+PB 1587 16 16 0
+PB 1587 16 23 0
+PB 1587 23 23 0
+BRDONE 1587 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1588 1 1 0
+PB 1588 1 16 0
+PB 1588 1 23 0
+PB 1588 16 16 0
+PB 1588 16 23 0
+PB 1588 23 23 0
+BRDONE 1588 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1589 1 1 0
+PB 1589 1 10 0
+PB 1589 1 16 0
+PB 1589 1 23 0
+PB 1589 10 10 0
+PB 1589 10 16 0
+PB 1589 10 23 1
+PB 1589 16 16 0
+PB 1589 16 23 0
+PB 1589 23 23 0
+BRDONE 1589 N=20 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.1s)
+PB 1590 1 1 0
+PB 1590 1 16 0
+PB 1590 1 23 0
+PB 1590 16 16 0
+PB 1590 16 23 0
+PB 1590 23 23 0
+BRDONE 1590 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1591 1 1 0
+PB 1591 1 10 0
+PB 1591 1 16 0
+PB 1591 1 23 0
+PB 1591 10 10 0
+PB 1591 10 16 0
+PB 1591 10 23 1
+PB 1591 16 16 0
+PB 1591 16 23 0
+PB 1591 23 23 0
+BRDONE 1591 N=20 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.2s)
+PB 1592 1 1 0
+PB 1592 1 16 0
+PB 1592 1 23 0
+PB 1592 16 16 0
+PB 1592 16 23 0
+PB 1592 23 23 0
+BRDONE 1592 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1593 2 2 0
+PB 1593 2 16 0
+PB 1593 2 23 0
+PB 1593 16 16 0
+PB 1593 16 23 0
+PB 1593 23 23 0
+BRDONE 1593 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1594 2 2 0
+PB 1594 2 16 0
+PB 1594 2 23 0
+PB 1594 16 16 0
+PB 1594 16 23 0
+PB 1594 23 23 0
+BRDONE 1594 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1595 2 2 0
+PB 1595 2 16 0
+PB 1595 2 23 0
+PB 1595 16 16 0
+PB 1595 16 23 0
+PB 1595 23 23 0
+BRDONE 1595 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1596 2 2 0
+PB 1596 2 16 0
+PB 1596 2 23 0
+PB 1596 16 16 0
+PB 1596 16 23 0
+PB 1596 23 23 0
+BRDONE 1596 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1597 2 2 0
+PB 1597 2 16 0
+PB 1597 2 23 0
+PB 1597 16 16 0
+PB 1597 16 23 0
+PB 1597 23 23 0
+BRDONE 1597 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1598 2 2 0
+PB 1598 2 16 0
+PB 1598 2 23 0
+PB 1598 16 16 0
+PB 1598 16 23 0
+PB 1598 23 23 0
+BRDONE 1598 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1599 2 2 0
+PB 1599 2 16 0
+PB 1599 2 23 0
+PB 1599 16 16 0
+PB 1599 16 23 0
+PB 1599 23 23 0
+BRDONE 1599 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1600 2 2 0
+PB 1600 2 16 0
+PB 1600 2 23 0
+PB 1600 16 16 0
+PB 1600 16 23 0
+PB 1600 23 23 0
+BRDONE 1600 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1601 3 3 0
+PB 1601 3 16 0
+PB 1601 3 23 0
+PB 1601 16 16 0
+PB 1601 16 23 0
+PB 1601 23 23 0
+BRDONE 1601 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1602 3 3 0
+PB 1602 3 10 0
+PB 1602 3 16 0
+PB 1602 3 23 0
+PB 1602 10 10 0
+PB 1602 10 16 0
+PB 1602 10 23 1
+PB 1602 16 16 0
+PB 1602 16 23 0
+PB 1602 23 23 0
+BRDONE 1602 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.2s)
+PB 1603 3 3 0
+PB 1603 3 16 0
+PB 1603 3 23 0
+PB 1603 16 16 0
+PB 1603 16 23 0
+PB 1603 23 23 0
+BRDONE 1603 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1604 3 3 0
+PB 1604 3 16 0
+PB 1604 3 23 0
+PB 1604 16 16 0
+PB 1604 16 23 0
+PB 1604 23 23 0
+BRDONE 1604 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1605 3 3 0
+PB 1605 3 10 0
+PB 1605 3 16 0
+PB 1605 3 23 0
+PB 1605 10 10 0
+PB 1605 10 16 0
+PB 1605 10 23 1
+PB 1605 16 16 0
+PB 1605 16 23 0
+PB 1605 23 23 0
+BRDONE 1605 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.2s)
+PB 1606 3 3 0
+PB 1606 3 16 0
+PB 1606 3 23 0
+PB 1606 16 16 0
+PB 1606 16 23 0
+PB 1606 23 23 0
+BRDONE 1606 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1607 4 4 0
+PB 1607 4 16 0
+PB 1607 4 23 0
+PB 1607 16 16 0
+PB 1607 16 23 0
+PB 1607 23 23 0
+BRDONE 1607 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1608 4 4 0
+PB 1608 4 10 0
+PB 1608 4 16 0
+PB 1608 4 23 0
+PB 1608 10 10 0
+PB 1608 10 16 0
+PB 1608 10 23 1
+PB 1608 16 16 0
+PB 1608 16 23 0
+PB 1608 23 23 0
+BRDONE 1608 N=16 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.1s)
+PB 1609 4 4 0
+PB 1609 4 16 0
+PB 1609 4 23 0
+PB 1609 16 16 0
+PB 1609 16 23 0
+PB 1609 23 23 0
+BRDONE 1609 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1610 4 4 0
+PB 1610 4 16 0
+PB 1610 4 23 0
+PB 1610 16 16 0
+PB 1610 16 23 0
+PB 1610 23 23 0
+BRDONE 1610 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1611 4 4 0
+PB 1611 4 10 0
+PB 1611 4 16 0
+PB 1611 4 23 0
+PB 1611 10 10 0
+PB 1611 10 16 0
+PB 1611 10 23 1
+PB 1611 16 16 0
+PB 1611 16 23 0
+PB 1611 23 23 0
+BRDONE 1611 N=16 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.2s)
+PB 1612 4 4 0
+PB 1612 4 16 0
+PB 1612 4 23 0
+PB 1612 16 16 0
+PB 1612 16 23 0
+PB 1612 23 23 0
+BRDONE 1612 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1613 4 4 0
+PB 1613 4 16 0
+PB 1613 4 23 0
+PB 1613 16 16 0
+PB 1613 16 23 0
+PB 1613 23 23 0
+BRDONE 1613 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1614 4 4 0
+PB 1614 4 10 0
+PB 1614 4 16 0
+PB 1614 4 23 0
+PB 1614 10 10 0
+PB 1614 10 16 0
+PB 1614 10 23 1
+PB 1614 16 16 0
+PB 1614 16 23 0
+PB 1614 23 23 0
+BRDONE 1614 N=16 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.2s)
+PB 1615 4 4 0
+PB 1615 4 16 0
+PB 1615 4 23 0
+PB 1615 16 16 0
+PB 1615 16 23 0
+PB 1615 23 23 0
+BRDONE 1615 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1616 4 4 0
+PB 1616 4 16 0
+PB 1616 4 23 0
+PB 1616 16 16 0
+PB 1616 16 23 0
+PB 1616 23 23 0
+BRDONE 1616 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1617 4 4 0
+PB 1617 4 10 0
+PB 1617 4 16 0
+PB 1617 4 23 0
+PB 1617 10 10 0
+PB 1617 10 16 0
+PB 1617 10 23 1
+PB 1617 16 16 0
+PB 1617 16 23 0
+PB 1617 23 23 0
+BRDONE 1617 N=16 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.2s)
+PB 1618 4 4 0
+PB 1618 4 16 0
+PB 1618 4 23 0
+PB 1618 16 16 0
+PB 1618 16 23 0
+PB 1618 23 23 0
+BRDONE 1618 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1619 10 10 0
+PB 1619 10 11 0
+PB 1619 10 16 0
+PB 1619 10 23 1
+PB 1619 11 11 0
+PB 1619 11 16 1
+PB 1619 11 23 0
+PB 1619 16 16 0
+PB 1619 16 23 0
+PB 1619 23 23 0
+BRDONE 1619 N=2 dim=1 live=4 units_ok=true pairs=10 obstructed=2 cok=42 (0.2s)
+PB 1620 10 10 0
+PB 1620 10 16 0
+PB 1620 10 23 1
+PB 1620 16 16 0
+PB 1620 16 23 0
+PB 1620 23 23 0
+BRDONE 1620 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=41 (0.1s)
+PB 1621 1 1 0
+PB 1621 1 11 0
+PB 1621 1 23 0
+PB 1621 11 11 0
+PB 1621 11 23 0
+PB 1621 23 23 0
+BRDONE 1621 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1622 1 1 0
+PB 1622 1 11 0
+PB 1622 1 23 0
+PB 1622 11 11 0
+PB 1622 11 23 0
+PB 1622 23 23 0
+BRDONE 1622 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1623 1 1 0
+PB 1623 1 11 0
+PB 1623 1 23 0
+PB 1623 11 11 0
+PB 1623 11 23 0
+PB 1623 23 23 0
+BRDONE 1623 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1624 1 1 0
+PB 1624 1 11 0
+PB 1624 1 23 0
+PB 1624 11 11 0
+PB 1624 11 23 0
+PB 1624 23 23 0
+BRDONE 1624 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1625 2 2 0
+PB 1625 2 4 0
+PB 1625 2 11 0
+PB 1625 2 23 0
+PB 1625 4 4 0
+PB 1625 4 11 0
+PB 1625 4 23 0
+PB 1625 11 11 0
+PB 1625 11 23 0
+PB 1625 23 23 0
+BRDONE 1625 N=4 dim=1 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1626 2 2 0
+PB 1626 2 4 0
+PB 1626 2 8 0
+PB 1626 2 11 0
+PB 1626 2 23 0
+PB 1626 4 4 0
+PB 1626 4 8 0
+PB 1626 4 11 0
+PB 1626 4 23 0
+PB 1626 8 8 0
+PB 1626 8 11 0
+PB 1626 8 23 0
+PB 1626 11 11 0
+PB 1626 11 23 0
+PB 1626 23 23 0
+BRDONE 1626 N=4 dim=1 live=5 units_ok=true pairs=15 obstructed=0 cok=43 (0.2s)
+PB 1627 2 2 0
+PB 1627 2 4 0
+PB 1627 2 11 0
+PB 1627 2 23 0
+PB 1627 4 4 0
+PB 1627 4 11 0
+PB 1627 4 23 0
+PB 1627 11 11 0
+PB 1627 11 23 0
+PB 1627 23 23 0
+BRDONE 1627 N=4 dim=1 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1628 10 10 0
+PB 1628 10 11 0
+PB 1628 10 23 1
+PB 1628 11 11 0
+PB 1628 11 23 0
+PB 1628 23 23 0
+BRDONE 1628 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=41 (0.1s)
+PB 1629 1 1 0
+PB 1629 1 10 0
+PB 1629 1 11 0
+PB 1629 1 23 0
+PB 1629 10 10 0
+PB 1629 10 11 0
+PB 1629 10 23 1
+PB 1629 11 11 0
+PB 1629 11 23 0
+PB 1629 23 23 0
+BRDONE 1629 N=10 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.1s)
+PB 1630 1 1 0
+PB 1630 1 10 0
+PB 1630 1 11 0
+PB 1630 1 23 0
+PB 1630 10 10 0
+PB 1630 10 11 0
+PB 1630 10 23 1
+PB 1630 11 11 0
+PB 1630 11 23 0
+PB 1630 23 23 0
+BRDONE 1630 N=10 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.1s)
+PB 1631 1 1 0
+PB 1631 1 10 0
+PB 1631 1 11 0
+PB 1631 1 23 0
+PB 1631 10 10 0
+PB 1631 10 11 0
+PB 1631 10 23 1
+PB 1631 11 11 0
+PB 1631 11 23 0
+PB 1631 23 23 0
+BRDONE 1631 N=10 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.1s)
+PB 1632 1 1 0
+PB 1632 1 10 0
+PB 1632 1 11 0
+PB 1632 1 23 0
+PB 1632 10 10 0
+PB 1632 10 11 0
+PB 1632 10 23 1
+PB 1632 11 11 0
+PB 1632 11 23 0
+PB 1632 23 23 0
+BRDONE 1632 N=10 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.1s)
+PB 1633 1 1 0
+PB 1633 1 10 0
+PB 1633 1 23 0
+PB 1633 10 10 0
+PB 1633 10 23 1
+PB 1633 23 23 0
+BRDONE 1633 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=41 (0.1s)
+PB 1634 3 3 0
+PB 1634 3 10 0
+PB 1634 3 23 0
+PB 1634 10 10 0
+PB 1634 10 23 1
+PB 1634 23 23 0
+BRDONE 1634 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=41 (0.1s)
+PB 1635 4 4 0
+PB 1635 4 10 0
+PB 1635 4 23 0
+PB 1635 10 10 0
+PB 1635 10 23 1
+PB 1635 23 23 0
+BRDONE 1635 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=41 (0.1s)
+PB 1636 1 1 0
+PB 1636 1 4 0
+PB 1636 1 10 0
+PB 1636 1 23 0
+PB 1636 4 4 0
+PB 1636 4 10 0
+PB 1636 4 23 0
+PB 1636 10 10 0
+PB 1636 10 23 1
+PB 1636 23 23 0
+BRDONE 1636 N=6 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.1s)
+PB 1637 1 1 0
+PB 1637 1 4 0
+PB 1637 1 10 0
+PB 1637 1 23 0
+PB 1637 4 4 0
+PB 1637 4 10 0
+PB 1637 4 23 0
+PB 1637 10 10 0
+PB 1637 10 23 1
+PB 1637 23 23 0
+BRDONE 1637 N=6 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.1s)
+PB 1638 3 3 0
+PB 1638 3 4 0
+PB 1638 3 10 0
+PB 1638 3 23 0
+PB 1638 4 4 0
+PB 1638 4 10 0
+PB 1638 4 23 0
+PB 1638 10 10 0
+PB 1638 10 23 1
+PB 1638 23 23 0
+BRDONE 1638 N=10 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.1s)
+PB 1639 3 3 0
+PB 1639 3 4 0
+PB 1639 3 10 0
+PB 1639 3 23 0
+PB 1639 4 4 0
+PB 1639 4 10 0
+PB 1639 4 23 0
+PB 1639 10 10 0
+PB 1639 10 23 1
+PB 1639 23 23 0
+BRDONE 1639 N=10 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.1s)
+PB 1640 3 3 0
+PB 1640 3 4 0
+PB 1640 3 10 0
+PB 1640 3 23 0
+PB 1640 4 4 0
+PB 1640 4 10 0
+PB 1640 4 23 0
+PB 1640 10 10 0
+PB 1640 10 23 1
+PB 1640 23 23 0
+BRDONE 1640 N=10 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.2s)
+PB 1641 3 3 0
+PB 1641 3 4 0
+PB 1641 3 10 0
+PB 1641 3 23 0
+PB 1641 4 4 0
+PB 1641 4 10 0
+PB 1641 4 23 0
+PB 1641 10 10 0
+PB 1641 10 23 1
+PB 1641 23 23 0
+BRDONE 1641 N=10 dim=0 live=4 units_ok=true pairs=10 obstructed=1 cok=42 (0.2s)
+PB 1642 1 1 0
+PB 1642 1 3 0
+PB 1642 1 8 0
+PB 1642 1 23 0
+PB 1642 3 3 0
+PB 1642 3 8 0
+PB 1642 3 23 0
+PB 1642 8 8 0
+PB 1642 8 23 0
+PB 1642 23 23 0
+BRDONE 1642 N=4 dim=1 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1643 1 1 0
+PB 1643 1 2 0
+PB 1643 1 3 0
+PB 1643 1 8 0
+PB 1643 1 23 0
+PB 1643 2 2 0
+PB 1643 2 3 0
+PB 1643 2 8 0
+PB 1643 2 23 0
+PB 1643 3 3 0
+PB 1643 3 8 0
+PB 1643 3 23 0
+PB 1643 8 8 0
+PB 1643 8 23 0
+PB 1643 23 23 0
+BRDONE 1643 N=4 dim=1 live=5 units_ok=true pairs=15 obstructed=0 cok=43 (0.2s)
+PB 1644 1 1 0
+PB 1644 1 3 0
+PB 1644 1 8 0
+PB 1644 1 23 0
+PB 1644 3 3 0
+PB 1644 3 8 0
+PB 1644 3 23 0
+PB 1644 8 8 0
+PB 1644 8 23 0
+PB 1644 23 23 0
+BRDONE 1644 N=4 dim=1 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1645 1 1 0
+PB 1645 1 4 0
+PB 1645 1 23 0
+PB 1645 4 4 0
+PB 1645 4 23 0
+PB 1645 23 23 0
+BRDONE 1645 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1646 1 1 0
+PB 1646 1 4 0
+PB 1646 1 23 0
+PB 1646 4 4 0
+PB 1646 4 23 0
+PB 1646 23 23 0
+BRDONE 1646 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1647 3 3 0
+PB 1647 3 4 0
+PB 1647 3 23 0
+PB 1647 4 4 0
+PB 1647 4 23 0
+PB 1647 23 23 0
+BRDONE 1647 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1648 3 3 0
+PB 1648 3 4 0
+PB 1648 3 23 0
+PB 1648 4 4 0
+PB 1648 4 23 0
+PB 1648 23 23 0
+BRDONE 1648 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1649 3 3 0
+PB 1649 3 4 0
+PB 1649 3 23 0
+PB 1649 4 4 0
+PB 1649 4 23 0
+PB 1649 23 23 0
+BRDONE 1649 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1650 3 3 0
+PB 1650 3 4 0
+PB 1650 3 23 0
+PB 1650 4 4 0
+PB 1650 4 23 0
+PB 1650 23 23 0
+BRDONE 1650 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1651 1 1 0
+PB 1651 1 22 0
+PB 1651 22 22 0
+BRDONE 1651 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1652 1 1 0
+PB 1652 1 22 0
+PB 1652 22 22 0
+BRDONE 1652 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1653 3 3 0
+PB 1653 3 22 0
+PB 1653 22 22 0
+BRDONE 1653 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1654 3 3 0
+PB 1654 3 22 0
+PB 1654 22 22 0
+BRDONE 1654 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1655 4 4 0
+PB 1655 4 22 0
+PB 1655 22 22 0
+BRDONE 1655 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1656 5 5 0
+PB 1656 5 11 0
+PB 1656 5 22 2
+PB 1656 5 27 3
+PB 1656 11 11 0
+PB 1656 11 22 0
+PB 1656 11 27 2
+PB 1656 22 22 0
+PB 1656 22 27 0
+PB 1656 27 27 0
+BRDONE 1656 N=1 dim=1 live=4 units_ok=true pairs=10 obstructed=3 cok=44 (0.2s)
+PB 1657 6 6 0
+PB 1657 6 12 0
+PB 1657 6 22 2
+PB 1657 6 26 3
+PB 1657 12 12 0
+PB 1657 12 22 0
+PB 1657 12 26 2
+PB 1657 22 22 0
+PB 1657 22 26 0
+PB 1657 26 26 0
+BRDONE 1657 N=1 dim=1 live=4 units_ok=true pairs=10 obstructed=3 cok=44 (0.2s)
+PB 1658 7 7 0
+PB 1658 7 22 0
+PB 1658 22 22 0
+BRDONE 1658 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1659 8 8 0
+PB 1659 8 22 0
+PB 1659 22 22 0
+BRDONE 1659 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1660 10 10 0
+PB 1660 10 22 0
+PB 1660 22 22 0
+BRDONE 1660 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1661 11 11 0
+PB 1661 11 22 0
+PB 1661 22 22 0
+BRDONE 1661 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1662 12 12 0
+PB 1662 12 22 0
+PB 1662 22 22 0
+BRDONE 1662 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1663 13 13 0
+PB 1663 13 16 0
+PB 1663 13 22 0
+PB 1663 16 16 0
+PB 1663 16 22 0
+PB 1663 22 22 0
+BRDONE 1663 N=3 dim=2 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1664 13 13 0
+PB 1664 13 16 0
+PB 1664 13 22 0
+PB 1664 16 16 0
+PB 1664 16 22 0
+PB 1664 22 22 0
+BRDONE 1664 N=3 dim=2 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1665 13 13 0
+PB 1665 13 16 0
+PB 1665 13 22 0
+PB 1665 16 16 0
+PB 1665 16 22 0
+PB 1665 22 22 0
+BRDONE 1665 N=3 dim=2 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1666 13 13 0
+PB 1666 13 14 0
+PB 1666 13 15 0
+PB 1666 13 16 0
+PB 1666 13 17 0
+PB 1666 13 19 2
+PB 1666 13 20 0
+PB 1666 13 21 2
+PB 1666 13 22 0
+PB 1666 14 14 0
+PB 1666 14 15 0
+PB 1666 14 16 0
+PB 1666 14 17 2
+PB 1666 14 19 3
+PB 1666 14 20 3
+PB 1666 14 21 3
+PB 1666 14 22 2
+PB 1666 15 15 0
+PB 1666 15 16 0
+PB 1666 15 17 3
+PB 1666 15 19 2
+PB 1666 15 20 3
+PB 1666 15 21 3
+PB 1666 15 22 2
+PB 1666 16 16 0
+PB 1666 16 17 2
+PB 1666 16 19 0
+PB 1666 16 20 2
+PB 1666 16 21 0
+PB 1666 16 22 0
+PB 1666 17 17 0
+PB 1666 17 19 3
+PB 1666 17 20 0
+PB 1666 17 21 3
+PB 1666 17 22 0
+PB 1666 19 19 0
+PB 1666 19 20 3
+PB 1666 19 21 0
+PB 1666 19 22 0
+PB 1666 20 20 0
+PB 1666 20 21 2
+PB 1666 20 22 0
+PB 1666 21 21 0
+PB 1666 21 22 0
+PB 1666 22 22 0
+BRDONE 1666 N=1 dim=1 live=9 units_ok=true pairs=45 obstructed=18 cok=53 (0.3s)
+PB 1667 17 17 0
+PB 1667 17 19 3
+PB 1667 17 22 0
+PB 1667 19 19 0
+PB 1667 19 22 0
+PB 1667 22 22 0
+BRDONE 1667 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 1668 17 17 0
+PB 1668 17 19 3
+PB 1668 17 22 0
+PB 1668 19 19 0
+PB 1668 19 22 0
+PB 1668 22 22 0
+BRDONE 1668 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 1669 17 17 0
+PB 1669 17 19 3
+PB 1669 17 22 0
+PB 1669 19 19 0
+PB 1669 19 22 0
+PB 1669 22 22 0
+BRDONE 1669 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 1670 1 1 0
+PB 1670 1 13 0
+PB 1670 1 16 0
+PB 1670 1 22 0
+PB 1670 13 13 0
+PB 1670 13 16 0
+PB 1670 13 22 0
+PB 1670 16 16 0
+PB 1670 16 22 0
+PB 1670 22 22 0
+BRDONE 1670 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.1s)
+PB 1671 1 1 0
+PB 1671 1 7 0
+PB 1671 1 11 0
+PB 1671 1 13 0
+PB 1671 1 16 0
+PB 1671 1 22 0
+PB 1671 7 7 0
+PB 1671 7 11 0
+PB 1671 7 13 0
+PB 1671 7 16 0
+PB 1671 7 22 0
+PB 1671 11 11 0
+PB 1671 11 13 0
+PB 1671 11 16 0
+PB 1671 11 22 0
+PB 1671 13 13 0
+PB 1671 13 16 0
+PB 1671 13 22 0
+PB 1671 16 16 0
+PB 1671 16 22 0
+PB 1671 22 22 0
+BRDONE 1671 N=12 dim=0 live=6 units_ok=true pairs=21 obstructed=0 cok=44 (0.2s)
+PB 1672 1 1 0
+PB 1672 1 13 0
+PB 1672 1 16 0
+PB 1672 1 22 0
+PB 1672 13 13 0
+PB 1672 13 16 0
+PB 1672 13 22 0
+PB 1672 16 16 0
+PB 1672 16 22 0
+PB 1672 22 22 0
+BRDONE 1672 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.1s)
+PB 1673 1 1 0
+PB 1673 1 13 0
+PB 1673 1 16 0
+PB 1673 1 22 0
+PB 1673 13 13 0
+PB 1673 13 16 0
+PB 1673 13 22 0
+PB 1673 16 16 0
+PB 1673 16 22 0
+PB 1673 22 22 0
+BRDONE 1673 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1674 1 1 0
+PB 1674 1 7 0
+PB 1674 1 11 0
+PB 1674 1 13 0
+PB 1674 1 16 0
+PB 1674 1 22 0
+PB 1674 7 7 0
+PB 1674 7 11 0
+PB 1674 7 13 0
+PB 1674 7 16 0
+PB 1674 7 22 0
+PB 1674 11 11 0
+PB 1674 11 13 0
+PB 1674 11 16 0
+PB 1674 11 22 0
+PB 1674 13 13 0
+PB 1674 13 16 0
+PB 1674 13 22 0
+PB 1674 16 16 0
+PB 1674 16 22 0
+PB 1674 22 22 0
+BRDONE 1674 N=12 dim=0 live=6 units_ok=true pairs=21 obstructed=0 cok=44 (0.3s)
+PB 1675 1 1 0
+PB 1675 1 13 0
+PB 1675 1 16 0
+PB 1675 1 22 0
+PB 1675 13 13 0
+PB 1675 13 16 0
+PB 1675 13 22 0
+PB 1675 16 16 0
+PB 1675 16 22 0
+PB 1675 22 22 0
+BRDONE 1675 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1676 3 3 0
+PB 1676 3 13 0
+PB 1676 3 16 0
+PB 1676 3 22 0
+PB 1676 13 13 0
+PB 1676 13 16 0
+PB 1676 13 22 0
+PB 1676 16 16 0
+PB 1676 16 22 0
+PB 1676 22 22 0
+BRDONE 1676 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1677 3 3 0
+PB 1677 3 4 0
+PB 1677 3 12 0
+PB 1677 3 13 0
+PB 1677 3 16 0
+PB 1677 3 22 0
+PB 1677 4 4 0
+PB 1677 4 12 0
+PB 1677 4 13 0
+PB 1677 4 16 0
+PB 1677 4 22 0
+PB 1677 12 12 0
+PB 1677 12 13 0
+PB 1677 12 16 0
+PB 1677 12 22 0
+PB 1677 13 13 0
+PB 1677 13 16 0
+PB 1677 13 22 0
+PB 1677 16 16 0
+PB 1677 16 22 0
+PB 1677 22 22 0
+BRDONE 1677 N=12 dim=0 live=6 units_ok=true pairs=21 obstructed=0 cok=44 (0.3s)
+PB 1678 3 3 0
+PB 1678 3 13 0
+PB 1678 3 16 0
+PB 1678 3 22 0
+PB 1678 13 13 0
+PB 1678 13 16 0
+PB 1678 13 22 0
+PB 1678 16 16 0
+PB 1678 16 22 0
+PB 1678 22 22 0
+BRDONE 1678 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1679 3 3 0
+PB 1679 3 13 0
+PB 1679 3 16 0
+PB 1679 3 22 0
+PB 1679 13 13 0
+PB 1679 13 16 0
+PB 1679 13 22 0
+PB 1679 16 16 0
+PB 1679 16 22 0
+PB 1679 22 22 0
+BRDONE 1679 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1680 3 3 0
+PB 1680 3 4 0
+PB 1680 3 12 0
+PB 1680 3 13 0
+PB 1680 3 16 0
+PB 1680 3 22 0
+PB 1680 4 4 0
+PB 1680 4 12 0
+PB 1680 4 13 0
+PB 1680 4 16 0
+PB 1680 4 22 0
+PB 1680 12 12 0
+PB 1680 12 13 0
+PB 1680 12 16 0
+PB 1680 12 22 0
+PB 1680 13 13 0
+PB 1680 13 16 0
+PB 1680 13 22 0
+PB 1680 16 16 0
+PB 1680 16 22 0
+PB 1680 22 22 0
+BRDONE 1680 N=12 dim=0 live=6 units_ok=true pairs=21 obstructed=0 cok=44 (0.3s)
+PB 1681 3 3 0
+PB 1681 3 13 0
+PB 1681 3 16 0
+PB 1681 3 22 0
+PB 1681 13 13 0
+PB 1681 13 16 0
+PB 1681 13 22 0
+PB 1681 16 16 0
+PB 1681 16 22 0
+PB 1681 22 22 0
+BRDONE 1681 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1682 4 4 0
+PB 1682 4 13 0
+PB 1682 4 16 0
+PB 1682 4 22 0
+PB 1682 13 13 0
+PB 1682 13 16 0
+PB 1682 13 22 0
+PB 1682 16 16 0
+PB 1682 16 22 0
+PB 1682 22 22 0
+BRDONE 1682 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1683 4 4 0
+PB 1683 4 13 0
+PB 1683 4 16 0
+PB 1683 4 22 0
+PB 1683 13 13 0
+PB 1683 13 16 0
+PB 1683 13 22 0
+PB 1683 16 16 0
+PB 1683 16 22 0
+PB 1683 22 22 0
+BRDONE 1683 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1684 4 4 0
+PB 1684 4 13 0
+PB 1684 4 16 0
+PB 1684 4 22 0
+PB 1684 13 13 0
+PB 1684 13 16 0
+PB 1684 13 22 0
+PB 1684 16 16 0
+PB 1684 16 22 0
+PB 1684 22 22 0
+BRDONE 1684 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1685 4 4 0
+PB 1685 4 13 0
+PB 1685 4 16 0
+PB 1685 4 22 0
+PB 1685 13 13 0
+PB 1685 13 16 0
+PB 1685 13 22 0
+PB 1685 16 16 0
+PB 1685 16 22 0
+PB 1685 22 22 0
+BRDONE 1685 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.1s)
+PB 1686 7 7 0
+PB 1686 7 13 0
+PB 1686 7 16 0
+PB 1686 7 22 0
+PB 1686 13 13 0
+PB 1686 13 16 0
+PB 1686 13 22 0
+PB 1686 16 16 0
+PB 1686 16 22 0
+PB 1686 22 22 0
+BRDONE 1686 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1687 7 7 0
+PB 1687 7 13 0
+PB 1687 7 16 0
+PB 1687 7 22 0
+PB 1687 13 13 0
+PB 1687 13 16 0
+PB 1687 13 22 0
+PB 1687 16 16 0
+PB 1687 16 22 0
+PB 1687 22 22 0
+BRDONE 1687 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1688 7 7 0
+PB 1688 7 13 0
+PB 1688 7 16 0
+PB 1688 7 22 0
+PB 1688 13 13 0
+PB 1688 13 16 0
+PB 1688 13 22 0
+PB 1688 16 16 0
+PB 1688 16 22 0
+PB 1688 22 22 0
+BRDONE 1688 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1689 7 7 0
+PB 1689 7 13 0
+PB 1689 7 16 0
+PB 1689 7 22 0
+PB 1689 13 13 0
+PB 1689 13 16 0
+PB 1689 13 22 0
+PB 1689 16 16 0
+PB 1689 16 22 0
+PB 1689 22 22 0
+BRDONE 1689 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1690 11 11 0
+PB 1690 11 13 0
+PB 1690 11 16 0
+PB 1690 11 22 0
+PB 1690 13 13 0
+PB 1690 13 16 0
+PB 1690 13 22 0
+PB 1690 16 16 0
+PB 1690 16 22 0
+PB 1690 22 22 0
+BRDONE 1690 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1691 11 11 0
+PB 1691 11 13 0
+PB 1691 11 16 0
+PB 1691 11 22 0
+PB 1691 13 13 0
+PB 1691 13 16 0
+PB 1691 13 22 0
+PB 1691 16 16 0
+PB 1691 16 22 0
+PB 1691 22 22 0
+BRDONE 1691 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1692 11 11 0
+PB 1692 11 13 0
+PB 1692 11 16 0
+PB 1692 11 22 0
+PB 1692 13 13 0
+PB 1692 13 16 0
+PB 1692 13 22 0
+PB 1692 16 16 0
+PB 1692 16 22 0
+PB 1692 22 22 0
+BRDONE 1692 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1693 11 11 0
+PB 1693 11 13 0
+PB 1693 11 16 0
+PB 1693 11 22 0
+PB 1693 13 13 0
+PB 1693 13 16 0
+PB 1693 13 22 0
+PB 1693 16 16 0
+PB 1693 16 22 0
+PB 1693 22 22 0
+BRDONE 1693 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1694 12 12 0
+PB 1694 12 13 0
+PB 1694 12 16 0
+PB 1694 12 22 0
+PB 1694 13 13 0
+PB 1694 13 16 0
+PB 1694 13 22 0
+PB 1694 16 16 0
+PB 1694 16 22 0
+PB 1694 22 22 0
+BRDONE 1694 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1695 12 12 0
+PB 1695 12 13 0
+PB 1695 12 16 0
+PB 1695 12 22 0
+PB 1695 13 13 0
+PB 1695 13 16 0
+PB 1695 13 22 0
+PB 1695 16 16 0
+PB 1695 16 22 0
+PB 1695 22 22 0
+BRDONE 1695 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1696 12 12 0
+PB 1696 12 13 0
+PB 1696 12 16 0
+PB 1696 12 22 0
+PB 1696 13 13 0
+PB 1696 13 16 0
+PB 1696 13 22 0
+PB 1696 16 16 0
+PB 1696 16 22 0
+PB 1696 22 22 0
+BRDONE 1696 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1697 12 12 0
+PB 1697 12 13 0
+PB 1697 12 16 0
+PB 1697 12 22 0
+PB 1697 13 13 0
+PB 1697 13 16 0
+PB 1697 13 22 0
+PB 1697 16 16 0
+PB 1697 16 22 0
+PB 1697 22 22 0
+BRDONE 1697 N=12 dim=0 live=4 units_ok=true pairs=10 obstructed=0 cok=42 (0.2s)
+PB 1698 4 4 0
+PB 1698 4 12 0
+PB 1698 4 22 0
+PB 1698 12 12 0
+PB 1698 12 22 0
+PB 1698 22 22 0
+BRDONE 1698 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1699 4 4 0
+PB 1699 4 12 0
+PB 1699 4 22 0
+PB 1699 12 12 0
+PB 1699 12 22 0
+PB 1699 22 22 0
+BRDONE 1699 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1700 8 8 0
+PB 1700 8 12 0
+PB 1700 8 22 0
+PB 1700 12 12 0
+PB 1700 12 22 0
+PB 1700 22 22 0
+BRDONE 1700 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1701 8 8 0
+PB 1701 8 12 0
+PB 1701 8 22 0
+PB 1701 12 12 0
+PB 1701 12 22 0
+PB 1701 22 22 0
+BRDONE 1701 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1702 4 4 0
+PB 1702 4 6 0
+PB 1702 4 12 0
+PB 1702 4 22 0
+PB 1702 4 26 0
+PB 1702 6 6 0
+PB 1702 6 12 0
+PB 1702 6 22 2
+PB 1702 6 26 3
+PB 1702 12 12 0
+PB 1702 12 22 0
+PB 1702 12 26 2
+PB 1702 22 22 0
+PB 1702 22 26 0
+PB 1702 26 26 0
+BRDONE 1702 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.2s)
+PB 1703 4 4 0
+PB 1703 4 6 0
+PB 1703 4 12 0
+PB 1703 4 22 0
+PB 1703 4 26 0
+PB 1703 6 6 0
+PB 1703 6 12 0
+PB 1703 6 22 2
+PB 1703 6 26 3
+PB 1703 12 12 0
+PB 1703 12 22 0
+PB 1703 12 26 2
+PB 1703 22 22 0
+PB 1703 22 26 0
+PB 1703 26 26 0
+BRDONE 1703 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.2s)
+PB 1704 7 7 0
+PB 1704 7 11 0
+PB 1704 7 22 0
+PB 1704 11 11 0
+PB 1704 11 22 0
+PB 1704 22 22 0
+BRDONE 1704 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1705 7 7 0
+PB 1705 7 11 0
+PB 1705 7 22 0
+PB 1705 11 11 0
+PB 1705 11 22 0
+PB 1705 22 22 0
+BRDONE 1705 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.3s)
+PB 1706 10 10 0
+PB 1706 10 11 0
+PB 1706 10 22 0
+PB 1706 11 11 0
+PB 1706 11 22 0
+PB 1706 22 22 0
+BRDONE 1706 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.3s)
+PB 1707 10 10 0
+PB 1707 10 11 0
+PB 1707 10 22 0
+PB 1707 11 11 0
+PB 1707 11 22 0
+PB 1707 22 22 0
+BRDONE 1707 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1708 5 5 0
+PB 1708 5 7 0
+PB 1708 5 11 0
+PB 1708 5 22 2
+PB 1708 5 27 3
+PB 1708 7 7 0
+PB 1708 7 11 0
+PB 1708 7 22 0
+PB 1708 7 27 0
+PB 1708 11 11 0
+PB 1708 11 22 0
+PB 1708 11 27 2
+PB 1708 22 22 0
+PB 1708 22 27 0
+PB 1708 27 27 0
+BRDONE 1708 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.2s)
+PB 1709 5 5 0
+PB 1709 5 7 0
+PB 1709 5 11 0
+PB 1709 5 22 2
+PB 1709 5 27 3
+PB 1709 7 7 0
+PB 1709 7 11 0
+PB 1709 7 22 0
+PB 1709 7 27 0
+PB 1709 11 11 0
+PB 1709 11 22 0
+PB 1709 11 27 2
+PB 1709 22 22 0
+PB 1709 22 27 0
+PB 1709 27 27 0
+BRDONE 1709 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.2s)
+PB 1710 1 1 0
+PB 1710 1 10 0
+PB 1710 1 22 0
+PB 1710 10 10 0
+PB 1710 10 22 0
+PB 1710 22 22 0
+BRDONE 1710 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1711 1 1 0
+PB 1711 1 10 0
+PB 1711 1 22 0
+PB 1711 10 10 0
+PB 1711 10 22 0
+PB 1711 22 22 0
+BRDONE 1711 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1712 1 1 0
+PB 1712 1 10 0
+PB 1712 1 22 0
+PB 1712 10 10 0
+PB 1712 10 22 0
+PB 1712 22 22 0
+BRDONE 1712 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1713 1 1 0
+PB 1713 1 10 0
+PB 1713 1 22 0
+PB 1713 10 10 0
+PB 1713 10 22 0
+PB 1713 22 22 0
+BRDONE 1713 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1714 1 1 0
+PB 1714 1 10 0
+PB 1714 1 22 0
+PB 1714 10 10 0
+PB 1714 10 22 0
+PB 1714 22 22 0
+BRDONE 1714 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1715 1 1 0
+PB 1715 1 10 0
+PB 1715 1 22 0
+PB 1715 10 10 0
+PB 1715 10 22 0
+PB 1715 22 22 0
+BRDONE 1715 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1716 1 1 0
+PB 1716 1 10 0
+PB 1716 1 22 0
+PB 1716 10 10 0
+PB 1716 10 22 0
+PB 1716 22 22 0
+BRDONE 1716 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1717 1 1 0
+PB 1717 1 10 0
+PB 1717 1 22 0
+PB 1717 10 10 0
+PB 1717 10 22 0
+PB 1717 22 22 0
+BRDONE 1717 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1718 4 4 0
+PB 1718 4 10 0
+PB 1718 4 22 0
+PB 1718 10 10 0
+PB 1718 10 22 0
+PB 1718 22 22 0
+BRDONE 1718 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1719 4 4 0
+PB 1719 4 10 0
+PB 1719 4 22 0
+PB 1719 10 10 0
+PB 1719 10 22 0
+PB 1719 22 22 0
+BRDONE 1719 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1720 4 4 0
+PB 1720 4 10 0
+PB 1720 4 22 0
+PB 1720 10 10 0
+PB 1720 10 22 0
+PB 1720 22 22 0
+BRDONE 1720 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1721 4 4 0
+PB 1721 4 10 0
+PB 1721 4 22 0
+PB 1721 10 10 0
+PB 1721 10 22 0
+PB 1721 22 22 0
+BRDONE 1721 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1722 3 3 0
+PB 1722 3 8 0
+PB 1722 3 22 0
+PB 1722 8 8 0
+PB 1722 8 22 0
+PB 1722 22 22 0
+BRDONE 1722 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1723 3 3 0
+PB 1723 3 8 0
+PB 1723 3 22 0
+PB 1723 8 8 0
+PB 1723 8 22 0
+PB 1723 22 22 0
+BRDONE 1723 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1724 3 3 0
+PB 1724 3 8 0
+PB 1724 3 22 0
+PB 1724 8 8 0
+PB 1724 8 22 0
+PB 1724 22 22 0
+BRDONE 1724 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1725 3 3 0
+PB 1725 3 8 0
+PB 1725 3 22 0
+PB 1725 8 8 0
+PB 1725 8 22 0
+PB 1725 22 22 0
+BRDONE 1725 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1726 3 3 0
+PB 1726 3 8 0
+PB 1726 3 22 0
+PB 1726 8 8 0
+PB 1726 8 22 0
+PB 1726 22 22 0
+BRDONE 1726 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1727 3 3 0
+PB 1727 3 8 0
+PB 1727 3 22 0
+PB 1727 8 8 0
+PB 1727 8 22 0
+PB 1727 22 22 0
+BRDONE 1727 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1728 3 3 0
+PB 1728 3 8 0
+PB 1728 3 22 0
+PB 1728 8 8 0
+PB 1728 8 22 0
+PB 1728 22 22 0
+BRDONE 1728 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1729 3 3 0
+PB 1729 3 8 0
+PB 1729 3 22 0
+PB 1729 8 8 0
+PB 1729 8 22 0
+PB 1729 22 22 0
+BRDONE 1729 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1730 7 7 0
+PB 1730 7 8 0
+PB 1730 7 22 0
+PB 1730 8 8 0
+PB 1730 8 22 0
+PB 1730 22 22 0
+BRDONE 1730 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1731 7 7 0
+PB 1731 7 8 0
+PB 1731 7 22 0
+PB 1731 8 8 0
+PB 1731 8 22 0
+PB 1731 22 22 0
+BRDONE 1731 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1732 7 7 0
+PB 1732 7 8 0
+PB 1732 7 22 0
+PB 1732 8 8 0
+PB 1732 8 22 0
+PB 1732 22 22 0
+BRDONE 1732 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1733 7 7 0
+PB 1733 7 8 0
+PB 1733 7 22 0
+PB 1733 8 8 0
+PB 1733 8 22 0
+PB 1733 22 22 0
+BRDONE 1733 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1734 1 1 0
+PB 1734 1 7 0
+PB 1734 1 22 0
+PB 1734 7 7 0
+PB 1734 7 22 0
+PB 1734 22 22 0
+BRDONE 1734 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1735 1 1 0
+PB 1735 1 7 0
+PB 1735 1 22 0
+PB 1735 7 7 0
+PB 1735 7 22 0
+PB 1735 22 22 0
+BRDONE 1735 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1736 1 1 0
+PB 1736 1 7 0
+PB 1736 1 22 0
+PB 1736 7 7 0
+PB 1736 7 22 0
+PB 1736 22 22 0
+BRDONE 1736 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1737 1 1 0
+PB 1737 1 7 0
+PB 1737 1 22 0
+PB 1737 7 7 0
+PB 1737 7 22 0
+PB 1737 22 22 0
+BRDONE 1737 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1738 1 1 0
+PB 1738 1 7 0
+PB 1738 1 22 0
+PB 1738 7 7 0
+PB 1738 7 22 0
+PB 1738 22 22 0
+BRDONE 1738 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1739 1 1 0
+PB 1739 1 7 0
+PB 1739 1 22 0
+PB 1739 7 7 0
+PB 1739 7 22 0
+PB 1739 22 22 0
+BRDONE 1739 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1740 1 1 0
+PB 1740 1 7 0
+PB 1740 1 22 0
+PB 1740 7 7 0
+PB 1740 7 22 0
+PB 1740 22 22 0
+BRDONE 1740 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1741 1 1 0
+PB 1741 1 7 0
+PB 1741 1 22 0
+PB 1741 7 7 0
+PB 1741 7 22 0
+PB 1741 22 22 0
+BRDONE 1741 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1742 3 3 0
+PB 1742 3 4 0
+PB 1742 3 22 0
+PB 1742 4 4 0
+PB 1742 4 22 0
+PB 1742 22 22 0
+BRDONE 1742 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1743 3 3 0
+PB 1743 3 4 0
+PB 1743 3 22 0
+PB 1743 4 4 0
+PB 1743 4 22 0
+PB 1743 22 22 0
+BRDONE 1743 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1744 3 3 0
+PB 1744 3 4 0
+PB 1744 3 22 0
+PB 1744 4 4 0
+PB 1744 4 22 0
+PB 1744 22 22 0
+BRDONE 1744 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1745 3 3 0
+PB 1745 3 4 0
+PB 1745 3 22 0
+PB 1745 4 4 0
+PB 1745 4 22 0
+PB 1745 22 22 0
+BRDONE 1745 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1746 3 3 0
+PB 1746 3 4 0
+PB 1746 3 22 0
+PB 1746 4 4 0
+PB 1746 4 22 0
+PB 1746 22 22 0
+BRDONE 1746 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1747 3 3 0
+PB 1747 3 4 0
+PB 1747 3 22 0
+PB 1747 4 4 0
+PB 1747 4 22 0
+PB 1747 22 22 0
+BRDONE 1747 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1748 3 3 0
+PB 1748 3 4 0
+PB 1748 3 22 0
+PB 1748 4 4 0
+PB 1748 4 22 0
+PB 1748 22 22 0
+BRDONE 1748 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1749 3 3 0
+PB 1749 3 4 0
+PB 1749 3 22 0
+PB 1749 4 4 0
+PB 1749 4 22 0
+PB 1749 22 22 0
+BRDONE 1749 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1750 1 1 0
+PB 1750 1 2 0
+PB 1750 1 3 0
+PB 1750 1 17 1
+PB 1750 1 19 2
+PB 1750 2 2 0
+PB 1750 2 3 0
+PB 1750 2 17 2
+PB 1750 2 19 2
+PB 1750 3 3 0
+PB 1750 3 17 2
+PB 1750 3 19 1
+PB 1750 17 17 0
+PB 1750 17 19 3
+PB 1750 19 19 0
+BRDONE 1750 N=1 dim=2 live=5 units_ok=true pairs=15 obstructed=7 cok=45 (0.3s)
+PB 1751 11 11 0
+PB 1751 11 12 0
+PB 1751 11 17 0
+PB 1751 11 19 2
+PB 1751 12 12 0
+PB 1751 12 17 2
+PB 1751 12 19 0
+PB 1751 17 17 0
+PB 1751 17 19 3
+PB 1751 19 19 0
+BRDONE 1751 N=1 dim=1 live=4 units_ok=true pairs=10 obstructed=3 cok=44 (0.3s)
+PB 1752 1 1 0
+PB 1752 1 16 0
+PB 1752 16 16 0
+BRDONE 1752 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1753 2 2 0
+PB 1753 2 16 0
+PB 1753 16 16 0
+BRDONE 1753 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1754 3 3 0
+PB 1754 3 16 0
+PB 1754 16 16 0
+BRDONE 1754 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1755 4 4 0
+PB 1755 4 16 0
+PB 1755 16 16 0
+BRDONE 1755 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1756 4 4 0
+PB 1756 4 16 0
+PB 1756 16 16 0
+BRDONE 1756 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1757 3 3 0
+PB 1757 3 5 0
+PB 1757 3 16 0
+PB 1757 3 27 2
+PB 1757 5 5 0
+PB 1757 5 16 2
+PB 1757 5 27 3
+PB 1757 16 16 0
+PB 1757 16 27 0
+PB 1757 27 27 0
+BRDONE 1757 N=1 dim=1 live=4 units_ok=true pairs=10 obstructed=3 cok=44 (0.2s)
+PB 1758 7 7 0
+PB 1758 7 16 0
+PB 1758 16 16 0
+BRDONE 1758 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1759 7 7 0
+PB 1759 7 9 0
+PB 1759 7 16 0
+PB 1759 7 24 2
+PB 1759 9 9 0
+PB 1759 9 16 2
+PB 1759 9 24 3
+PB 1759 16 16 0
+PB 1759 16 24 0
+PB 1759 24 24 0
+BRDONE 1759 N=1 dim=1 live=4 units_ok=true pairs=10 obstructed=3 cok=44 (0.2s)
+PB 1760 10 10 0
+PB 1760 10 16 0
+PB 1760 16 16 0
+BRDONE 1760 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1761 11 11 0
+PB 1761 11 16 0
+PB 1761 16 16 0
+BRDONE 1761 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1762 11 11 0
+PB 1762 11 16 0
+PB 1762 16 16 0
+BRDONE 1762 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1763 12 12 0
+PB 1763 12 16 0
+PB 1763 16 16 0
+BRDONE 1763 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1764 14 14 0
+PB 1764 14 16 0
+PB 1764 14 21 3
+PB 1764 16 16 0
+PB 1764 16 21 0
+PB 1764 21 21 0
+BRDONE 1764 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 1765 14 14 0
+PB 1765 14 16 0
+PB 1765 14 21 3
+PB 1765 16 16 0
+PB 1765 16 21 0
+PB 1765 21 21 0
+BRDONE 1765 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 1766 14 14 0
+PB 1766 14 16 0
+PB 1766 14 21 3
+PB 1766 16 16 0
+PB 1766 16 21 0
+PB 1766 21 21 0
+BRDONE 1766 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 1767 2 2 0
+PB 1767 2 12 0
+PB 1767 2 16 0
+PB 1767 12 12 0
+PB 1767 12 16 0
+PB 1767 16 16 0
+BRDONE 1767 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1768 2 2 0
+PB 1768 2 12 0
+PB 1768 2 16 0
+PB 1768 12 12 0
+PB 1768 12 16 0
+PB 1768 16 16 0
+BRDONE 1768 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1769 2 2 0
+PB 1769 2 12 0
+PB 1769 2 16 0
+PB 1769 12 12 0
+PB 1769 12 16 0
+PB 1769 16 16 0
+BRDONE 1769 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1770 2 2 0
+PB 1770 2 12 0
+PB 1770 2 16 0
+PB 1770 12 12 0
+PB 1770 12 16 0
+PB 1770 16 16 0
+BRDONE 1770 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1771 3 3 0
+PB 1771 3 12 0
+PB 1771 3 16 0
+PB 1771 12 12 0
+PB 1771 12 16 0
+PB 1771 16 16 0
+BRDONE 1771 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1772 3 3 0
+PB 1772 3 12 0
+PB 1772 3 16 0
+PB 1772 12 12 0
+PB 1772 12 16 0
+PB 1772 16 16 0
+BRDONE 1772 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1773 4 4 0
+PB 1773 4 12 0
+PB 1773 4 16 0
+PB 1773 12 12 0
+PB 1773 12 16 0
+PB 1773 16 16 0
+BRDONE 1773 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1774 4 4 0
+PB 1774 4 12 0
+PB 1774 4 16 0
+PB 1774 12 12 0
+PB 1774 12 16 0
+PB 1774 16 16 0
+BRDONE 1774 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1775 4 4 0
+PB 1775 4 12 0
+PB 1775 4 16 0
+PB 1775 12 12 0
+PB 1775 12 16 0
+PB 1775 16 16 0
+BRDONE 1775 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1776 4 4 0
+PB 1776 4 12 0
+PB 1776 4 16 0
+PB 1776 12 12 0
+PB 1776 12 16 0
+PB 1776 16 16 0
+BRDONE 1776 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1777 4 4 0
+PB 1777 4 12 0
+PB 1777 4 16 0
+PB 1777 12 12 0
+PB 1777 12 16 0
+PB 1777 16 16 0
+BRDONE 1777 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1778 4 4 0
+PB 1778 4 12 0
+PB 1778 4 16 0
+PB 1778 12 12 0
+PB 1778 12 16 0
+PB 1778 16 16 0
+BRDONE 1778 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1779 4 4 0
+PB 1779 4 12 0
+PB 1779 4 16 0
+PB 1779 12 12 0
+PB 1779 12 16 0
+PB 1779 16 16 0
+BRDONE 1779 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1780 4 4 0
+PB 1780 4 12 0
+PB 1780 4 16 0
+PB 1780 12 12 0
+PB 1780 12 16 0
+PB 1780 16 16 0
+BRDONE 1780 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1781 3 3 0
+PB 1781 3 5 0
+PB 1781 3 12 0
+PB 1781 3 16 0
+PB 1781 3 27 2
+PB 1781 5 5 0
+PB 1781 5 12 0
+PB 1781 5 16 2
+PB 1781 5 27 3
+PB 1781 12 12 0
+PB 1781 12 16 0
+PB 1781 12 27 0
+PB 1781 16 16 0
+PB 1781 16 27 0
+PB 1781 27 27 0
+BRDONE 1781 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.2s)
+PB 1782 3 3 0
+PB 1782 3 5 0
+PB 1782 3 12 0
+PB 1782 3 16 0
+PB 1782 3 27 2
+PB 1782 5 5 0
+PB 1782 5 12 0
+PB 1782 5 16 2
+PB 1782 5 27 3
+PB 1782 12 12 0
+PB 1782 12 16 0
+PB 1782 12 27 0
+PB 1782 16 16 0
+PB 1782 16 27 0
+PB 1782 27 27 0
+BRDONE 1782 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.2s)
+PB 1783 1 1 0
+PB 1783 1 11 0
+PB 1783 1 16 0
+PB 1783 11 11 0
+PB 1783 11 16 0
+PB 1783 16 16 0
+BRDONE 1783 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1784 1 1 0
+PB 1784 1 11 0
+PB 1784 1 16 0
+PB 1784 11 11 0
+PB 1784 11 16 0
+PB 1784 16 16 0
+BRDONE 1784 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1785 1 1 0
+PB 1785 1 11 0
+PB 1785 1 16 0
+PB 1785 11 11 0
+PB 1785 11 16 0
+PB 1785 16 16 0
+BRDONE 1785 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1786 1 1 0
+PB 1786 1 11 0
+PB 1786 1 16 0
+PB 1786 11 11 0
+PB 1786 11 16 0
+PB 1786 16 16 0
+BRDONE 1786 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1787 1 1 0
+PB 1787 1 11 0
+PB 1787 1 16 0
+PB 1787 11 11 0
+PB 1787 11 16 0
+PB 1787 16 16 0
+BRDONE 1787 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1788 1 1 0
+PB 1788 1 11 0
+PB 1788 1 16 0
+PB 1788 11 11 0
+PB 1788 11 16 0
+PB 1788 16 16 0
+BRDONE 1788 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1789 1 1 0
+PB 1789 1 11 0
+PB 1789 1 16 0
+PB 1789 11 11 0
+PB 1789 11 16 0
+PB 1789 16 16 0
+BRDONE 1789 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1790 1 1 0
+PB 1790 1 11 0
+PB 1790 1 16 0
+PB 1790 11 11 0
+PB 1790 11 16 0
+PB 1790 16 16 0
+BRDONE 1790 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1791 2 2 0
+PB 1791 2 11 0
+PB 1791 2 16 0
+PB 1791 11 11 0
+PB 1791 11 16 0
+PB 1791 16 16 0
+BRDONE 1791 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1792 2 2 0
+PB 1792 2 11 0
+PB 1792 2 16 0
+PB 1792 11 11 0
+PB 1792 11 16 0
+PB 1792 16 16 0
+BRDONE 1792 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1793 2 2 0
+PB 1793 2 11 0
+PB 1793 2 16 0
+PB 1793 11 11 0
+PB 1793 11 16 0
+PB 1793 16 16 0
+BRDONE 1793 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1794 2 2 0
+PB 1794 2 11 0
+PB 1794 2 16 0
+PB 1794 11 11 0
+PB 1794 11 16 0
+PB 1794 16 16 0
+BRDONE 1794 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1795 2 2 0
+PB 1795 2 11 0
+PB 1795 2 16 0
+PB 1795 11 11 0
+PB 1795 11 16 0
+PB 1795 16 16 0
+BRDONE 1795 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1796 2 2 0
+PB 1796 2 11 0
+PB 1796 2 16 0
+PB 1796 11 11 0
+PB 1796 11 16 0
+PB 1796 16 16 0
+BRDONE 1796 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1797 2 2 0
+PB 1797 2 11 0
+PB 1797 2 16 0
+PB 1797 11 11 0
+PB 1797 11 16 0
+PB 1797 16 16 0
+BRDONE 1797 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1798 2 2 0
+PB 1798 2 11 0
+PB 1798 2 16 0
+PB 1798 11 11 0
+PB 1798 11 16 0
+PB 1798 16 16 0
+BRDONE 1798 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1799 1 1 0
+PB 1799 1 10 0
+PB 1799 1 16 0
+PB 1799 10 10 0
+PB 1799 10 16 0
+PB 1799 16 16 0
+BRDONE 1799 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1800 1 1 0
+PB 1800 1 10 0
+PB 1800 1 16 0
+PB 1800 10 10 0
+PB 1800 10 16 0
+PB 1800 16 16 0
+BRDONE 1800 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1801 1 1 0
+PB 1801 1 10 0
+PB 1801 1 16 0
+PB 1801 10 10 0
+PB 1801 10 16 0
+PB 1801 16 16 0
+BRDONE 1801 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1802 1 1 0
+PB 1802 1 10 0
+PB 1802 1 16 0
+PB 1802 10 10 0
+PB 1802 10 16 0
+PB 1802 16 16 0
+BRDONE 1802 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1803 3 3 0
+PB 1803 3 10 0
+PB 1803 3 16 0
+PB 1803 10 10 0
+PB 1803 10 16 0
+PB 1803 16 16 0
+BRDONE 1803 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1804 3 3 0
+PB 1804 3 10 0
+PB 1804 3 16 0
+PB 1804 10 10 0
+PB 1804 10 16 0
+PB 1804 16 16 0
+BRDONE 1804 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1805 4 4 0
+PB 1805 4 10 0
+PB 1805 4 16 0
+PB 1805 10 10 0
+PB 1805 10 16 0
+PB 1805 16 16 0
+BRDONE 1805 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1806 4 4 0
+PB 1806 4 10 0
+PB 1806 4 16 0
+PB 1806 10 10 0
+PB 1806 10 16 0
+PB 1806 16 16 0
+BRDONE 1806 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1807 4 4 0
+PB 1807 4 10 0
+PB 1807 4 16 0
+PB 1807 10 10 0
+PB 1807 10 16 0
+PB 1807 16 16 0
+BRDONE 1807 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1808 4 4 0
+PB 1808 4 10 0
+PB 1808 4 16 0
+PB 1808 10 10 0
+PB 1808 10 16 0
+PB 1808 16 16 0
+BRDONE 1808 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1809 4 4 0
+PB 1809 4 10 0
+PB 1809 4 16 0
+PB 1809 10 10 0
+PB 1809 10 16 0
+PB 1809 16 16 0
+BRDONE 1809 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1810 4 4 0
+PB 1810 4 10 0
+PB 1810 4 16 0
+PB 1810 10 10 0
+PB 1810 10 16 0
+PB 1810 16 16 0
+BRDONE 1810 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1811 4 4 0
+PB 1811 4 10 0
+PB 1811 4 16 0
+PB 1811 10 10 0
+PB 1811 10 16 0
+PB 1811 16 16 0
+BRDONE 1811 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1812 4 4 0
+PB 1812 4 10 0
+PB 1812 4 16 0
+PB 1812 10 10 0
+PB 1812 10 16 0
+PB 1812 16 16 0
+BRDONE 1812 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1813 1 1 0
+PB 1813 1 7 0
+PB 1813 1 9 0
+PB 1813 1 16 0
+PB 1813 1 24 0
+PB 1813 7 7 0
+PB 1813 7 9 0
+PB 1813 7 16 0
+PB 1813 7 24 2
+PB 1813 9 9 0
+PB 1813 9 16 2
+PB 1813 9 24 3
+PB 1813 16 16 0
+PB 1813 16 24 0
+PB 1813 24 24 0
+BRDONE 1813 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.1s)
+PB 1814 1 1 0
+PB 1814 1 7 0
+PB 1814 1 9 0
+PB 1814 1 16 0
+PB 1814 1 24 0
+PB 1814 7 7 0
+PB 1814 7 9 0
+PB 1814 7 16 0
+PB 1814 7 24 2
+PB 1814 9 9 0
+PB 1814 9 16 2
+PB 1814 9 24 3
+PB 1814 16 16 0
+PB 1814 16 24 0
+PB 1814 24 24 0
+BRDONE 1814 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.1s)
+PB 1815 1 1 0
+PB 1815 1 7 0
+PB 1815 1 16 0
+PB 1815 7 7 0
+PB 1815 7 16 0
+PB 1815 16 16 0
+BRDONE 1815 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1816 1 1 0
+PB 1816 1 7 0
+PB 1816 1 16 0
+PB 1816 7 7 0
+PB 1816 7 16 0
+PB 1816 16 16 0
+BRDONE 1816 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1817 2 2 0
+PB 1817 2 7 0
+PB 1817 2 16 0
+PB 1817 7 7 0
+PB 1817 7 16 0
+PB 1817 16 16 0
+BRDONE 1817 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1818 2 2 0
+PB 1818 2 7 0
+PB 1818 2 16 0
+PB 1818 7 7 0
+PB 1818 7 16 0
+PB 1818 16 16 0
+BRDONE 1818 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1819 1 1 0
+PB 1819 1 4 0
+PB 1819 1 15 0
+PB 1819 1 20 2
+PB 1819 4 4 0
+PB 1819 4 15 2
+PB 1819 4 20 0
+PB 1819 15 15 0
+PB 1819 15 20 3
+PB 1819 20 20 0
+BRDONE 1819 N=1 dim=1 live=4 units_ok=true pairs=10 obstructed=3 cok=44 (0.2s)
+PB 1820 7 7 0
+PB 1820 7 10 0
+PB 1820 7 12 0
+PB 1820 7 15 1
+PB 1820 7 20 2
+PB 1820 10 10 0
+PB 1820 10 12 0
+PB 1820 10 15 2
+PB 1820 10 20 2
+PB 1820 12 12 0
+PB 1820 12 15 2
+PB 1820 12 20 1
+PB 1820 15 15 0
+PB 1820 15 20 3
+PB 1820 20 20 0
+BRDONE 1820 N=1 dim=2 live=5 units_ok=true pairs=15 obstructed=7 cok=45 (0.2s)
+PB 1821 13 13 0
+PB 1821 13 15 0
+PB 1821 13 20 0
+PB 1821 15 15 0
+PB 1821 15 20 3
+PB 1821 20 20 0
+BRDONE 1821 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 1822 13 13 0
+PB 1822 13 15 0
+PB 1822 13 20 0
+PB 1822 15 15 0
+PB 1822 15 20 3
+PB 1822 20 20 0
+BRDONE 1822 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 1823 13 13 0
+PB 1823 13 15 0
+PB 1823 13 20 0
+PB 1823 15 15 0
+PB 1823 15 20 3
+PB 1823 20 20 0
+BRDONE 1823 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 1824 3 3 0
+PB 1824 3 7 0
+PB 1824 3 14 0
+PB 1824 3 21 2
+PB 1824 7 7 0
+PB 1824 7 14 2
+PB 1824 7 21 0
+PB 1824 14 14 0
+PB 1824 14 21 3
+PB 1824 21 21 0
+BRDONE 1824 N=1 dim=1 live=4 units_ok=true pairs=10 obstructed=3 cok=44 (0.2s)
+PB 1825 4 4 0
+PB 1825 4 8 0
+PB 1825 4 11 0
+PB 1825 4 14 1
+PB 1825 4 21 2
+PB 1825 8 8 0
+PB 1825 8 11 0
+PB 1825 8 14 2
+PB 1825 8 21 2
+PB 1825 11 11 0
+PB 1825 11 14 2
+PB 1825 11 21 1
+PB 1825 14 14 0
+PB 1825 14 21 3
+PB 1825 21 21 0
+BRDONE 1825 N=1 dim=2 live=5 units_ok=true pairs=15 obstructed=7 cok=45 (0.2s)
+PB 1826 1 1 0
+PB 1826 1 13 0
+PB 1826 13 13 0
+BRDONE 1826 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1827 2 2 0
+PB 1827 2 13 0
+PB 1827 13 13 0
+BRDONE 1827 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1828 3 3 0
+PB 1828 3 13 0
+PB 1828 13 13 0
+BRDONE 1828 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1829 4 4 0
+PB 1829 4 13 0
+PB 1829 13 13 0
+BRDONE 1829 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1830 1 1 0
+PB 1830 1 6 0
+PB 1830 1 13 0
+PB 1830 1 26 2
+PB 1830 6 6 0
+PB 1830 6 13 2
+PB 1830 6 26 3
+PB 1830 13 13 0
+PB 1830 13 26 0
+PB 1830 26 26 0
+BRDONE 1830 N=1 dim=1 live=4 units_ok=true pairs=10 obstructed=3 cok=44 (0.2s)
+PB 1831 7 7 0
+PB 1831 7 13 0
+PB 1831 13 13 0
+BRDONE 1831 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1832 7 7 0
+PB 1832 7 13 0
+PB 1832 13 13 0
+BRDONE 1832 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1833 8 8 0
+PB 1833 8 13 0
+PB 1833 13 13 0
+BRDONE 1833 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1834 4 4 0
+PB 1834 4 9 0
+PB 1834 4 13 0
+PB 1834 4 24 2
+PB 1834 9 9 0
+PB 1834 9 13 2
+PB 1834 9 24 3
+PB 1834 13 13 0
+PB 1834 13 24 0
+PB 1834 24 24 0
+BRDONE 1834 N=1 dim=1 live=4 units_ok=true pairs=10 obstructed=3 cok=44 (0.1s)
+PB 1835 11 11 0
+PB 1835 11 13 0
+PB 1835 13 13 0
+BRDONE 1835 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1836 12 12 0
+PB 1836 12 13 0
+PB 1836 13 13 0
+BRDONE 1836 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1837 12 12 0
+PB 1837 12 13 0
+PB 1837 13 13 0
+BRDONE 1837 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1838 2 2 0
+PB 1838 2 12 0
+PB 1838 2 13 0
+PB 1838 12 12 0
+PB 1838 12 13 0
+PB 1838 13 13 0
+BRDONE 1838 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1839 2 2 0
+PB 1839 2 12 0
+PB 1839 2 13 0
+PB 1839 12 12 0
+PB 1839 12 13 0
+PB 1839 13 13 0
+BRDONE 1839 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1840 2 2 0
+PB 1840 2 12 0
+PB 1840 2 13 0
+PB 1840 12 12 0
+PB 1840 12 13 0
+PB 1840 13 13 0
+BRDONE 1840 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1841 2 2 0
+PB 1841 2 12 0
+PB 1841 2 13 0
+PB 1841 12 12 0
+PB 1841 12 13 0
+PB 1841 13 13 0
+BRDONE 1841 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1842 2 2 0
+PB 1842 2 12 0
+PB 1842 2 13 0
+PB 1842 12 12 0
+PB 1842 12 13 0
+PB 1842 13 13 0
+BRDONE 1842 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1843 2 2 0
+PB 1843 2 12 0
+PB 1843 2 13 0
+PB 1843 12 12 0
+PB 1843 12 13 0
+PB 1843 13 13 0
+BRDONE 1843 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1844 2 2 0
+PB 1844 2 12 0
+PB 1844 2 13 0
+PB 1844 12 12 0
+PB 1844 12 13 0
+PB 1844 13 13 0
+BRDONE 1844 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1845 2 2 0
+PB 1845 2 12 0
+PB 1845 2 13 0
+PB 1845 12 12 0
+PB 1845 12 13 0
+PB 1845 13 13 0
+BRDONE 1845 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1846 3 3 0
+PB 1846 3 12 0
+PB 1846 3 13 0
+PB 1846 12 12 0
+PB 1846 12 13 0
+PB 1846 13 13 0
+BRDONE 1846 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1847 3 3 0
+PB 1847 3 12 0
+PB 1847 3 13 0
+PB 1847 12 12 0
+PB 1847 12 13 0
+PB 1847 13 13 0
+BRDONE 1847 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1848 3 3 0
+PB 1848 3 12 0
+PB 1848 3 13 0
+PB 1848 12 12 0
+PB 1848 12 13 0
+PB 1848 13 13 0
+BRDONE 1848 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+
+Total time: 43.310 seconds, Total memory usage: 32.09MB

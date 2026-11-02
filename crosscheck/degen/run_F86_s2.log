@@ -1,0 +1,3 @@
+ -- setting random seed to 2
+F86: 0 K_Q limits in 6000 random degenerations (1 skipped: a denominator vanished at the random base point)
+EXIT 0

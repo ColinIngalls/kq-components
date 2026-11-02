@@ -1,0 +1,59 @@
+Magma V2.25-7     Sun Nov  1 2026 09:12:14 on ottawa   [Seed = 3832137403]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "memb_NookD5__066.m"
+KNOWN NookD5 rank_R=6 dim_omega=1 (5.0E-2s)
+KNOWN NookD5 eta [
+-1/u^2,
+-u^6,
+-u^2,
+-1/u^6
+] (file: [
+1,
+1,
+1,
+1
+])
+KMATCH NookD5 st066_21111_5 pi=[ 3, 1, 4, 2 ] rho=1
+KMATCH NookD5 st066_21111_7 pi=[ 4, 2, 3, 1 ] rho=1
+KRESULT NookD5 stratum 66 twisted=false members_of [ st066_21111_5, 
+st066_21111_7 ] (0.1s)
+KWHY NookD5 {* ideal:st066_21111_1^^2, ideal:st066_21111_10^^2, 
+ideal:st066_21111_11^^2, ideal:st066_21111_2^^2, ideal:st066_21111_3^^2, 
+ideal:st066_21111_4^^2, ideal:st066_21111_5, ideal:st066_21111_6^^2, 
+ideal:st066_21111_7, ideal:st066_21111_8^^2, ideal:st066_21111_9^^2, support^^22
+*}
+KSUPPORT NookD5 [
+[ 1, 1, 1, 2 ],
+[ 1, 1, 2, 1 ],
+[ 1, 2, 1, 1 ],
+[ 1, 2, 3, 4 ],
+[ 1, 2, 4, 3 ],
+[ 1, 3, 2, 4 ],
+[ 1, 3, 4, 2 ],
+[ 1, 4, 2, 3 ],
+[ 1, 4, 3, 2 ],
+[ 2, 1, 1, 1 ],
+[ 2, 1, 3, 4 ],
+[ 2, 1, 4, 3 ],
+[ 2, 3, 1, 4 ],
+[ 2, 3, 4, 1 ],
+[ 2, 4, 1, 3 ],
+[ 2, 4, 2, 4 ],
+[ 2, 4, 3, 1 ],
+[ 3, 1, 2, 4 ],
+[ 3, 1, 4, 2 ],
+[ 3, 2, 1, 4 ],
+[ 3, 2, 4, 1 ],
+[ 3, 4, 1, 2 ],
+[ 3, 4, 2, 1 ],
+[ 4, 1, 2, 3 ],
+[ 4, 1, 3, 2 ],
+[ 4, 2, 1, 3 ],
+[ 4, 2, 3, 1 ],
+[ 4, 2, 4, 2 ],
+[ 4, 3, 1, 2 ],
+[ 4, 3, 2, 1 ]
+]
+
+Total time: 1.370 seconds, Total memory usage: 32.09MB

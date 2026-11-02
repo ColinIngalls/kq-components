@@ -1,0 +1,7 @@
+ -- setting random seed to 1
+=== CLASS b35 N 1 S {{-1, 1, -1, 1}, {2, 0, -1, -1}}
+CORR b35 S'={} cosetdim 6 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.118193 s)
+CORR b35 S'={{-1, 1, -1, 1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.122105 s)
+CORR b35 S'={{2, 0, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.132512 s)
+CORR b35 S'={{-1, 1, -1, 1}, {2, 0, -1, -1}} cosetdim 2 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.20967 s)
+ALLDONE

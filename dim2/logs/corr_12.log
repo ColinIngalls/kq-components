@@ -1,0 +1,7 @@
+ -- setting random seed to 1
+=== CLASS b51 N 1 S {{2, -1, -1, 0}, {2, 0, -1, -1}}
+CORR b51 S'={} cosetdim 6 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.113677 s)
+CORR b51 S'={{2, -1, -1, 0}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.130272 s)
+CORR b51 S'={{2, 0, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.129949 s)
+CORR b51 S'={{2, -1, -1, 0}, {2, 0, -1, -1}} cosetdim 2 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.183228 s)
+ALLDONE

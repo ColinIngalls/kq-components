@@ -1,0 +1,30 @@
+Magma V2.25-7     Sun Nov  1 2026 09:21:43 on ottawa   [Seed = 3376736706]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "eta_NookD7b0033.m"
+KNOWN NookD7b0033 rank_R=6 dim_omega=1 (0.3s)
+KETA NookD7b0033 [
+(z + 1)/u,
+-u^3,
+-z/u,
+-1/u
+] (file: [
+1,
+1,
+1,
+1
+])
+KATOMS NookD7b0033 [
+[ 0, 1, 0, 3 ],
+[ 0, 1, 3, 0 ],
+[ 1, 1, 1, 1 ],
+[ 3, 1, 0, 0 ]
+]
+KSUPP NookD7b0033 [
+[ 0, 1, 0, 3 ],
+[ 0, 1, 3, 0 ],
+[ 1, 1, 1, 1 ],
+[ 3, 1, 0, 0 ]
+]
+
+Total time: 1.620 seconds, Total memory usage: 32.09MB

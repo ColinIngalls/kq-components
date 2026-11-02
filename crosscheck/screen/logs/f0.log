@@ -1,0 +1,4 @@
+FAM F1 st001_111111_1 N 1 vars {p_1, s1, p_4, p_3, s2, p_2, s3}
+   HIT dim 7 rank 6 allq_nonzero true: {z-1}
+      Q (q12,q13,q14,q23,q24,q34) = {(-p_1)/(s1*p_4), (-p_3)/(s2*p_2), (-p_2*p_4)/(s3*p_1*p_3), (-p_1)/p_3, (-p_3)/p_4, (-p_1)/p_2}
+EXIT 0

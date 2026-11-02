@@ -1,0 +1,41 @@
+Magma V2.25-7     Sat Oct 31 2026 08:51:17 on ottawa   [Seed = 3596179525]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "cone.m"
+Loading "../kq_lib.m"
+Loading "../branches_data.m"
+Loading "d2_data.m"
+=== CONE b1193: HH2 classes 8: [
+<[ 0, 0, 0, 0 ], 1>,
+<[ 0, 0, 0, 0 ], 2>,
+<[ 0, 0, 0, 0 ], 3>,
+<[ 0, 0, 0, 0 ], 4>,
+<[ 0, 0, 0, 0 ], 5>,
+<[ 0, 0, 0, 0 ], 6>,
+<[ -1, -1, 1, 1 ], 1>,
+<[ 1, 1, -1, -1 ], 1>
+]
+nonzero beta pairs: [ <1, 8>, <2, 7>, <2, 8>, <3, 7>, <3, 8>, <4, 7>, <4, 8>, <5, 7>, <5, 8>, <6, 7>, <7, 8> ]
+quadrics: span 5
+cone components: 3
+  COMP dim 6  vanishing classes [
+<[ -1, -1, 1, 1 ], 1>,
+<[ 1, 1, -1, -1 ], 1>
+]
+     gens []
+  COMP dim 5  vanishing classes [
+<[ -1, -1, 1, 1 ], 1>
+]
+     gens [
+$.2 + 9747/404600*$.3 + 171/20825*$.4 + 152/357*$.5,
+$.1 + 8/245*$.4 + 320/189*$.5
+]
+  COMP dim 5  vanishing classes [
+<[ 1, 1, -1, -1 ], 1>
+]
+     gens [
+$.3 + 27200/1539*$.5 - 40/9*$.6,
+$.2 + 171/20825*$.4 + 1083/10115*$.6
+]
+
+Total time: 0.900 seconds, Total memory usage: 32.09MB

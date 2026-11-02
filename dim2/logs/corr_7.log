@@ -1,0 +1,11 @@
+ -- setting random seed to 1
+=== CLASS b32 N 3 S {{-1, 0, -1, 2}, {-1, 0, 2, -1}, {2, 0, -1, -1}}
+CORR b32 S'={} cosetdim 6 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.109979 s)
+CORR b32 S'={{-1, 0, -1, 2}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.124611 s)
+CORR b32 S'={{-1, 0, 2, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.130962 s)
+CORR b32 S'={{2, 0, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.205955 s)
+CORR b32 S'={{-1, 0, -1, 2}, {-1, 0, 2, -1}} cosetdim 2 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.106407 s)
+CORR b32 S'={{-1, 0, -1, 2}, {2, 0, -1, -1}} cosetdim 2 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.108312 s)
+CORR b32 S'={{-1, 0, 2, -1}, {2, 0, -1, -1}} cosetdim 2 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0886817 s)
+CORR b32 S'={{-1, 0, -1, 2}, {-1, 0, 2, -1}, {2, 0, -1, -1}} cosetdim 2 corrW {{0, 0, 0, 0}} #c 6 -> FLAT soldim 2 naive_ok true  (4.08549 s)
+ALLDONE

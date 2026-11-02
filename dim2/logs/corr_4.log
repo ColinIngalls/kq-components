@@ -1,0 +1,19 @@
+ -- setting random seed to 1
+=== CLASS b27 N 2 S {{-1, -1, 1, 1}, {0, 2, -1, -1}, {1, 1, -1, -1}, {2, 0, -1, -1}}
+CORR b27 S'={} cosetdim 6 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.059448 s)
+CORR b27 S'={{-1, -1, 1, 1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0705793 s)
+CORR b27 S'={{0, 2, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0764338 s)
+CORR b27 S'={{1, 1, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.167716 s)
+CORR b27 S'={{2, 0, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0815703 s)
+CORR b27 S'={{-1, -1, 1, 1}, {0, 2, -1, -1}} cosetdim 2 corrW {{-1, 1, 0, 0}} #c 3 -> NOFLAT  (.0559086 s)
+CORR b27 S'={{-1, -1, 1, 1}, {1, 1, -1, -1}} cosetdim 3 corrW {{0, 0, 0, 0}} #c 6 -> NOFLAT  (.63735 s)
+   sub: + live {0, 2, -1, -1} (cosetdim 2, live {{-1, -1, 1, 1}, {0, 2, -1, -1}, {1, 1, -1, -1}, {2, 0, -1, -1}}) -> NOFLAT
+   sub: + live {2, 0, -1, -1} (cosetdim 2, live {{-1, -1, 1, 1}, {0, 2, -1, -1}, {1, 1, -1, -1}, {2, 0, -1, -1}}) -> NOFLAT
+CORR b27 S'={{0, 2, -1, -1}, {1, 1, -1, -1}} cosetdim 3 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0640001 s)
+CORR b27 S'={{-1, -1, 1, 1}, {2, 0, -1, -1}} cosetdim 2 corrW {{1, -1, 0, 0}} #c 3 -> NOFLAT  (.0451356 s)
+CORR b27 S'={{0, 2, -1, -1}, {2, 0, -1, -1}} cosetdim 3 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.126858 s)
+CORR b27 S'={{1, 1, -1, -1}, {2, 0, -1, -1}} cosetdim 3 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0620185 s)
+CORR b27 S'={{-1, -1, 1, 1}, {0, 2, -1, -1}, {1, 1, -1, -1}} cosetdim 2 corrW {{0, 0, 0, 0}, {-1, 1, 0, 0}} #c 9 -> NOFLAT  (1.45686 s)
+
+
+ *** out of memory trying to allocate 840 bytes, exiting ***

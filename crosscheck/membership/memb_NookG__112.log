@@ -1,0 +1,63 @@
+Magma V2.25-7     Sun Nov  1 2026 09:14:17 on ottawa   [Seed = 665453818]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "memb_NookG__112.m"
+KNOWN NookG rank_R=6 dim_omega=1 (0.2s)
+KNOWN NookG eta [
+-1,
+-1/a*b*c,
+-a/b/c,
+-1
+] (file: [
+1,
+1,
+1,
+1
+])
+KMATCH NookG st112_222_1 pi=[ 4, 1, 2, 3 ] rho=-1
+KMATCH NookG st112_222_1 pi=[ 4, 2, 1, 3 ] rho=-1
+KMATCH NookG st112_222_1 pi=[ 3, 1, 2, 4 ] rho=-1
+KMATCH NookG st112_222_1 pi=[ 3, 2, 1, 4 ] rho=-1
+KRESULT NookG stratum 112 twisted=false members_of [ st112_222_1 ] (1.1s)
+KWHY NookG {* ideal:st112_222_10g1^^4, ideal:st112_222_10g2^^4, 
+ideal:st112_222_6^^4, ideal:st112_222_7^^4, ideal:st112_222_8g1^^4, 
+ideal:st112_222_8g2^^4, ideal:st112_222_9^^4, ideal:st112_411_10^^4, support^^20
+*}
+KSUPPORT NookG [
+[ 1, 1, 1, 4 ],
+[ 1, 1, 4, 1 ],
+[ 1, 2, 3, 4 ],
+[ 1, 2, 4, 3 ],
+[ 1, 3, 2, 4 ],
+[ 1, 3, 4, 2 ],
+[ 1, 4, 1, 1 ],
+[ 1, 4, 1, 4 ],
+[ 1, 4, 2, 3 ],
+[ 1, 4, 3, 2 ],
+[ 1, 4, 4, 4 ],
+[ 2, 1, 3, 4 ],
+[ 2, 1, 4, 3 ],
+[ 2, 3, 1, 4 ],
+[ 2, 3, 4, 1 ],
+[ 2, 4, 1, 3 ],
+[ 2, 4, 3, 1 ],
+[ 3, 1, 2, 4 ],
+[ 3, 1, 4, 2 ],
+[ 3, 2, 1, 4 ],
+[ 3, 2, 4, 1 ],
+[ 3, 4, 1, 2 ],
+[ 3, 4, 2, 1 ],
+[ 4, 1, 1, 1 ],
+[ 4, 1, 2, 3 ],
+[ 4, 1, 3, 2 ],
+[ 4, 1, 4, 1 ],
+[ 4, 1, 4, 4 ],
+[ 4, 2, 1, 3 ],
+[ 4, 2, 3, 1 ],
+[ 4, 3, 1, 2 ],
+[ 4, 3, 2, 1 ],
+[ 4, 4, 1, 4 ],
+[ 4, 4, 4, 1 ]
+]
+
+Total time: 2.970 seconds, Total memory usage: 126.31MB

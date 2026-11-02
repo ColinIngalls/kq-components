@@ -1,0 +1,7 @@
+ -- setting random seed to 1
+=== CLASS b1193 N 1 S {{-1, -1, 1, 1}, {1, 1, -1, -1}}
+CORR b1193 S'={} cosetdim 6 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.11716 s)
+CORR b1193 S'={{-1, -1, 1, 1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.127834 s)
+CORR b1193 S'={{1, 1, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.121975 s)
+CORR b1193 S'={{-1, -1, 1, 1}, {1, 1, -1, -1}} cosetdim 3 corrW {{0, 0, 0, 0}} #c 6 -> NOFLAT  (1.19682 s)
+ALLDONE

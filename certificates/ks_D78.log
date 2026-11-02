@@ -1,0 +1,13 @@
+D7 generic rank [RV;VR] = 44 (want 44)
+KS D7 at {3/2, 5/7, 2, -3, 7/5}: tangent 17, orbit 14, HH2_0 3, family rank 3  => COMPONENT, smooth point
+KS D7 at {-4/3, 9/2, 1/3, 5, -2}: tangent 17, orbit 14, HH2_0 3, family rank 3  => COMPONENT, smooth point
+D8 generic rank [RV;VR] = 44 (want 44): exact degree-3 flatness over Q(u,v,s)
+KS D8 at {5, 7, 3/2}: tangent 17, orbit 14, HH2_0 3, family rank 3  => COMPONENT, smooth point
+KS D8 at {-3/2, 11/4, 2/3}: tangent 17, orbit 14, HH2_0 3, family rank 3  => COMPONENT, smooth point
+D8 relations (normalised):
+  (1)*x1*x2 + (1)*x2*x1 + ((-2*a2*s)/a1)*x3*x4
+  ((-a1^3)/(a1^2*a2-a2*s^2))*x1*x3 + ((-s)/(a1^2-s^2))*x2*x3 + (1)*x3*x1
+  ((-a2)/a1)*x1*x4 + (a2*s/a1^2)*x2*x4 + (1)*x4*x1
+  ((-a1^2*s)/(a1^2*a2-a2*s^2))*x1*x3 + ((-a1)/(a1^2-s^2))*x2*x3 + (1)*x3*x2
+  (s)*x1*x4 + (-a1)*x2*x4 + (1)*x4*x2
+  (1)*x1*x1 + (1)*x2*x2 + ((-a1^2*a2-a2*s^2)/a1^2)*x3*x4 + (1)*x4*x3

@@ -1,0 +1,16 @@
+ -- setting random seed to 1
+p 0 seed 1 point {5, 7}
+syzygy dim at the point: 4
+pivots {2, 3, 7, 15}
+gauge directions {(1,2), (2,1)}; rank 2; slice c = 0: {c_5 r2 x2x3 g[-1, 1, 0, 0], c_9 r4 x1x3 g[1, -1, 0, 0]}
+ZERO {c_4 r1 x1x2 g[0, 0, 0, 0], c_6 r2 x1x3 g[0, 0, 0, 0], c_8 r3 x1x4 g[0, 0, 0, 0]}
+FIXED {c_13 r6 x1x1 g[2, 0, -1, -1], c_15 r6 x2x2 g[0, 2, -1, -1]} := {1, 1}
+#c 14  #Y 50  #eqs 269, setup .0210588 s
+gb: 109 elements, codim 69, 35.7697 s
+PTDIM 3 degree 10, 35.787 s
+PTVERDICT dim 3 35.7871 s
+c-ideal: dim 3 degree 2
+--- comp dim 3 deg 2
+{c_15-1, c_13-1, c_11, c_9, c_8, c_7, c_6, c_5, c_4, c_3, c_2, c_1, c_10*c_12-5*c_10-c_12}
+    t1->0 limit: {c_15-1, c_13-1, c_11, c_9, c_8, c_7, c_6, c_5, c_4, c_3, c_2, c_1, c_10*c_12-5*c_10-c_12} dim 3
+EXIT 0

@@ -1,0 +1,20 @@
+# run_var.sh on m2box 2026-10-29 (grim_var.m on grim_sample.m: the 95 branches with a disagreement + 60 random others)
+# VAR[i] multiplies the exponent of the i-th product of Grimley's Q (0 = factor dropped); BSIGN = sign of g o f in the bracket
+VARIANT [ 1, 1, 1, 1, 1, 1, 1, 1 ] BSIGN 1 agree=2884 disagree=132   (as printed)
+VARIANT [ 1, 1, 1, 1, 1, 1, 1, 1 ] BSIGN -1 agree=2919 disagree=97
+VARIANT [ -1, 1, 1, 1, 1, 1, 1, 1 ] BSIGN 1 agree=2902 disagree=114
+VARIANT [ 1, -1, 1, 1, 1, 1, 1, 1 ] BSIGN 1 agree=2888 disagree=128
+VARIANT [ 1, 1, -1, 1, 1, 1, 1, 1 ] BSIGN 1 agree=2891 disagree=125
+VARIANT [ 1, 1, 1, -1, 1, 1, 1, 1 ] BSIGN 1 agree=2889 disagree=127
+VARIANT [ 1, 1, 1, 1, -1, 1, 1, 1 ] BSIGN 1 agree=2884 disagree=132
+VARIANT [ 1, 1, 1, 1, 1, -1, 1, 1 ] BSIGN 1 agree=2884 disagree=132
+VARIANT [ 1, 1, 1, 1, 1, 1, -1, 1 ] BSIGN 1 agree=2911 disagree=105
+VARIANT [ 1, 1, 1, 1, 1, 1, 1, -1 ] BSIGN 1 agree=2900 disagree=116
+VARIANT [ 0, 1, 1, 1, 1, 1, 1, 1 ] BSIGN 1 agree=2868 disagree=148
+VARIANT [ 1, 0, 1, 1, 1, 1, 1, 1 ] BSIGN 1 agree=2912 disagree=104
+VARIANT [ 1, 1, 0, 1, 1, 1, 1, 1 ] BSIGN 1 agree=2890 disagree=126
+VARIANT [ 1, 1, 1, 0, 1, 1, 1, 1 ] BSIGN 1 agree=2870 disagree=146
+VARIANT [ 1, 1, 1, 1, 0, 1, 1, 1 ] BSIGN 1 agree=2955 disagree=61
+VARIANT [ 1, 1, 1, 1, 1, 0, 1, 1 ] BSIGN 1 agree=2903 disagree=113
+VARIANT [ 1, 1, 1, 1, 1, 1, 0, 1 ] BSIGN 1 agree=2903 disagree=113
+VARIANT [ 1, 1, 1, 1, 1, 1, 1, 0 ] BSIGN 1 agree=2900 disagree=116

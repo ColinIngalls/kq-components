@@ -1,0 +1,4 @@
+Task 2(b) vs exact (all branches, all pairs of live nonzero weights incl. g = d):
+  ('agree', 'obstr') 1476
+  ('agree', 'unobstr') 18198
+joint spans per (branch, target weight): {'agree': 18602} []

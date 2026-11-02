@@ -1,0 +1,7 @@
+ -- setting random seed to 1
+=== CLASS b25 N 2 S {{-1, -1, 0, 2}, {2, 0, -1, -1}}
+CORR b25 S'={} cosetdim 6 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.106323 s)
+CORR b25 S'={{-1, -1, 0, 2}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.127796 s)
+CORR b25 S'={{2, 0, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.128697 s)
+CORR b25 S'={{-1, -1, 0, 2}, {2, 0, -1, -1}} cosetdim 2 corrW {{1, -1, -1, 1}} #c 1 -> FLAT soldim 0 naive_ok false  (.196144 s)
+ALLDONE

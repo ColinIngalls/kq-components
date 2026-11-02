@@ -1,0 +1,69 @@
+Magma V2.25-7     Sat Oct 31 2026 08:51:17 on ottawa   [Seed = 3512622914]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "cone.m"
+Loading "../kq_lib.m"
+Loading "../branches_data.m"
+Loading "d2_data.m"
+=== CONE b28: HH2 classes 9: [
+<[ 0, 0, 0, 0 ], 1>,
+<[ 0, 0, 0, 0 ], 2>,
+<[ 0, 0, 0, 0 ], 3>,
+<[ 0, 0, 0, 0 ], 4>,
+<[ 0, 0, 0, 0 ], 5>,
+<[ 0, 0, 0, 0 ], 6>,
+<[ -1, -1, 1, 1 ], 1>,
+<[ 0, 2, -1, -1 ], 1>,
+<[ 2, 0, -1, -1 ], 1>
+]
+nonzero beta pairs: [ <1, 8>, <1, 9>, <2, 7>, <2, 8>, <2, 9>, <3, 7>, <3, 8>, <3, 9>, <4, 7>, <4, 8>, <4, 9>, <5, 7>, <5, 8>, <5, 9>, <6, 7> ]
+quadrics: span 6
+cone components: 6
+  COMP dim 6  vanishing classes [
+<[ -1, -1, 1, 1 ], 1>,
+<[ 0, 2, -1, -1 ], 1>,
+<[ 2, 0, -1, -1 ], 1>
+]
+     gens []
+  COMP dim 5  vanishing classes [
+<[ -1, -1, 1, 1 ], 1>,
+<[ 2, 0, -1, -1 ], 1>
+]
+     gens [
+$.4 + 4*$.5,
+$.1 + 29/37*$.2 + 37/116*$.3
+]
+  COMP dim 5  vanishing classes [
+<[ -1, -1, 1, 1 ], 1>,
+<[ 0, 2, -1, -1 ], 1>
+]
+     gens [
+$.2 + 1369/3364*$.3,
+$.1 - 1/4*$.4 - $.5
+]
+  COMP dim 5  vanishing classes [
+<[ 0, 0, 0, 0 ], 1>,
+<[ -1, -1, 1, 1 ], 1>
+]
+     gens [
+$.4 + 4*$.5,
+$.2 + 1369/3364*$.3
+]
+  COMP dim 5  vanishing classes [
+<[ 0, 0, 0, 0 ], 1>
+]
+     gens [
+$.4 + 4*$.5,
+$.3 + 116/37*$.5 - 2*$.6,
+$.2 - 37/29*$.5 + 1369/1682*$.6
+]
+  COMP dim 5  vanishing classes [
+<[ 0, 2, -1, -1 ], 1>,
+<[ 2, 0, -1, -1 ], 1>
+]
+     gens [
+$.3 + 116/37*$.5 - 2*$.6,
+$.2 + 37/116*$.4 + 1369/1682*$.6
+]
+
+Total time: 0.870 seconds, Total memory usage: 32.09MB

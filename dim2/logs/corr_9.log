@@ -1,0 +1,38 @@
+ -- setting random seed to 1
+=== CLASS b36 N 1 S {{-1, 1, 0, 0}, {0, 2, -1, -1}, {1, -1, 0, 0}, {1, 1, -1, -1}, {2, 0, -1, -1}}
+CORR b36 S'={} cosetdim 6 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.106 s)
+CORR b36 S'={{-1, 1, 0, 0}} cosetdim 3 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.132058 s)
+CORR b36 S'={{0, 2, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.127937 s)
+CORR b36 S'={{1, -1, 0, 0}} cosetdim 3 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.198312 s)
+CORR b36 S'={{1, 1, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.111511 s)
+CORR b36 S'={{2, 0, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.107844 s)
+CORR b36 S'={{-1, 1, 0, 0}, {0, 2, -1, -1}} cosetdim 2 corrW {} #c 0 -> NOFLAT  (.0626698 s)
+CORR b36 S'={{-1, 1, 0, 0}, {1, -1, 0, 0}} cosetdim 3 corrW {{0, 0, 0, 0}} #c 6 -> NOFLAT  (1.62144 s)
+   sub: + live {0, 2, -1, -1} (cosetdim 2, live {{-1, 1, 0, 0}, {0, 2, -1, -1}, {1, -1, 0, 0}, {1, 1, -1, -1}, {2, 0, -1, -1}}) -> NOFLAT
+   sub: + live {1, 1, -1, -1} (cosetdim 2, live {{-1, 1, 0, 0}, {0, 2, -1, -1}, {1, -1, 0, 0}, {1, 1, -1, -1}, {2, 0, -1, -1}}) -> NOFLAT
+   sub: + live {2, 0, -1, -1} (cosetdim 2, live {{-1, 1, 0, 0}, {0, 2, -1, -1}, {1, -1, 0, 0}, {1, 1, -1, -1}, {2, 0, -1, -1}}) -> NOFLAT
+CORR b36 S'={{0, 2, -1, -1}, {1, -1, 0, 0}} cosetdim 2 corrW {{2, 0, -1, -1}, {1, 1, -1, -1}} #c 2 -> NOFLAT  (.0564267 s)
+CORR b36 S'={{-1, 1, 0, 0}, {1, 1, -1, -1}} cosetdim 2 corrW {{0, 2, -1, -1}} #c 1 -> NOFLAT  (.0532524 s)
+CORR b36 S'={{0, 2, -1, -1}, {1, 1, -1, -1}} cosetdim 3 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0764445 s)
+CORR b36 S'={{1, -1, 0, 0}, {1, 1, -1, -1}} cosetdim 2 corrW {{2, 0, -1, -1}} #c 1 -> NOFLAT  (.0518066 s)
+CORR b36 S'={{-1, 1, 0, 0}, {2, 0, -1, -1}} cosetdim 2 corrW {{0, 2, -1, -1}, {1, 1, -1, -1}} #c 2 -> NOFLAT  (.143991 s)
+CORR b36 S'={{0, 2, -1, -1}, {2, 0, -1, -1}} cosetdim 3 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0695314 s)
+CORR b36 S'={{1, -1, 0, 0}, {2, 0, -1, -1}} cosetdim 2 corrW {} #c 0 -> NOFLAT  (.0409796 s)
+CORR b36 S'={{1, 1, -1, -1}, {2, 0, -1, -1}} cosetdim 3 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0686453 s)
+CORR b36 S'={{-1, 1, 0, 0}, {0, 2, -1, -1}, {1, -1, 0, 0}} cosetdim 2 corrW {{0, 0, 0, 0}, {2, 0, -1, -1}, {1, 1, -1, -1}} #c 8 -> NOFLAT  (1.8621 s)
+CORR b36 S'={{-1, 1, 0, 0}, {0, 2, -1, -1}, {1, 1, -1, -1}} cosetdim 2 corrW {} #c 0 -> NOFLAT  (.0386808 s)
+CORR b36 S'={{-1, 1, 0, 0}, {1, -1, 0, 0}, {1, 1, -1, -1}} cosetdim 2 corrW {{0, 2, -1, -1}, {0, 0, 0, 0}, {2, 0, -1, -1}} #c 8 -> NOFLAT  (3.62572 s)
+CORR b36 S'={{0, 2, -1, -1}, {1, -1, 0, 0}, {1, 1, -1, -1}} cosetdim 2 corrW {{2, 0, -1, -1}} #c 1 -> NOFLAT  (.0367795 s)
+CORR b36 S'={{-1, 1, 0, 0}, {0, 2, -1, -1}, {2, 0, -1, -1}} cosetdim 2 corrW {{1, 1, -1, -1}} #c 1 -> NOFLAT  (.0488328 s)
+CORR b36 S'={{-1, 1, 0, 0}, {1, -1, 0, 0}, {2, 0, -1, -1}} cosetdim 2 corrW {{0, 2, -1, -1}, {0, 0, 0, 0}, {1, 1, -1, -1}} #c 8 -> NOFLAT  (2.62684 s)
+CORR b36 S'={{0, 2, -1, -1}, {1, -1, 0, 0}, {2, 0, -1, -1}} cosetdim 2 corrW {{1, 1, -1, -1}} #c 1 -> NOFLAT  (.0541942 s)
+CORR b36 S'={{-1, 1, 0, 0}, {1, 1, -1, -1}, {2, 0, -1, -1}} cosetdim 2 corrW {{0, 2, -1, -1}} #c 1 -> NOFLAT  (.0383874 s)
+CORR b36 S'={{0, 2, -1, -1}, {1, 1, -1, -1}, {2, 0, -1, -1}} cosetdim 3 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.156836 s)
+CORR b36 S'={{1, -1, 0, 0}, {1, 1, -1, -1}, {2, 0, -1, -1}} cosetdim 2 corrW {} #c 0 -> NOFLAT  (.0374467 s)
+CORR b36 S'={{-1, 1, 0, 0}, {0, 2, -1, -1}, {1, -1, 0, 0}, {1, 1, -1, -1}} cosetdim 2 corrW {{0, 0, 0, 0}, {2, 0, -1, -1}} #c 7 -> NOFLAT  (1.92534 s)
+CORR b36 S'={{-1, 1, 0, 0}, {0, 2, -1, -1}, {1, -1, 0, 0}, {2, 0, -1, -1}} cosetdim 2 corrW {{0, 0, 0, 0}, {1, 1, -1, -1}} #c 7 -> NOFLAT  (1.47264 s)
+CORR b36 S'={{-1, 1, 0, 0}, {0, 2, -1, -1}, {1, 1, -1, -1}, {2, 0, -1, -1}} cosetdim 2 corrW {} #c 0 -> NOFLAT  (.0398768 s)
+CORR b36 S'={{-1, 1, 0, 0}, {1, -1, 0, 0}, {1, 1, -1, -1}, {2, 0, -1, -1}} cosetdim 2 corrW {{0, 2, -1, -1}, {0, 0, 0, 0}} #c 7 -> NOFLAT  (3.25513 s)
+CORR b36 S'={{0, 2, -1, -1}, {1, -1, 0, 0}, {1, 1, -1, -1}, {2, 0, -1, -1}} cosetdim 2 corrW {} #c 0 -> NOFLAT  (.0383245 s)
+CORR b36 S'={{-1, 1, 0, 0}, {0, 2, -1, -1}, {1, -1, 0, 0}, {1, 1, -1, -1}, {2, 0, -1, -1}} cosetdim 2 corrW {{0, 0, 0, 0}} #c 6 -> NOFLAT  (1.58358 s)
+ALLDONE

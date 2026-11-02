@@ -1,0 +1,1807 @@
+Magma V2.25-7     Thu Oct 29 2026 09:49:35 on ottawa   [Seed = 25699756]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "task1.m"
+Loading "kq_lib.m"
+Loading "branches_data.m"
+PB 1849 3 3 0
+PB 1849 3 12 0
+PB 1849 3 13 0
+PB 1849 12 12 0
+PB 1849 12 13 0
+PB 1849 13 13 0
+BRDONE 1849 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1850 3 3 0
+PB 1850 3 12 0
+PB 1850 3 13 0
+PB 1850 12 12 0
+PB 1850 12 13 0
+PB 1850 13 13 0
+BRDONE 1850 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1851 3 3 0
+PB 1851 3 12 0
+PB 1851 3 13 0
+PB 1851 12 12 0
+PB 1851 12 13 0
+PB 1851 13 13 0
+BRDONE 1851 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1852 3 3 0
+PB 1852 3 12 0
+PB 1852 3 13 0
+PB 1852 12 12 0
+PB 1852 12 13 0
+PB 1852 13 13 0
+BRDONE 1852 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1853 3 3 0
+PB 1853 3 12 0
+PB 1853 3 13 0
+PB 1853 12 12 0
+PB 1853 12 13 0
+PB 1853 13 13 0
+BRDONE 1853 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1854 1 1 0
+PB 1854 1 11 0
+PB 1854 1 13 0
+PB 1854 11 11 0
+PB 1854 11 13 0
+PB 1854 13 13 0
+BRDONE 1854 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1855 1 1 0
+PB 1855 1 11 0
+PB 1855 1 13 0
+PB 1855 11 11 0
+PB 1855 11 13 0
+PB 1855 13 13 0
+BRDONE 1855 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1856 2 2 0
+PB 1856 2 11 0
+PB 1856 2 13 0
+PB 1856 11 11 0
+PB 1856 11 13 0
+PB 1856 13 13 0
+BRDONE 1856 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1857 2 2 0
+PB 1857 2 11 0
+PB 1857 2 13 0
+PB 1857 11 11 0
+PB 1857 11 13 0
+PB 1857 13 13 0
+BRDONE 1857 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.3s)
+PB 1858 2 2 0
+PB 1858 2 11 0
+PB 1858 2 13 0
+PB 1858 11 11 0
+PB 1858 11 13 0
+PB 1858 13 13 0
+BRDONE 1858 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1859 2 2 0
+PB 1859 2 11 0
+PB 1859 2 13 0
+PB 1859 11 11 0
+PB 1859 11 13 0
+PB 1859 13 13 0
+BRDONE 1859 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1860 1 1 0
+PB 1860 1 6 0
+PB 1860 1 11 0
+PB 1860 1 13 0
+PB 1860 1 26 2
+PB 1860 6 6 0
+PB 1860 6 11 0
+PB 1860 6 13 2
+PB 1860 6 26 3
+PB 1860 11 11 0
+PB 1860 11 13 0
+PB 1860 11 26 0
+PB 1860 13 13 0
+PB 1860 13 26 0
+PB 1860 26 26 0
+BRDONE 1860 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.2s)
+PB 1861 1 1 0
+PB 1861 1 6 0
+PB 1861 1 11 0
+PB 1861 1 13 0
+PB 1861 1 26 2
+PB 1861 6 6 0
+PB 1861 6 11 0
+PB 1861 6 13 2
+PB 1861 6 26 3
+PB 1861 11 11 0
+PB 1861 11 13 0
+PB 1861 11 26 0
+PB 1861 13 13 0
+PB 1861 13 26 0
+PB 1861 26 26 0
+BRDONE 1861 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.2s)
+PB 1862 7 7 0
+PB 1862 7 11 0
+PB 1862 7 13 0
+PB 1862 11 11 0
+PB 1862 11 13 0
+PB 1862 13 13 0
+BRDONE 1862 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1863 7 7 0
+PB 1863 7 11 0
+PB 1863 7 13 0
+PB 1863 11 11 0
+PB 1863 11 13 0
+PB 1863 13 13 0
+BRDONE 1863 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1864 7 7 0
+PB 1864 7 11 0
+PB 1864 7 13 0
+PB 1864 11 11 0
+PB 1864 11 13 0
+PB 1864 13 13 0
+BRDONE 1864 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1865 7 7 0
+PB 1865 7 11 0
+PB 1865 7 13 0
+PB 1865 11 11 0
+PB 1865 11 13 0
+PB 1865 13 13 0
+BRDONE 1865 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1866 7 7 0
+PB 1866 7 11 0
+PB 1866 7 13 0
+PB 1866 11 11 0
+PB 1866 11 13 0
+PB 1866 13 13 0
+BRDONE 1866 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1867 7 7 0
+PB 1867 7 11 0
+PB 1867 7 13 0
+PB 1867 11 11 0
+PB 1867 11 13 0
+PB 1867 13 13 0
+BRDONE 1867 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1868 7 7 0
+PB 1868 7 11 0
+PB 1868 7 13 0
+PB 1868 11 11 0
+PB 1868 11 13 0
+PB 1868 13 13 0
+BRDONE 1868 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1869 7 7 0
+PB 1869 7 11 0
+PB 1869 7 13 0
+PB 1869 11 11 0
+PB 1869 11 13 0
+PB 1869 13 13 0
+BRDONE 1869 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1870 3 3 0
+PB 1870 3 4 0
+PB 1870 3 9 0
+PB 1870 3 13 0
+PB 1870 3 24 0
+PB 1870 4 4 0
+PB 1870 4 9 0
+PB 1870 4 13 0
+PB 1870 4 24 2
+PB 1870 9 9 0
+PB 1870 9 13 2
+PB 1870 9 24 3
+PB 1870 13 13 0
+PB 1870 13 24 0
+PB 1870 24 24 0
+BRDONE 1870 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.2s)
+PB 1871 3 3 0
+PB 1871 3 4 0
+PB 1871 3 9 0
+PB 1871 3 13 0
+PB 1871 3 24 0
+PB 1871 4 4 0
+PB 1871 4 9 0
+PB 1871 4 13 0
+PB 1871 4 24 2
+PB 1871 9 9 0
+PB 1871 9 13 2
+PB 1871 9 24 3
+PB 1871 13 13 0
+PB 1871 13 24 0
+PB 1871 24 24 0
+BRDONE 1871 N=4 dim=0 live=5 units_ok=true pairs=15 obstructed=3 cok=45 (0.1s)
+PB 1872 1 1 0
+PB 1872 1 8 0
+PB 1872 1 13 0
+PB 1872 8 8 0
+PB 1872 8 13 0
+PB 1872 13 13 0
+BRDONE 1872 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1873 1 1 0
+PB 1873 1 8 0
+PB 1873 1 13 0
+PB 1873 8 8 0
+PB 1873 8 13 0
+PB 1873 13 13 0
+BRDONE 1873 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1874 3 3 0
+PB 1874 3 8 0
+PB 1874 3 13 0
+PB 1874 8 8 0
+PB 1874 8 13 0
+PB 1874 13 13 0
+BRDONE 1874 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1875 3 3 0
+PB 1875 3 8 0
+PB 1875 3 13 0
+PB 1875 8 8 0
+PB 1875 8 13 0
+PB 1875 13 13 0
+BRDONE 1875 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1876 3 3 0
+PB 1876 3 8 0
+PB 1876 3 13 0
+PB 1876 8 8 0
+PB 1876 8 13 0
+PB 1876 13 13 0
+BRDONE 1876 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1877 3 3 0
+PB 1877 3 8 0
+PB 1877 3 13 0
+PB 1877 8 8 0
+PB 1877 8 13 0
+PB 1877 13 13 0
+BRDONE 1877 N=5 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1878 7 7 0
+PB 1878 7 8 0
+PB 1878 7 13 0
+PB 1878 8 8 0
+PB 1878 8 13 0
+PB 1878 13 13 0
+BRDONE 1878 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1879 7 7 0
+PB 1879 7 8 0
+PB 1879 7 13 0
+PB 1879 8 8 0
+PB 1879 8 13 0
+PB 1879 13 13 0
+BRDONE 1879 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1880 7 7 0
+PB 1880 7 8 0
+PB 1880 7 13 0
+PB 1880 8 8 0
+PB 1880 8 13 0
+PB 1880 13 13 0
+BRDONE 1880 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1881 7 7 0
+PB 1881 7 8 0
+PB 1881 7 13 0
+PB 1881 8 8 0
+PB 1881 8 13 0
+PB 1881 13 13 0
+BRDONE 1881 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1882 7 7 0
+PB 1882 7 8 0
+PB 1882 7 13 0
+PB 1882 8 8 0
+PB 1882 8 13 0
+PB 1882 13 13 0
+BRDONE 1882 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1883 7 7 0
+PB 1883 7 8 0
+PB 1883 7 13 0
+PB 1883 8 8 0
+PB 1883 8 13 0
+PB 1883 13 13 0
+BRDONE 1883 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1884 7 7 0
+PB 1884 7 8 0
+PB 1884 7 13 0
+PB 1884 8 8 0
+PB 1884 8 13 0
+PB 1884 13 13 0
+BRDONE 1884 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1885 7 7 0
+PB 1885 7 8 0
+PB 1885 7 13 0
+PB 1885 8 8 0
+PB 1885 8 13 0
+PB 1885 13 13 0
+BRDONE 1885 N=16 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1886 2 2 0
+PB 1886 2 4 0
+PB 1886 2 13 0
+PB 1886 4 4 0
+PB 1886 4 13 0
+PB 1886 13 13 0
+BRDONE 1886 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1887 2 2 0
+PB 1887 2 4 0
+PB 1887 2 13 0
+PB 1887 4 4 0
+PB 1887 4 13 0
+PB 1887 13 13 0
+BRDONE 1887 N=3 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1888 3 3 0
+PB 1888 3 4 0
+PB 1888 3 13 0
+PB 1888 4 4 0
+PB 1888 4 13 0
+PB 1888 13 13 0
+BRDONE 1888 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1889 3 3 0
+PB 1889 3 4 0
+PB 1889 3 13 0
+PB 1889 4 4 0
+PB 1889 4 13 0
+PB 1889 13 13 0
+BRDONE 1889 N=4 dim=1 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1890 2 2 0
+PB 1890 2 12 0
+PB 1890 12 12 0
+BRDONE 1890 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1891 3 3 0
+PB 1891 3 12 0
+PB 1891 12 12 0
+BRDONE 1891 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1892 4 4 0
+PB 1892 4 12 0
+PB 1892 12 12 0
+BRDONE 1892 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1893 5 5 0
+PB 1893 5 12 0
+PB 1893 5 27 3
+PB 1893 12 12 0
+PB 1893 12 27 0
+PB 1893 27 27 0
+BRDONE 1893 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 1894 5 5 0
+PB 1894 5 12 0
+PB 1894 5 27 3
+PB 1894 12 12 0
+PB 1894 12 27 0
+PB 1894 27 27 0
+BRDONE 1894 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 1895 5 5 0
+PB 1895 5 12 0
+PB 1895 5 27 3
+PB 1895 12 12 0
+PB 1895 12 27 0
+PB 1895 27 27 0
+BRDONE 1895 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 1896 7 7 0
+PB 1896 7 10 0
+PB 1896 7 12 0
+PB 1896 10 10 0
+PB 1896 10 12 0
+PB 1896 12 12 0
+BRDONE 1896 N=2 dim=3 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1897 7 7 0
+PB 1897 7 12 0
+PB 1897 12 12 0
+BRDONE 1897 N=2 dim=3 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1898 8 8 0
+PB 1898 8 12 0
+PB 1898 12 12 0
+BRDONE 1898 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1899 11 11 0
+PB 1899 11 12 0
+PB 1899 12 12 0
+BRDONE 1899 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1900 2 2 0
+PB 1900 2 11 0
+PB 1900 2 12 0
+PB 1900 11 11 0
+PB 1900 11 12 0
+PB 1900 12 12 0
+BRDONE 1900 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1901 2 2 0
+PB 1901 2 11 0
+PB 1901 2 12 0
+PB 1901 11 11 0
+PB 1901 11 12 0
+PB 1901 12 12 0
+BRDONE 1901 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1902 2 2 0
+PB 1902 2 11 0
+PB 1902 2 12 0
+PB 1902 11 11 0
+PB 1902 11 12 0
+PB 1902 12 12 0
+BRDONE 1902 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1903 2 2 0
+PB 1903 2 11 0
+PB 1903 2 12 0
+PB 1903 11 11 0
+PB 1903 11 12 0
+PB 1903 12 12 0
+BRDONE 1903 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1904 2 2 0
+PB 1904 2 8 0
+PB 1904 2 12 0
+PB 1904 8 8 0
+PB 1904 8 12 0
+PB 1904 12 12 0
+BRDONE 1904 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1905 2 2 0
+PB 1905 2 8 0
+PB 1905 2 12 0
+PB 1905 8 8 0
+PB 1905 8 12 0
+PB 1905 12 12 0
+BRDONE 1905 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1906 2 2 0
+PB 1906 2 8 0
+PB 1906 2 12 0
+PB 1906 8 8 0
+PB 1906 8 12 0
+PB 1906 12 12 0
+BRDONE 1906 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1907 2 2 0
+PB 1907 2 8 0
+PB 1907 2 12 0
+PB 1907 8 8 0
+PB 1907 8 12 0
+PB 1907 12 12 0
+BRDONE 1907 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1908 2 2 0
+PB 1908 2 8 0
+PB 1908 2 12 0
+PB 1908 8 8 0
+PB 1908 8 12 0
+PB 1908 12 12 0
+BRDONE 1908 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1909 2 2 0
+PB 1909 2 8 0
+PB 1909 2 12 0
+PB 1909 8 8 0
+PB 1909 8 12 0
+PB 1909 12 12 0
+BRDONE 1909 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1910 2 2 0
+PB 1910 2 8 0
+PB 1910 2 12 0
+PB 1910 8 8 0
+PB 1910 8 12 0
+PB 1910 12 12 0
+BRDONE 1910 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1911 2 2 0
+PB 1911 2 8 0
+PB 1911 2 12 0
+PB 1911 8 8 0
+PB 1911 8 12 0
+PB 1911 12 12 0
+BRDONE 1911 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1912 3 3 0
+PB 1912 3 8 0
+PB 1912 3 12 0
+PB 1912 8 8 0
+PB 1912 8 12 0
+PB 1912 12 12 0
+BRDONE 1912 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1913 3 3 0
+PB 1913 3 8 0
+PB 1913 3 12 0
+PB 1913 8 8 0
+PB 1913 8 12 0
+PB 1913 12 12 0
+BRDONE 1913 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1914 3 3 0
+PB 1914 3 8 0
+PB 1914 3 12 0
+PB 1914 8 8 0
+PB 1914 8 12 0
+PB 1914 12 12 0
+BRDONE 1914 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1915 3 3 0
+PB 1915 3 8 0
+PB 1915 3 12 0
+PB 1915 8 8 0
+PB 1915 8 12 0
+PB 1915 12 12 0
+BRDONE 1915 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1916 3 3 0
+PB 1916 3 8 0
+PB 1916 3 12 0
+PB 1916 8 8 0
+PB 1916 8 12 0
+PB 1916 12 12 0
+BRDONE 1916 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1917 3 3 0
+PB 1917 3 8 0
+PB 1917 3 12 0
+PB 1917 8 8 0
+PB 1917 8 12 0
+PB 1917 12 12 0
+BRDONE 1917 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1918 3 3 0
+PB 1918 3 8 0
+PB 1918 3 12 0
+PB 1918 8 8 0
+PB 1918 8 12 0
+PB 1918 12 12 0
+BRDONE 1918 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1919 3 3 0
+PB 1919 3 8 0
+PB 1919 3 12 0
+PB 1919 8 8 0
+PB 1919 8 12 0
+PB 1919 12 12 0
+BRDONE 1919 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1920 5 5 0
+PB 1920 5 7 0
+PB 1920 5 10 0
+PB 1920 5 12 0
+PB 1920 5 27 3
+PB 1920 7 7 0
+PB 1920 7 10 0
+PB 1920 7 12 0
+PB 1920 7 27 0
+PB 1920 10 10 0
+PB 1920 10 12 0
+PB 1920 10 27 0
+PB 1920 12 12 0
+PB 1920 12 27 0
+PB 1920 27 27 0
+BRDONE 1920 N=2 dim=0 live=5 units_ok=true pairs=15 obstructed=1 cok=45 (0.1s)
+PB 1921 5 5 0
+PB 1921 5 7 0
+PB 1921 5 10 0
+PB 1921 5 12 0
+PB 1921 5 27 3
+PB 1921 7 7 0
+PB 1921 7 10 0
+PB 1921 7 12 0
+PB 1921 7 27 0
+PB 1921 10 10 0
+PB 1921 10 12 0
+PB 1921 10 27 0
+PB 1921 12 12 0
+PB 1921 12 27 0
+PB 1921 27 27 0
+BRDONE 1921 N=2 dim=0 live=5 units_ok=true pairs=15 obstructed=1 cok=45 (0.2s)
+PB 1922 2 2 0
+PB 1922 2 4 0
+PB 1922 2 12 0
+PB 1922 4 4 0
+PB 1922 4 12 0
+PB 1922 12 12 0
+BRDONE 1922 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1923 2 2 0
+PB 1923 2 4 0
+PB 1923 2 12 0
+PB 1923 4 4 0
+PB 1923 4 12 0
+PB 1923 12 12 0
+BRDONE 1923 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1924 2 2 0
+PB 1924 2 4 0
+PB 1924 2 12 0
+PB 1924 4 4 0
+PB 1924 4 12 0
+PB 1924 12 12 0
+BRDONE 1924 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1925 2 2 0
+PB 1925 2 4 0
+PB 1925 2 12 0
+PB 1925 4 4 0
+PB 1925 4 12 0
+PB 1925 12 12 0
+BRDONE 1925 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1926 2 2 0
+PB 1926 2 4 0
+PB 1926 2 12 0
+PB 1926 4 4 0
+PB 1926 4 12 0
+PB 1926 12 12 0
+BRDONE 1926 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1927 2 2 0
+PB 1927 2 4 0
+PB 1927 2 12 0
+PB 1927 4 4 0
+PB 1927 4 12 0
+PB 1927 12 12 0
+BRDONE 1927 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1928 2 2 0
+PB 1928 2 4 0
+PB 1928 2 12 0
+PB 1928 4 4 0
+PB 1928 4 12 0
+PB 1928 12 12 0
+BRDONE 1928 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1929 2 2 0
+PB 1929 2 4 0
+PB 1929 2 12 0
+PB 1929 4 4 0
+PB 1929 4 12 0
+PB 1929 12 12 0
+BRDONE 1929 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1930 3 3 0
+PB 1930 3 4 0
+PB 1930 3 12 0
+PB 1930 4 4 0
+PB 1930 4 12 0
+PB 1930 12 12 0
+BRDONE 1930 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1931 3 3 0
+PB 1931 3 4 0
+PB 1931 3 12 0
+PB 1931 4 4 0
+PB 1931 4 12 0
+PB 1931 12 12 0
+BRDONE 1931 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1932 3 3 0
+PB 1932 3 4 0
+PB 1932 3 12 0
+PB 1932 4 4 0
+PB 1932 4 12 0
+PB 1932 12 12 0
+BRDONE 1932 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1933 3 3 0
+PB 1933 3 4 0
+PB 1933 3 12 0
+PB 1933 4 4 0
+PB 1933 4 12 0
+PB 1933 12 12 0
+BRDONE 1933 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1934 3 3 0
+PB 1934 3 4 0
+PB 1934 3 12 0
+PB 1934 4 4 0
+PB 1934 4 12 0
+PB 1934 12 12 0
+BRDONE 1934 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1935 3 3 0
+PB 1935 3 4 0
+PB 1935 3 12 0
+PB 1935 4 4 0
+PB 1935 4 12 0
+PB 1935 12 12 0
+BRDONE 1935 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1936 3 3 0
+PB 1936 3 4 0
+PB 1936 3 12 0
+PB 1936 4 4 0
+PB 1936 4 12 0
+PB 1936 12 12 0
+BRDONE 1936 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1937 3 3 0
+PB 1937 3 4 0
+PB 1937 3 12 0
+PB 1937 4 4 0
+PB 1937 4 12 0
+PB 1937 12 12 0
+BRDONE 1937 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1938 3 3 0
+PB 1938 3 4 0
+PB 1938 3 12 0
+PB 1938 4 4 0
+PB 1938 4 12 0
+PB 1938 12 12 0
+BRDONE 1938 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1939 3 3 0
+PB 1939 3 4 0
+PB 1939 3 12 0
+PB 1939 4 4 0
+PB 1939 4 12 0
+PB 1939 12 12 0
+BRDONE 1939 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1940 3 3 0
+PB 1940 3 4 0
+PB 1940 3 12 0
+PB 1940 4 4 0
+PB 1940 4 12 0
+PB 1940 12 12 0
+BRDONE 1940 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1941 3 3 0
+PB 1941 3 4 0
+PB 1941 3 12 0
+PB 1941 4 4 0
+PB 1941 4 12 0
+PB 1941 12 12 0
+BRDONE 1941 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1942 3 3 0
+PB 1942 3 4 0
+PB 1942 3 12 0
+PB 1942 4 4 0
+PB 1942 4 12 0
+PB 1942 12 12 0
+BRDONE 1942 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1943 3 3 0
+PB 1943 3 4 0
+PB 1943 3 12 0
+PB 1943 4 4 0
+PB 1943 4 12 0
+PB 1943 12 12 0
+BRDONE 1943 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1944 3 3 0
+PB 1944 3 4 0
+PB 1944 3 12 0
+PB 1944 4 4 0
+PB 1944 4 12 0
+PB 1944 12 12 0
+BRDONE 1944 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1945 3 3 0
+PB 1945 3 4 0
+PB 1945 3 12 0
+PB 1945 4 4 0
+PB 1945 4 12 0
+PB 1945 12 12 0
+BRDONE 1945 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1946 3 3 0
+PB 1946 3 4 0
+PB 1946 3 12 0
+PB 1946 4 4 0
+PB 1946 4 12 0
+PB 1946 12 12 0
+BRDONE 1946 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1947 3 3 0
+PB 1947 3 4 0
+PB 1947 3 12 0
+PB 1947 4 4 0
+PB 1947 4 12 0
+PB 1947 12 12 0
+BRDONE 1947 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1948 3 3 0
+PB 1948 3 4 0
+PB 1948 3 12 0
+PB 1948 4 4 0
+PB 1948 4 12 0
+PB 1948 12 12 0
+BRDONE 1948 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1949 3 3 0
+PB 1949 3 4 0
+PB 1949 3 12 0
+PB 1949 4 4 0
+PB 1949 4 12 0
+PB 1949 12 12 0
+BRDONE 1949 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1950 3 3 0
+PB 1950 3 4 0
+PB 1950 3 12 0
+PB 1950 4 4 0
+PB 1950 4 12 0
+PB 1950 12 12 0
+BRDONE 1950 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1951 3 3 0
+PB 1951 3 4 0
+PB 1951 3 12 0
+PB 1951 4 4 0
+PB 1951 4 12 0
+PB 1951 12 12 0
+BRDONE 1951 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1952 3 3 0
+PB 1952 3 4 0
+PB 1952 3 12 0
+PB 1952 4 4 0
+PB 1952 4 12 0
+PB 1952 12 12 0
+BRDONE 1952 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1953 3 3 0
+PB 1953 3 4 0
+PB 1953 3 12 0
+PB 1953 4 4 0
+PB 1953 4 12 0
+PB 1953 12 12 0
+BRDONE 1953 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1954 1 1 0
+PB 1954 1 11 0
+PB 1954 11 11 0
+BRDONE 1954 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 1955 2 2 0
+PB 1955 2 11 0
+PB 1955 11 11 0
+BRDONE 1955 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1956 4 4 0
+PB 1956 4 8 0
+PB 1956 4 11 0
+PB 1956 8 8 0
+PB 1956 8 11 0
+PB 1956 11 11 0
+BRDONE 1956 N=2 dim=3 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1957 4 4 0
+PB 1957 4 11 0
+PB 1957 11 11 0
+BRDONE 1957 N=2 dim=3 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1958 6 6 0
+PB 1958 6 11 0
+PB 1958 6 26 3
+PB 1958 11 11 0
+PB 1958 11 26 0
+PB 1958 26 26 0
+BRDONE 1958 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 1959 6 6 0
+PB 1959 6 11 0
+PB 1959 6 26 3
+PB 1959 11 11 0
+PB 1959 11 26 0
+PB 1959 26 26 0
+BRDONE 1959 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 1960 6 6 0
+PB 1960 6 11 0
+PB 1960 6 26 3
+PB 1960 11 11 0
+PB 1960 11 26 0
+PB 1960 26 26 0
+BRDONE 1960 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 1961 7 7 0
+PB 1961 7 11 0
+PB 1961 11 11 0
+BRDONE 1961 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1962 10 10 0
+PB 1962 10 11 0
+PB 1962 11 11 0
+BRDONE 1962 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 1963 1 1 0
+PB 1963 1 10 0
+PB 1963 1 11 0
+PB 1963 10 10 0
+PB 1963 10 11 0
+PB 1963 11 11 0
+BRDONE 1963 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1964 1 1 0
+PB 1964 1 10 0
+PB 1964 1 11 0
+PB 1964 10 10 0
+PB 1964 10 11 0
+PB 1964 11 11 0
+BRDONE 1964 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1965 1 1 0
+PB 1965 1 10 0
+PB 1965 1 11 0
+PB 1965 10 10 0
+PB 1965 10 11 0
+PB 1965 11 11 0
+BRDONE 1965 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1966 1 1 0
+PB 1966 1 10 0
+PB 1966 1 11 0
+PB 1966 10 10 0
+PB 1966 10 11 0
+PB 1966 11 11 0
+BRDONE 1966 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1967 1 1 0
+PB 1967 1 10 0
+PB 1967 1 11 0
+PB 1967 10 10 0
+PB 1967 10 11 0
+PB 1967 11 11 0
+BRDONE 1967 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1968 1 1 0
+PB 1968 1 10 0
+PB 1968 1 11 0
+PB 1968 10 10 0
+PB 1968 10 11 0
+PB 1968 11 11 0
+BRDONE 1968 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1969 1 1 0
+PB 1969 1 10 0
+PB 1969 1 11 0
+PB 1969 10 10 0
+PB 1969 10 11 0
+PB 1969 11 11 0
+BRDONE 1969 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1970 1 1 0
+PB 1970 1 10 0
+PB 1970 1 11 0
+PB 1970 10 10 0
+PB 1970 10 11 0
+PB 1970 11 11 0
+BRDONE 1970 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1971 2 2 0
+PB 1971 2 10 0
+PB 1971 2 11 0
+PB 1971 10 10 0
+PB 1971 10 11 0
+PB 1971 11 11 0
+BRDONE 1971 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1972 2 2 0
+PB 1972 2 10 0
+PB 1972 2 11 0
+PB 1972 10 10 0
+PB 1972 10 11 0
+PB 1972 11 11 0
+BRDONE 1972 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1973 2 2 0
+PB 1973 2 10 0
+PB 1973 2 11 0
+PB 1973 10 10 0
+PB 1973 10 11 0
+PB 1973 11 11 0
+BRDONE 1973 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1974 2 2 0
+PB 1974 2 10 0
+PB 1974 2 11 0
+PB 1974 10 10 0
+PB 1974 10 11 0
+PB 1974 11 11 0
+BRDONE 1974 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1975 2 2 0
+PB 1975 2 10 0
+PB 1975 2 11 0
+PB 1975 10 10 0
+PB 1975 10 11 0
+PB 1975 11 11 0
+BRDONE 1975 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1976 2 2 0
+PB 1976 2 10 0
+PB 1976 2 11 0
+PB 1976 10 10 0
+PB 1976 10 11 0
+PB 1976 11 11 0
+BRDONE 1976 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1977 2 2 0
+PB 1977 2 10 0
+PB 1977 2 11 0
+PB 1977 10 10 0
+PB 1977 10 11 0
+PB 1977 11 11 0
+BRDONE 1977 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1978 2 2 0
+PB 1978 2 10 0
+PB 1978 2 11 0
+PB 1978 10 10 0
+PB 1978 10 11 0
+PB 1978 11 11 0
+BRDONE 1978 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1979 1 1 0
+PB 1979 1 7 0
+PB 1979 1 11 0
+PB 1979 7 7 0
+PB 1979 7 11 0
+PB 1979 11 11 0
+BRDONE 1979 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1980 1 1 0
+PB 1980 1 7 0
+PB 1980 1 11 0
+PB 1980 7 7 0
+PB 1980 7 11 0
+PB 1980 11 11 0
+BRDONE 1980 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1981 1 1 0
+PB 1981 1 7 0
+PB 1981 1 11 0
+PB 1981 7 7 0
+PB 1981 7 11 0
+PB 1981 11 11 0
+BRDONE 1981 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1982 1 1 0
+PB 1982 1 7 0
+PB 1982 1 11 0
+PB 1982 7 7 0
+PB 1982 7 11 0
+PB 1982 11 11 0
+BRDONE 1982 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1983 1 1 0
+PB 1983 1 7 0
+PB 1983 1 11 0
+PB 1983 7 7 0
+PB 1983 7 11 0
+PB 1983 11 11 0
+BRDONE 1983 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1984 1 1 0
+PB 1984 1 7 0
+PB 1984 1 11 0
+PB 1984 7 7 0
+PB 1984 7 11 0
+PB 1984 11 11 0
+BRDONE 1984 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1985 1 1 0
+PB 1985 1 7 0
+PB 1985 1 11 0
+PB 1985 7 7 0
+PB 1985 7 11 0
+PB 1985 11 11 0
+BRDONE 1985 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1986 1 1 0
+PB 1986 1 7 0
+PB 1986 1 11 0
+PB 1986 7 7 0
+PB 1986 7 11 0
+PB 1986 11 11 0
+BRDONE 1986 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1987 1 1 0
+PB 1987 1 7 0
+PB 1987 1 11 0
+PB 1987 7 7 0
+PB 1987 7 11 0
+PB 1987 11 11 0
+BRDONE 1987 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1988 1 1 0
+PB 1988 1 7 0
+PB 1988 1 11 0
+PB 1988 7 7 0
+PB 1988 7 11 0
+PB 1988 11 11 0
+BRDONE 1988 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1989 1 1 0
+PB 1989 1 7 0
+PB 1989 1 11 0
+PB 1989 7 7 0
+PB 1989 7 11 0
+PB 1989 11 11 0
+BRDONE 1989 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1990 1 1 0
+PB 1990 1 7 0
+PB 1990 1 11 0
+PB 1990 7 7 0
+PB 1990 7 11 0
+PB 1990 11 11 0
+BRDONE 1990 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1991 1 1 0
+PB 1991 1 7 0
+PB 1991 1 11 0
+PB 1991 7 7 0
+PB 1991 7 11 0
+PB 1991 11 11 0
+BRDONE 1991 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 1992 1 1 0
+PB 1992 1 7 0
+PB 1992 1 11 0
+PB 1992 7 7 0
+PB 1992 7 11 0
+PB 1992 11 11 0
+BRDONE 1992 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1993 1 1 0
+PB 1993 1 7 0
+PB 1993 1 11 0
+PB 1993 7 7 0
+PB 1993 7 11 0
+PB 1993 11 11 0
+BRDONE 1993 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1994 1 1 0
+PB 1994 1 7 0
+PB 1994 1 11 0
+PB 1994 7 7 0
+PB 1994 7 11 0
+PB 1994 11 11 0
+BRDONE 1994 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1995 1 1 0
+PB 1995 1 7 0
+PB 1995 1 11 0
+PB 1995 7 7 0
+PB 1995 7 11 0
+PB 1995 11 11 0
+BRDONE 1995 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1996 1 1 0
+PB 1996 1 7 0
+PB 1996 1 11 0
+PB 1996 7 7 0
+PB 1996 7 11 0
+PB 1996 11 11 0
+BRDONE 1996 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1997 1 1 0
+PB 1997 1 7 0
+PB 1997 1 11 0
+PB 1997 7 7 0
+PB 1997 7 11 0
+PB 1997 11 11 0
+BRDONE 1997 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1998 1 1 0
+PB 1998 1 7 0
+PB 1998 1 11 0
+PB 1998 7 7 0
+PB 1998 7 11 0
+PB 1998 11 11 0
+BRDONE 1998 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 1999 1 1 0
+PB 1999 1 7 0
+PB 1999 1 11 0
+PB 1999 7 7 0
+PB 1999 7 11 0
+PB 1999 11 11 0
+BRDONE 1999 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2000 1 1 0
+PB 2000 1 7 0
+PB 2000 1 11 0
+PB 2000 7 7 0
+PB 2000 7 11 0
+PB 2000 11 11 0
+BRDONE 2000 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2001 1 1 0
+PB 2001 1 7 0
+PB 2001 1 11 0
+PB 2001 7 7 0
+PB 2001 7 11 0
+PB 2001 11 11 0
+BRDONE 2001 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2002 1 1 0
+PB 2002 1 7 0
+PB 2002 1 11 0
+PB 2002 7 7 0
+PB 2002 7 11 0
+PB 2002 11 11 0
+BRDONE 2002 N=28 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2003 2 2 0
+PB 2003 2 7 0
+PB 2003 2 11 0
+PB 2003 7 7 0
+PB 2003 7 11 0
+PB 2003 11 11 0
+BRDONE 2003 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2004 2 2 0
+PB 2004 2 7 0
+PB 2004 2 11 0
+PB 2004 7 7 0
+PB 2004 7 11 0
+PB 2004 11 11 0
+BRDONE 2004 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2005 2 2 0
+PB 2005 2 7 0
+PB 2005 2 11 0
+PB 2005 7 7 0
+PB 2005 7 11 0
+PB 2005 11 11 0
+BRDONE 2005 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2006 2 2 0
+PB 2006 2 7 0
+PB 2006 2 11 0
+PB 2006 7 7 0
+PB 2006 7 11 0
+PB 2006 11 11 0
+BRDONE 2006 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2007 2 2 0
+PB 2007 2 7 0
+PB 2007 2 11 0
+PB 2007 7 7 0
+PB 2007 7 11 0
+PB 2007 11 11 0
+BRDONE 2007 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2008 2 2 0
+PB 2008 2 7 0
+PB 2008 2 11 0
+PB 2008 7 7 0
+PB 2008 7 11 0
+PB 2008 11 11 0
+BRDONE 2008 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2009 2 2 0
+PB 2009 2 7 0
+PB 2009 2 11 0
+PB 2009 7 7 0
+PB 2009 7 11 0
+PB 2009 11 11 0
+BRDONE 2009 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2010 2 2 0
+PB 2010 2 7 0
+PB 2010 2 11 0
+PB 2010 7 7 0
+PB 2010 7 11 0
+PB 2010 11 11 0
+BRDONE 2010 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2011 4 4 0
+PB 2011 4 6 0
+PB 2011 4 8 0
+PB 2011 4 11 0
+PB 2011 4 26 0
+PB 2011 6 6 0
+PB 2011 6 8 0
+PB 2011 6 11 0
+PB 2011 6 26 3
+PB 2011 8 8 0
+PB 2011 8 11 0
+PB 2011 8 26 0
+PB 2011 11 11 0
+PB 2011 11 26 0
+PB 2011 26 26 0
+BRDONE 2011 N=2 dim=0 live=5 units_ok=true pairs=15 obstructed=1 cok=45 (0.1s)
+PB 2012 4 4 0
+PB 2012 4 6 0
+PB 2012 4 8 0
+PB 2012 4 11 0
+PB 2012 4 26 0
+PB 2012 6 6 0
+PB 2012 6 8 0
+PB 2012 6 11 0
+PB 2012 6 26 3
+PB 2012 8 8 0
+PB 2012 8 11 0
+PB 2012 8 26 0
+PB 2012 11 11 0
+PB 2012 11 26 0
+PB 2012 26 26 0
+BRDONE 2012 N=2 dim=0 live=5 units_ok=true pairs=15 obstructed=1 cok=45 (0.1s)
+PB 2013 1 1 0
+PB 2013 1 10 0
+PB 2013 10 10 0
+BRDONE 2013 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2014 2 2 0
+PB 2014 2 10 0
+PB 2014 10 10 0
+BRDONE 2014 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2015 2 2 0
+PB 2015 2 10 0
+PB 2015 10 10 0
+BRDONE 2015 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2016 3 3 0
+PB 2016 3 10 0
+PB 2016 10 10 0
+BRDONE 2016 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2017 4 4 0
+PB 2017 4 10 0
+PB 2017 10 10 0
+BRDONE 2017 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2018 5 5 0
+PB 2018 5 10 0
+PB 2018 5 27 3
+PB 2018 10 10 0
+PB 2018 10 27 0
+PB 2018 27 27 0
+BRDONE 2018 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 2019 8 8 0
+PB 2019 8 10 0
+PB 2019 10 10 0
+BRDONE 2019 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2020 8 8 0
+PB 2020 8 10 0
+PB 2020 10 10 0
+BRDONE 2020 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2021 1 1 0
+PB 2021 1 8 0
+PB 2021 1 10 0
+PB 2021 8 8 0
+PB 2021 8 10 0
+PB 2021 10 10 0
+BRDONE 2021 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2022 1 1 0
+PB 2022 1 8 0
+PB 2022 1 10 0
+PB 2022 8 8 0
+PB 2022 8 10 0
+PB 2022 10 10 0
+BRDONE 2022 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2023 1 1 0
+PB 2023 1 8 0
+PB 2023 1 10 0
+PB 2023 8 8 0
+PB 2023 8 10 0
+PB 2023 10 10 0
+BRDONE 2023 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2024 1 1 0
+PB 2024 1 8 0
+PB 2024 1 10 0
+PB 2024 8 8 0
+PB 2024 8 10 0
+PB 2024 10 10 0
+BRDONE 2024 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2025 1 1 0
+PB 2025 1 8 0
+PB 2025 1 10 0
+PB 2025 8 8 0
+PB 2025 8 10 0
+PB 2025 10 10 0
+BRDONE 2025 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2026 1 1 0
+PB 2026 1 8 0
+PB 2026 1 10 0
+PB 2026 8 8 0
+PB 2026 8 10 0
+PB 2026 10 10 0
+BRDONE 2026 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2027 1 1 0
+PB 2027 1 8 0
+PB 2027 1 10 0
+PB 2027 8 8 0
+PB 2027 8 10 0
+PB 2027 10 10 0
+BRDONE 2027 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2028 1 1 0
+PB 2028 1 8 0
+PB 2028 1 10 0
+PB 2028 8 8 0
+PB 2028 8 10 0
+PB 2028 10 10 0
+BRDONE 2028 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2029 3 3 0
+PB 2029 3 8 0
+PB 2029 3 10 0
+PB 2029 8 8 0
+PB 2029 8 10 0
+PB 2029 10 10 0
+BRDONE 2029 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2030 3 3 0
+PB 2030 3 8 0
+PB 2030 3 10 0
+PB 2030 8 8 0
+PB 2030 8 10 0
+PB 2030 10 10 0
+BRDONE 2030 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2031 3 3 0
+PB 2031 3 8 0
+PB 2031 3 10 0
+PB 2031 8 8 0
+PB 2031 8 10 0
+PB 2031 10 10 0
+BRDONE 2031 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2032 3 3 0
+PB 2032 3 8 0
+PB 2032 3 10 0
+PB 2032 8 8 0
+PB 2032 8 10 0
+PB 2032 10 10 0
+BRDONE 2032 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2033 3 3 0
+PB 2033 3 8 0
+PB 2033 3 10 0
+PB 2033 8 8 0
+PB 2033 8 10 0
+PB 2033 10 10 0
+BRDONE 2033 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2034 3 3 0
+PB 2034 3 8 0
+PB 2034 3 10 0
+PB 2034 8 8 0
+PB 2034 8 10 0
+PB 2034 10 10 0
+BRDONE 2034 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2035 3 3 0
+PB 2035 3 8 0
+PB 2035 3 10 0
+PB 2035 8 8 0
+PB 2035 8 10 0
+PB 2035 10 10 0
+BRDONE 2035 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2036 3 3 0
+PB 2036 3 8 0
+PB 2036 3 10 0
+PB 2036 8 8 0
+PB 2036 8 10 0
+PB 2036 10 10 0
+BRDONE 2036 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2037 1 1 0
+PB 2037 1 4 0
+PB 2037 1 10 0
+PB 2037 4 4 0
+PB 2037 4 10 0
+PB 2037 10 10 0
+BRDONE 2037 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2038 1 1 0
+PB 2038 1 4 0
+PB 2038 1 10 0
+PB 2038 4 4 0
+PB 2038 4 10 0
+PB 2038 10 10 0
+BRDONE 2038 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2039 1 1 0
+PB 2039 1 4 0
+PB 2039 1 10 0
+PB 2039 4 4 0
+PB 2039 4 10 0
+PB 2039 10 10 0
+BRDONE 2039 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2040 1 1 0
+PB 2040 1 4 0
+PB 2040 1 10 0
+PB 2040 4 4 0
+PB 2040 4 10 0
+PB 2040 10 10 0
+BRDONE 2040 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2041 2 2 0
+PB 2041 2 4 0
+PB 2041 2 10 0
+PB 2041 4 4 0
+PB 2041 4 10 0
+PB 2041 10 10 0
+BRDONE 2041 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2042 2 2 0
+PB 2042 2 4 0
+PB 2042 2 10 0
+PB 2042 4 4 0
+PB 2042 4 10 0
+PB 2042 10 10 0
+BRDONE 2042 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2043 2 2 0
+PB 2043 2 4 0
+PB 2043 2 10 0
+PB 2043 4 4 0
+PB 2043 4 10 0
+PB 2043 10 10 0
+BRDONE 2043 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2044 2 2 0
+PB 2044 2 4 0
+PB 2044 2 10 0
+PB 2044 4 4 0
+PB 2044 4 10 0
+PB 2044 10 10 0
+BRDONE 2044 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2045 2 2 0
+PB 2045 2 4 0
+PB 2045 2 10 0
+PB 2045 4 4 0
+PB 2045 4 10 0
+PB 2045 10 10 0
+BRDONE 2045 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2046 2 2 0
+PB 2046 2 4 0
+PB 2046 2 10 0
+PB 2046 4 4 0
+PB 2046 4 10 0
+PB 2046 10 10 0
+BRDONE 2046 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2047 2 2 0
+PB 2047 2 4 0
+PB 2047 2 10 0
+PB 2047 4 4 0
+PB 2047 4 10 0
+PB 2047 10 10 0
+BRDONE 2047 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2048 2 2 0
+PB 2048 2 4 0
+PB 2048 2 10 0
+PB 2048 4 4 0
+PB 2048 4 10 0
+PB 2048 10 10 0
+BRDONE 2048 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2049 3 3 0
+PB 2049 3 4 0
+PB 2049 3 10 0
+PB 2049 4 4 0
+PB 2049 4 10 0
+PB 2049 10 10 0
+BRDONE 2049 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2050 3 3 0
+PB 2050 3 4 0
+PB 2050 3 10 0
+PB 2050 4 4 0
+PB 2050 4 10 0
+PB 2050 10 10 0
+BRDONE 2050 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2051 3 3 0
+PB 2051 3 4 0
+PB 2051 3 10 0
+PB 2051 4 4 0
+PB 2051 4 10 0
+PB 2051 10 10 0
+BRDONE 2051 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2052 3 3 0
+PB 2052 3 4 0
+PB 2052 3 10 0
+PB 2052 4 4 0
+PB 2052 4 10 0
+PB 2052 10 10 0
+BRDONE 2052 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2053 3 3 0
+PB 2053 3 4 0
+PB 2053 3 10 0
+PB 2053 4 4 0
+PB 2053 4 10 0
+PB 2053 10 10 0
+BRDONE 2053 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2054 3 3 0
+PB 2054 3 4 0
+PB 2054 3 10 0
+PB 2054 4 4 0
+PB 2054 4 10 0
+PB 2054 10 10 0
+BRDONE 2054 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2055 3 3 0
+PB 2055 3 4 0
+PB 2055 3 10 0
+PB 2055 4 4 0
+PB 2055 4 10 0
+PB 2055 10 10 0
+BRDONE 2055 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2056 3 3 0
+PB 2056 3 4 0
+PB 2056 3 10 0
+PB 2056 4 4 0
+PB 2056 4 10 0
+PB 2056 10 10 0
+BRDONE 2056 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2057 1 1 0
+PB 2057 1 9 0
+PB 2057 1 24 0
+PB 2057 9 9 0
+PB 2057 9 24 3
+PB 2057 24 24 0
+BRDONE 2057 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 2058 1 1 0
+PB 2058 1 9 0
+PB 2058 1 24 0
+PB 2058 9 9 0
+PB 2058 9 24 3
+PB 2058 24 24 0
+BRDONE 2058 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 2059 1 1 0
+PB 2059 1 9 0
+PB 2059 1 24 0
+PB 2059 9 9 0
+PB 2059 9 24 3
+PB 2059 24 24 0
+BRDONE 2059 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 2060 2 2 0
+PB 2060 2 9 0
+PB 2060 2 24 0
+PB 2060 9 9 0
+PB 2060 9 24 3
+PB 2060 24 24 0
+BRDONE 2060 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 2061 3 3 0
+PB 2061 3 9 0
+PB 2061 3 24 0
+PB 2061 9 9 0
+PB 2061 9 24 3
+PB 2061 24 24 0
+BRDONE 2061 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 2062 3 3 0
+PB 2062 3 9 0
+PB 2062 3 24 0
+PB 2062 9 9 0
+PB 2062 9 24 3
+PB 2062 24 24 0
+BRDONE 2062 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 2063 3 3 0
+PB 2063 3 9 0
+PB 2063 3 24 0
+PB 2063 9 9 0
+PB 2063 9 24 3
+PB 2063 24 24 0
+BRDONE 2063 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 2064 1 1 0
+PB 2064 1 2 0
+PB 2064 1 3 0
+PB 2064 1 9 0
+PB 2064 1 24 0
+PB 2064 2 2 0
+PB 2064 2 3 0
+PB 2064 2 9 0
+PB 2064 2 24 0
+PB 2064 3 3 0
+PB 2064 3 9 0
+PB 2064 3 24 0
+PB 2064 9 9 0
+PB 2064 9 24 3
+PB 2064 24 24 0
+BRDONE 2064 N=2 dim=0 live=5 units_ok=true pairs=15 obstructed=1 cok=45 (0.2s)
+PB 2065 1 1 0
+PB 2065 1 2 0
+PB 2065 1 3 0
+PB 2065 1 9 0
+PB 2065 1 24 0
+PB 2065 2 2 0
+PB 2065 2 3 0
+PB 2065 2 9 0
+PB 2065 2 24 0
+PB 2065 3 3 0
+PB 2065 3 9 0
+PB 2065 3 24 0
+PB 2065 9 9 0
+PB 2065 9 24 3
+PB 2065 24 24 0
+BRDONE 2065 N=2 dim=0 live=5 units_ok=true pairs=15 obstructed=1 cok=45 (0.1s)
+PB 2066 1 1 0
+PB 2066 1 8 0
+PB 2066 8 8 0
+BRDONE 2066 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 2067 2 2 0
+PB 2067 2 8 0
+PB 2067 8 8 0
+BRDONE 2067 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.2s)
+PB 2068 2 2 0
+PB 2068 2 8 0
+PB 2068 8 8 0
+BRDONE 2068 N=2 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2069 3 3 0
+PB 2069 3 8 0
+PB 2069 8 8 0
+BRDONE 2069 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2070 6 6 0
+PB 2070 6 8 0
+PB 2070 6 26 3
+PB 2070 8 8 0
+PB 2070 8 26 0
+PB 2070 26 26 0
+BRDONE 2070 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.2s)
+PB 2071 7 7 0
+PB 2071 7 8 0
+PB 2071 8 8 0
+BRDONE 2071 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2072 1 1 0
+PB 2072 1 7 0
+PB 2072 1 8 0
+PB 2072 7 7 0
+PB 2072 7 8 0
+PB 2072 8 8 0
+BRDONE 2072 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2073 1 1 0
+PB 2073 1 7 0
+PB 2073 1 8 0
+PB 2073 7 7 0
+PB 2073 7 8 0
+PB 2073 8 8 0
+BRDONE 2073 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2074 1 1 0
+PB 2074 1 7 0
+PB 2074 1 8 0
+PB 2074 7 7 0
+PB 2074 7 8 0
+PB 2074 8 8 0
+BRDONE 2074 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2075 1 1 0
+PB 2075 1 7 0
+PB 2075 1 8 0
+PB 2075 7 7 0
+PB 2075 7 8 0
+PB 2075 8 8 0
+BRDONE 2075 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2076 1 1 0
+PB 2076 1 7 0
+PB 2076 1 8 0
+PB 2076 7 7 0
+PB 2076 7 8 0
+PB 2076 8 8 0
+BRDONE 2076 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2077 1 1 0
+PB 2077 1 7 0
+PB 2077 1 8 0
+PB 2077 7 7 0
+PB 2077 7 8 0
+PB 2077 8 8 0
+BRDONE 2077 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2078 1 1 0
+PB 2078 1 7 0
+PB 2078 1 8 0
+PB 2078 7 7 0
+PB 2078 7 8 0
+PB 2078 8 8 0
+BRDONE 2078 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2079 1 1 0
+PB 2079 1 7 0
+PB 2079 1 8 0
+PB 2079 7 7 0
+PB 2079 7 8 0
+PB 2079 8 8 0
+BRDONE 2079 N=20 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2080 2 2 0
+PB 2080 2 7 0
+PB 2080 2 8 0
+PB 2080 7 7 0
+PB 2080 7 8 0
+PB 2080 8 8 0
+BRDONE 2080 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2081 2 2 0
+PB 2081 2 7 0
+PB 2081 2 8 0
+PB 2081 7 7 0
+PB 2081 7 8 0
+PB 2081 8 8 0
+BRDONE 2081 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2082 2 2 0
+PB 2082 2 7 0
+PB 2082 2 8 0
+PB 2082 7 7 0
+PB 2082 7 8 0
+PB 2082 8 8 0
+BRDONE 2082 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2083 2 2 0
+PB 2083 2 7 0
+PB 2083 2 8 0
+PB 2083 7 7 0
+PB 2083 7 8 0
+PB 2083 8 8 0
+BRDONE 2083 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2084 2 2 0
+PB 2084 2 7 0
+PB 2084 2 8 0
+PB 2084 7 7 0
+PB 2084 7 8 0
+PB 2084 8 8 0
+BRDONE 2084 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2085 2 2 0
+PB 2085 2 7 0
+PB 2085 2 8 0
+PB 2085 7 7 0
+PB 2085 7 8 0
+PB 2085 8 8 0
+BRDONE 2085 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2086 2 2 0
+PB 2086 2 7 0
+PB 2086 2 8 0
+PB 2086 7 7 0
+PB 2086 7 8 0
+PB 2086 8 8 0
+BRDONE 2086 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2087 2 2 0
+PB 2087 2 7 0
+PB 2087 2 8 0
+PB 2087 7 7 0
+PB 2087 7 8 0
+PB 2087 8 8 0
+BRDONE 2087 N=8 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.2s)
+PB 2088 3 3 0
+PB 2088 3 7 0
+PB 2088 3 8 0
+PB 2088 7 7 0
+PB 2088 7 8 0
+PB 2088 8 8 0
+BRDONE 2088 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2089 3 3 0
+PB 2089 3 7 0
+PB 2089 3 8 0
+PB 2089 7 7 0
+PB 2089 7 8 0
+PB 2089 8 8 0
+BRDONE 2089 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2090 3 3 0
+PB 2090 3 7 0
+PB 2090 3 8 0
+PB 2090 7 7 0
+PB 2090 7 8 0
+PB 2090 8 8 0
+BRDONE 2090 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2091 3 3 0
+PB 2091 3 7 0
+PB 2091 3 8 0
+PB 2091 7 7 0
+PB 2091 7 8 0
+PB 2091 8 8 0
+BRDONE 2091 N=12 dim=0 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2092 1 1 0
+PB 2092 1 7 0
+PB 2092 7 7 0
+BRDONE 2092 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2093 2 2 0
+PB 2093 2 7 0
+PB 2093 7 7 0
+BRDONE 2093 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2094 3 3 0
+PB 2094 3 7 0
+PB 2094 7 7 0
+BRDONE 2094 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2095 5 5 0
+PB 2095 5 7 0
+PB 2095 5 27 3
+PB 2095 7 7 0
+PB 2095 7 27 0
+PB 2095 27 27 0
+BRDONE 2095 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 2096 5 5 0
+PB 2096 5 7 0
+PB 2096 5 27 3
+PB 2096 7 7 0
+PB 2096 7 27 0
+PB 2096 27 27 0
+BRDONE 2096 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 2097 5 5 0
+PB 2097 5 7 0
+PB 2097 5 27 3
+PB 2097 7 7 0
+PB 2097 7 27 0
+PB 2097 27 27 0
+BRDONE 2097 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 2098 4 4 0
+PB 2098 4 6 0
+PB 2098 4 26 0
+PB 2098 6 6 0
+PB 2098 6 26 3
+PB 2098 26 26 0
+BRDONE 2098 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 2099 4 4 0
+PB 2099 4 6 0
+PB 2099 4 26 0
+PB 2099 6 6 0
+PB 2099 6 26 3
+PB 2099 26 26 0
+BRDONE 2099 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 2100 4 4 0
+PB 2100 4 6 0
+PB 2100 4 26 0
+PB 2100 6 6 0
+PB 2100 6 26 3
+PB 2100 26 26 0
+BRDONE 2100 N=2 dim=1 live=3 units_ok=true pairs=6 obstructed=1 cok=43 (0.1s)
+PB 2101 1 1 0
+PB 2101 1 4 0
+PB 2101 4 4 0
+BRDONE 2101 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2102 2 2 0
+PB 2102 2 4 0
+PB 2102 4 4 0
+BRDONE 2102 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2103 3 3 0
+PB 2103 3 4 0
+PB 2103 4 4 0
+BRDONE 2103 N=1 dim=2 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+PB 2104 1 1 0
+PB 2104 1 2 0
+PB 2104 1 3 0
+PB 2104 2 2 0
+PB 2104 2 3 0
+PB 2104 3 3 0
+BRDONE 2104 N=2 dim=3 live=3 units_ok=true pairs=6 obstructed=0 cok=41 (0.1s)
+PB 2105 1 1 0
+PB 2105 1 3 0
+PB 2105 3 3 0
+BRDONE 2105 N=2 dim=3 live=2 units_ok=true pairs=3 obstructed=0 cok=40 (0.1s)
+
+Total time: 40.560 seconds, Total memory usage: 32.09MB

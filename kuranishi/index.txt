@@ -1,0 +1,17 @@
+b0000 branch 0 codim 0 N 1 nlive 0 nc 0 classsize 1
+b0001 branch 1 codim 2 N 1 nlive 1 nc 1 classsize 12
+b0002 branch 2 codim 2 N 1 nlive 1 nc 1 classsize 6
+b0005 branch 5 codim 3 N 1 nlive 2 nc 12 classsize 6
+b0047 branch 47 codim 3 N 2 nlive 3 nc 3 classsize 6
+b0048 branch 48 codim 3 N 2 nlive 2 nc 2 classsize 6
+b1193 branch 1193 codim 3 N 1 nlive 2 nc 8 classsize 3
+b0025 branch 25 codim 4 N 2 nlive 2 nc 3 classsize 24
+b0027 branch 27 codim 4 N 2 nlive 4 nc 16 classsize 6
+b0028 branch 28 codim 4 N 2 nlive 3 nc 16 classsize 6
+b0031 branch 31 codim 4 N 3 nlive 3 nc 9 classsize 12
+b0035 branch 35 codim 4 N 1 nlive 2 nc 2 classsize 24
+b0036 branch 36 codim 4 N 1 nlive 5 nc 15 classsize 6
+b0038 branch 38 codim 4 N 1 nlive 2 nc 2 classsize 24
+b0049 branch 49 codim 4 N 1 nlive 2 nc 2 classsize 24
+b0051 branch 51 codim 4 N 1 nlive 2 nc 2 classsize 12
+b1198 branch 1198 codim 4 N 2 nlive 2 nc 2 classsize 24

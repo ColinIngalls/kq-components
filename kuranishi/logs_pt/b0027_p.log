@@ -1,0 +1,12 @@
+ -- setting random seed to 1
+p 1000003 seed 1 point {5, 7}
+syzygy dim at the point: 4
+pivots {2, 3, 7, 15}
+gauge directions {(1,2), (2,1)}; rank 2; slice c = 0: {c_5 r2 x2x3 g[-1, 1, 0, 0], c_9 r4 x1x3 g[1, -1, 0, 0]}
+ZERO {c_6 r2 x1x3 g[0, 0, 0, 0], c_8 r3 x1x4 g[0, 0, 0, 0]}
+FIXED {c_3 r1 x3x4 g[-1, -1, 1, 1], c_13 r6 x1x1 g[2, 0, -1, -1], c_15 r6 x2x2 g[0, 2, -1, -1]} := {2, 3, 11}
+#c 14  #Y 50  #eqs 269, setup .0265291 s
+gb: 88 elements, codim 71, 2.07709 s
+PTDIM 1 degree 7, 2.08856 s
+PTVERDICT dim 1 2.0886 s
+EXIT 0

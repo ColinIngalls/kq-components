@@ -1,0 +1,39 @@
+ -- setting random seed to 11
+F1 (stratum 1, N 1, 7 params): extra weights {};  0 in conv: false;  rank q-map 6  => K_Q limit with parameters fixed, q-locus dim >= 6
+F3 (stratum 7, N 1, 6 params): extra weights {{-1, -1, 0, 2}};  0 in conv: false;  rank q-map 4  => K_Q limit with parameters fixed, q-locus dim >= 4
+F10 (stratum 21, N 1, 5 params): extra weights {{-1, -1, 0, 2}, {-1, 0, 2, -1}};  0 in conv: false;  rank q-map 2  => K_Q limit with parameters fixed, q-locus dim >= 2
+F11 (stratum 42, N 1, 6 params): extra weights {{-1, -1, 1, 1}};  0 in conv: false;  rank q-map 4  => K_Q limit with parameters fixed, q-locus dim >= 4
+F13 (stratum 45, N 3, 4 params): extra weights {{2, 0, -1, -1}, {-1, 0, -1, 2}, {-1, 0, 2, -1}};  0 in conv: true;  rank q-map 1  => needs parameter degeneration
+F14 (stratum 45, N 3, 4 params): extra weights {{2, 0, -1, -1}, {-1, 0, -1, 2}, {-1, 0, 2, -1}};  0 in conv: true;  rank q-map 1  => needs parameter degeneration
+F15 (stratum 46, N 3, 6 params): extra weights {{2, -1, 0, -1}, {-1, -1, 0, 2}, {-1, 2, 0, -1}};  0 in conv: true;  rank q-map 2  => needs parameter degeneration
+F16 (stratum 48, N 28, 4 params): extra weights {{-1, -1, 0, 2}, {-1, 2, -1, 0}, {-1, 0, 2, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F17 (stratum 49, N 28, 4 params): extra weights {{-1, -1, 0, 2}, {-1, 2, -1, 0}, {-1, 0, 2, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F18 (stratum 50, N 7, 4 params): extra weights {{2, -1, 0, -1}, {-1, 0, 2, -1}, {0, 2, -1, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F19 (stratum 52, N 2, 5 params): extra weights {{-1, -1, 0, 2}, {-1, 1, -1, 1}, {0, 2, -1, -1}};  0 in conv: false;  rank q-map 2  => K_Q limit with parameters fixed, q-locus dim >= 2
+F20 (stratum 66, N 1, 5 params): extra weights {{-1, -1, 1, 1}, {-1, 0, -1, 2}, {0, -1, 2, -1}};  0 in conv: false;  rank q-map 2  => K_Q limit with parameters fixed, q-locus dim >= 2
+F22 (stratum 66, N 1, 5 params): extra weights {{-1, -1, 1, 1}, {0, -1, 2, -1}};  0 in conv: false;  rank q-map 2  => K_Q limit with parameters fixed, q-locus dim >= 2
+F36 (stratum 77, N 20, 4 params): extra weights {{2, -1, -1, 0}, {-1, -1, 0, 2}, {-1, 1, -1, 1}, {0, 2, -1, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F37 (stratum 77, N 20, 4 params): extra weights {{-1, -1, 0, 2}, {-1, 1, -1, 1}, {-1, 0, 2, -1}, {0, 2, -1, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F38 (stratum 77, N 20, 4 params): extra weights {{2, -1, -1, 0}, {-1, 0, 2, -1}, {0, 2, -1, -1}, {1, -1, 1, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F39 (stratum 77, N 20, 4 params): extra weights {{2, -1, -1, 0}, {-1, -1, 0, 2}, {-1, 0, 2, -1}, {1, -1, 1, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F40 (stratum 80, N 2, 6 params): extra weights {{1, -1, 0, 0}, {-1, 1, 0, 0}, {-1, -1, 0, 2}};  0 in conv: true;  rank q-map 2  => needs parameter degeneration
+F41 (stratum 86, N 10, 5 params): extra weights {{-1, -1, 1, 1}, {-1, 2, 0, -1}, {0, -1, 2, -1}};  0 in conv: false;  rank q-map 1  => K_Q limit with parameters fixed, q-locus dim >= 1
+F44 (stratum 86, N 10, 5 params): extra weights {{2, -1, -1, 0}, {-1, -1, 1, 1}, {-1, 0, -1, 2}};  0 in conv: false;  rank q-map 1  => K_Q limit with parameters fixed, q-locus dim >= 1
+F45 (stratum 86, N 10, 4 params): extra weights {{-1, -1, 1, 1}, {-1, 0, -1, 2}, {-1, 2, 0, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F48 (stratum 86, N 10, 4 params): extra weights {{-1, -1, 1, 1}, {-1, 0, -1, 2}, {-1, 2, 0, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F49 (stratum 86, N 10, 4 params): extra weights {{2, -1, -1, 0}, {-1, -1, 1, 1}, {0, -1, 2, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F50 (stratum 86, N 10, 4 params): extra weights {{2, -1, -1, 0}, {-1, -1, 1, 1}, {0, -1, 2, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F53 (stratum 87, N 10, 5 params): extra weights {{2, -1, -1, 0}, {-1, 0, -1, 2}, {-1, 2, 0, -1}, {0, -1, 2, -1}};  0 in conv: true;  rank q-map 0  => needs parameter degeneration
+F54 (stratum 87, N 10, 5 params): extra weights {{2, -1, -1, 0}, {-1, -1, 1, 1}, {-1, 0, -1, 2}, {-1, 2, 0, -1}, {0, -1, 2, -1}};  0 in conv: true;  rank q-map 0  => needs parameter degeneration
+F57 (stratum 87, N 10, 4 params): extra weights {{-1, -1, 1, 1}, {-1, 0, -1, 2}, {-1, 2, 0, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F58 (stratum 87, N 10, 4 params): extra weights {{2, -1, -1, 0}, {-1, -1, 1, 1}, {0, -1, 2, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F60 (stratum 90, N 1, 7 params): extra weights {{0, -1, 1, 0}, {-1, -1, 0, 2}, {0, 1, -1, 0}, {-1, 0, -1, 2}};  0 in conv: true;  rank q-map 3  => needs parameter degeneration
+F61 (stratum 90, N 1, 6 params): extra weights {{0, -1, 1, 0}, {-1, -1, 0, 2}, {0, 1, -1, 0}, {-1, 0, -1, 2}};  0 in conv: true;  rank q-map 2  => needs parameter degeneration
+F67 (stratum 103, N 8, 4 params): extra weights {{-1, -1, 1, 1}, {-1, 2, -1, 0}, {-1, 1, 1, -1}, {0, -1, 2, -1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F69 (stratum 103, N 8, 4 params): extra weights {{2, -1, 0, -1}, {-1, -1, 1, 1}, {-1, 0, -1, 2}, {1, -1, -1, 1}};  0 in conv: false;  rank q-map 0  => K_Q limit with parameters fixed, q-locus dim >= 0
+F81 (stratum 112, N 2, 9 params): extra weights {{-1, -1, 2, 0}, {-1, -1, 1, 1}, {-1, -1, 0, 2}, {0, 0, -1, 1}, {0, 0, 1, -1}};  0 in conv: true;  rank q-map 4  => needs parameter degeneration
+F82 (stratum 112, N 2, 7 params): extra weights {{-1, -1, 1, 1}, {0, 0, -1, 1}, {0, 0, 1, -1}};  0 in conv: true;  rank q-map 3  => needs parameter degeneration
+F85 (stratum 114, N 1, 8 params): extra weights {{-1, -1, 1, 1}, {-1, -1, 0, 2}, {0, 0, -1, 1}, {0, 0, 1, -1}};  0 in conv: true;  rank q-map 4  => needs parameter degeneration
+F86 (stratum 120, N 6, 9 params): extra weights {{2, -1, 0, -1}, {0, 0, 1, -1}, {-1, -1, 2, 0}, {-1, -1, 1, 1}, {-1, -1, 0, 2}, {-1, 2, -1, 0}, {0, 0, -1, 1}, {-1, 2, 0, -1}};  0 in conv: true;  rank q-map 2  => needs parameter degeneration
+F90 (stratum 120, N 6, 6 params): extra weights {{-1, -1, 1, 1}, {-1, 2, -1, 0}, {-1, 2, 0, -1}, {0, 0, 1, -1}, {0, 0, -1, 1}};  0 in conv: true;  rank q-map 0  => needs parameter degeneration
+F91 (stratum 120, N 6, 6 params): extra weights {{2, -1, 0, -1}, {-1, -1, 1, 1}, {0, 0, -1, 1}, {0, 0, 1, -1}};  0 in conv: true;  rank q-map 0  => needs parameter degeneration

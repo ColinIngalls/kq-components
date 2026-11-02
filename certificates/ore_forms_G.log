@@ -1,0 +1,15 @@
+support (t x4^2, u x1x4, s x1^2) = {1, 0, 0}: Q-locus components:
+   dim 7 (in Q-space of dim 6): {q24*q34-1, q12*q13-q14^2}
+support (t x4^2, u x1x4, s x1^2) = {0, 1, 0}: Q-locus components:
+   dim 7 (in Q-space of dim 6): {q24*q34-q14, q12*q13-q14}
+support (t x4^2, u x1x4, s x1^2) = {0, 0, 1}: Q-locus components:
+   dim 7 (in Q-space of dim 6): {q14^2-q24*q34, q12*q13-1}
+support (t x4^2, u x1x4, s x1^2) = {1, 0, 1}: Q-locus components:
+   dim 6 (in Q-space of dim 6): {q14-1, q24*q34-1, q12*q13-1}
+   dim 6 (in Q-space of dim 6): {q14+1, q24*q34-1, q12*q13-1}
+support (t x4^2, u x1x4, s x1^2) = {1, 1, 0}: Q-locus components:
+   dim 6 (in Q-space of dim 6): {q14-1, q24*q34-1, q12*q13-1}
+support (t x4^2, u x1x4, s x1^2) = {0, 1, 1}: Q-locus components:
+   dim 6 (in Q-space of dim 6): {q14-1, q24*q34-1, q12*q13-1}
+support (t x4^2, u x1x4, s x1^2) = {1, 1, 1}: Q-locus components:
+   dim 6 (in Q-space of dim 6): {q14-1, q24*q34-1, q12*q13-1}

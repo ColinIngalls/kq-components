@@ -1,0 +1,12 @@
+ -- setting random seed to 1
+=== CLASS b28 N 2 S {{-1, -1, 1, 1}, {0, 2, -1, -1}, {2, 0, -1, -1}}
+CORR b28 S'={} cosetdim 6 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0662526 s)
+CORR b28 S'={{-1, -1, 1, 1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0782221 s)
+CORR b28 S'={{0, 2, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0799262 s)
+CORR b28 S'={{2, 0, -1, -1}} cosetdim 4 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.149071 s)
+CORR b28 S'={{-1, -1, 1, 1}, {0, 2, -1, -1}} cosetdim 2 corrW {{-1, 1, 0, 0}} #c 3 -> FLAT soldim 1 naive_ok false  (.0666387 s)
+CORR b28 S'={{-1, -1, 1, 1}, {2, 0, -1, -1}} cosetdim 2 corrW {{1, -1, 0, 0}} #c 3 -> FLAT soldim 1 naive_ok false  (.0668551 s)
+CORR b28 S'={{0, 2, -1, -1}, {2, 0, -1, -1}} cosetdim 3 corrW {} #c 0 -> FLAT soldim 0 naive_ok true  (.0682773 s)
+
+
+ *** out of memory trying to allocate 840 bytes, exiting ***

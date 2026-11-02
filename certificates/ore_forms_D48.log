@@ -1,0 +1,3 @@
+D4 order {1, 2, 4, 3}: conditions == ideal(b1198) cap ideal(b1199)? true
+  same for every admissible order? true
+D8/D9 skeleton (x2x1 = q12 x1x2 + t1 x3x4, x4x3 = q34 x3x4 + t2 x2^2 + t3 x1^2): admissible orders 0

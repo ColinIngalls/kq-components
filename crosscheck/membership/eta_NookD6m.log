@@ -1,0 +1,31 @@
+Magma V2.25-7     Sun Nov  1 2026 09:11:22 on ottawa   [Seed = 2787869903]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "eta_NookD6m.m"
+KNOWN NookD6m rank_R=6 dim_omega=1 (6.0E-2s)
+KETA NookD6m [
+v,
+1/v^3,
+-v^3,
+-1/v
+] (file: [
+1,
+1,
+1,
+1
+])
+KATOMS NookD6m [
+[ 0, 0, 1, 3 ],
+[ 0, 2, 2, 0 ],
+[ 1, 1, 1, 1 ],
+[ 2, 0, 0, 2 ],
+[ 3, 1, 0, 0 ]
+]
+KSUPP NookD6m [
+[ 0, 0, 1, 3 ],
+[ 1, 1, 1, 1 ],
+[ 2, 0, 0, 2 ],
+[ 3, 1, 0, 0 ]
+]
+
+Total time: 1.340 seconds, Total memory usage: 32.09MB

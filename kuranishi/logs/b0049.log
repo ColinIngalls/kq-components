@@ -1,0 +1,10 @@
+syzygy dim at generic Q: 4
+pivots {2, 3, 7, 15}
+#u 2  #c 2  #Y 26
+saturated, .0520537 s; codim 30
+components 1, .143891 s
+COMP dim 4 dimImageQ 2 c_identically0 false meets_t0 true
+   Q-restriction: {}
+   c-part: {c_1-y_156, u_1*c_2-y_145, u_2*y_145*y_156+c_2*y_33, u_2*y_33*y_145^2+c_2*y_156*y_169, u_2^2*y_145^3-c_2^2*y_169, u_1*u_2^2*y_145^2-c_2*y_169}
+KURVERDICT DONE 1 .150298 s
+EXIT 0

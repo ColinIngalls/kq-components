@@ -1,0 +1,32 @@
+Magma V2.25-7     Sat Oct 31 2026 08:45:41 on ottawa   [Seed = 1557386359]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "d2.m"
+Loading "../kq_lib.m"
+Loading "../branches_data.m"
+Loading "d2_data.m"
+
+=== CLASS b1199  N=2  S=[
+[ -1, 1, -1, 1 ],
+[ 1, 1, -1, -1 ]
+]  Q0=[ 1/25, 16/19375, 775/16, -1, -25, -16/31 ]
+SUB b1199 S'=[
+[ -1, 1, -1, 1 ]
+] cosetdim=4 genlive=[
+[ -1, 1, -1, 1 ]
+] hh2=[ 1 ] nterms=1 naive_flat=true fibre_pred=5 (0.3s)
+SUB b1199 S'=[] cosetdim=6 genlive=[] hh2=[] nterms=0 naive_flat=true fibre_pred=6 (0.2s)
+SUB b1199 S'=[
+[ -1, 1, -1, 1 ],
+[ 1, 1, -1, -1 ]
+] cosetdim=2 genlive=[
+[ -1, 1, -1, 1 ],
+[ 1, 1, -1, -1 ]
+] hh2=[ 1, 1 ] nterms=2 naive_flat=true fibre_pred=4 (0.2s)
+SUB b1199 S'=[
+[ 1, 1, -1, -1 ]
+] cosetdim=4 genlive=[
+[ 1, 1, -1, -1 ]
+] hh2=[ 1 ] nterms=1 naive_flat=true fibre_pred=5 (0.2s)
+
+Total time: 1.399 seconds, Total memory usage: 32.09MB

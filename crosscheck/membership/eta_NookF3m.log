@@ -1,0 +1,36 @@
+Magma V2.25-7     Sun Nov  1 2026 09:14:02 on ottawa   [Seed = 1979209400]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "eta_NookF3m.m"
+KNOWN NookF3m rank_R=6 dim_omega=1 (9.0E-2s)
+KETA NookF3m [
+1,
+-1/a*b*c,
+-a/b/c,
+1
+] (file: [
+1,
+1,
+1,
+1
+])
+KATOMS NookF3m [
+[ 0, 0, 0, 1 ],
+[ 0, 1, 1, 0 ],
+[ 0, 1, 1, 2 ],
+[ 0, 2, 2, 0 ],
+[ 1, 0, 0, 0 ],
+[ 1, 0, 0, 1 ],
+[ 1, 0, 0, 3 ],
+[ 1, 1, 1, 1 ],
+[ 2, 0, 0, 2 ],
+[ 2, 1, 1, 0 ],
+[ 3, 0, 0, 1 ]
+]
+KSUPP NookF3m [
+[ 1, 0, 0, 3 ],
+[ 1, 1, 1, 1 ],
+[ 3, 0, 0, 1 ]
+]
+
+Total time: 1.379 seconds, Total memory usage: 32.09MB
