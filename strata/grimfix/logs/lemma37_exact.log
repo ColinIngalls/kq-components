@@ -1,0 +1,5 @@
+EXACT Lemma 3.7 (printed), n=2, total degree <= 4: 280 basis elements, 142 fail
+  first failure: ((0, 0), (1, 1), (0, 1), {((0, 1), (0, 1), (1, 0)): {(2,): -1, (1,): -1}, ((0, 0), (0, 1), (1, 1)): {(0,): 1, (1,): 1}})
+EXACT Lemma 3.7 (corrected), n=2, total degree <= 6: 840 basis elements, 0 fail
+EXACT Lemma 3.7 (corrected), n=3, total degree <= 4: 1680 basis elements, 0 fail
+EXACT Lemma 3.7 (corrected), n=4, total degree <= 3: 2640 basis elements, 0 fail

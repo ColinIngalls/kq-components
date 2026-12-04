@@ -1,0 +1,37 @@
+#!/bin/bash
+# Fast exact checks (Python 3 + Macaulay2, no Magma), a few minutes in total.  Run from the top directory.
+# Each check prints PASS or FAIL; the script exits non-zero if any check fails.
+# Some scripts rewrite their output files (M2 versions format rationals differently), so everything runs in a
+# temporary copy of the repository and the checkout is left untouched.
+SRC="$(cd "$(dirname "$0")" && pwd)"; WORK=$(mktemp -d); trap 'rm -rf "$WORK"' EXIT
+cp -r "$SRC"/. "$WORK"/ && rm -rf "$WORK/.git"; cd "$WORK"; fails=0; n=0
+check() {   # check NAME EXPECTED-REGEX COMMAND...
+  local name=$1 want=$2; shift 2; n=$((n+1))
+  local out; out=$("$@" 2>&1)
+  if echo "$out" | grep -Eq "$want"; then echo "PASS $n  $name"; else echo "FAIL $n  $name"; echo "$out" | tail -5; fails=$((fails+1)); fi
+}
+check "strata: 2105 branches; by codim 0,2,3,4,5,6: 1 18 21 162 360 1543 (App. B)" \
+  "branches per codim \[1, 18, 21, 162, 360, 1543\]" bash -c "cd strata && python3 strata.py > /dev/null && python3 strata_table.py"
+check "Table 2 (strata up to S4 by codim): 1 2 4 10 21 29" "total \[1, 2, 4, 10, 21, 29\]" bash -c "cd strata && python3 strata_table.py"
+check "Prop 6.1 / Table 4: every family a component (24 COMPONENT verdicts)" "^24$" \
+  bash -c "cd certificates && M2 --script ks_all.m2 2>&1 | grep -c COMPONENT"
+check "Prop 7.5.1(2): D7 and D8 components at two rational points each" "^4$" \
+  bash -c "cd certificates && M2 --script ks_D78.m2 2>&1 | grep -c 'COMPONENT'"
+check "Rem 7.5.3: D8 over Q(s), Hilbert function 1,4,10,20,35,56 at three points" "^3$" \
+  bash -c "cd families && M2 --script d8_family.m2 2>&1 | grep -c '{1, 4, 10, 20, 35, 56}  (want'"
+check "Prop 7.2.1: class b1193, exact at a rational point: 3 components, fibre dims 6,5,5" "^6 5 5 $" \
+  bash -c "cd kuranishi/exact && M2 --script b1193_qq.m2 2>&1 | grep '^COMP fibre dim' | awk '{printf \"%s \", \$4}'"
+check "Rem 5.5.1: corrected Lemma 3.7 is a homotopy, exact over Z[q^+-1] (n = 4, degree <= 2)" "0 fail" \
+  bash -c "cd strata/grimfix && python3 homotopy_exact.py 4 2 corrected"
+check "Rem 5.5.1: printed Lemma 3.7 is not (n = 2)" "[1-9][0-9]* fail" \
+  bash -c "cd strata/grimfix && python3 homotopy_exact.py 2 3 printed"
+check "Rem 5.5.1: closed form Q' = mechanical composition, all 2916 HH2 basis pairs" "brackets identical: 2916 of 2916" \
+  bash -c "cd strata/grimfix && python3 closedform.py"
+check "Rem 5.5.1: corrected Thm 3.9 vs exact ranks and joint spans (mod p; exact run: strata/logs/gc_*.log)" \
+  "pairs agree 19674 disagree 0 \| joint spans agree 18602 disagree 0" bash -c "cd strata/grimfix && python3 -c 'import harness as H, corrected as C; H.test(C.coef, \"corrected\")'"
+check "Rem 5.5.1: logged exact Magma run of grim_corrected.m: 19674 + 18602 agree, 0 disagree" "^19674 18602 0$" \
+  bash -c "cd strata/logs && a=\$(grep -h GRIMCORRDONE gc_*.log | sed 's/.*agree=\([0-9]*\).*disagree=\([0-9]*\)/\1 \2/' | awk '{s+=\$1; d+=\$2} END{print s, d}'); w=\$(grep -h JOINTSPANS gc_*.log | sed 's/.*agree=\([0-9]*\).*disagree=\([0-9]*\)/\1 \2/' | awk '{s+=\$1; d+=\$2} END{print s, d}'); set -- \$a \$w; echo \$1 \$3 \$((\$2+\$4))"
+check "Thm B paragraph: the two cosets of D4 are not related by a permutation" "0 of 24 x 4 tests" \
+  bash -c "cd strata/d4cosets && python3 d4_perm.py"
+echo "$((n-fails)) of $n checks pass"
+exit $fails

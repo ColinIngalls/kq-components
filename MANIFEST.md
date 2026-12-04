@@ -1,0 +1,54 @@
+# MANIFEST: statements of the paper → scripts → logs
+
+Paper: C. Ingalls, R. Nookala, *Components of the moduli of four-dimensional AS-regular algebras through quantum
+polynomial rings*. **Statement numbers are those of draft v6.** Appendix B of v6 is "Computations"; Appendix A is the
+table of weights.
+
+**Field** says what the computation proves:
+- *exact*: over ℚ, ℚ(ζ_N), or a function field over them;
+- *exact at points*: at explicit rational or number-field points;
+- *mod p*: at random points modulo a large prime. Such results are used only as evidence.
+
+The **Check** column gives the line to look for in the log. Run scripts from their own directory; `REPRODUCE.md` gives
+the commands. ✓ marks the rows rerun by `verify_quick.sh`.
+
+| Statement (v6) | Content | Script(s) | Log / output | Field | Check |
+|---|---|---|---|---|---|
+| App. A, Prop. 3.2.5, Thm 3.2.1 (Grimley Thm 3.3) | the 31 weights and their characters; generic Q: HH²₀ = 6 | `strata/strata.py` | `strata/logs/strata.out`, `strata/branches.json` | exact (integer) | ✓ |
+| Prop. 4.1, Table 1, Table 2 | 2105 branches, 674 live sets, 1959 with N > 1; by codimension 0, 2, 3, 4, 5, 6: 1, 18, 21, 162, 360, 1543; classes up to S₄: 1, 2, 4, 10, 21, 29 | `strata/strata.py`, `strata/strata_table.py` | `branches per codim [...]`, `total [...]` | exact | ✓ |
+| Rem. 4.2 | the first draft's lattice counts reproduced; differences in codim 5, 6 | `strata/draft_counts.py` | `strata/logs/draft_counts.out` | exact | |
+| Rem. 3.2.2 | HH²(A)_{0,γ} for all 31 weights at the generic point of all 2105 branches; support = live set; HH²₀ = formula | `strata/hh2_check.m` (`run_magma.sh hh2_check hh2`) | `strata/logs/hh2_*.log`: 2105 `HH2B` lines, all `support_eq_live=true`, `HH2_0 = formula` | exact | |
+| Prop. 5.1.2 | single-weight families flat (every unit term, and all together) | `strata/flat.m`, `flat_tests.m` (`run_magma.sh flat fl 615`) | `strata/logs/fl_*.log` (`FLAT` lines, `flat=[ true ... ]`) | exact | |
+| Thm 5.2.1, Table 3, §5.4 | order-2 obstruction ranks for all 19,674 (branch, pair) cases; joint spans for 18,602 (branch, weight) cases | `strata/task1.m`, `strata/task1w.m` | `strata/logs/t1_*.log` (`PB`), `t1w_*.log` (`PW`) | exact | |
+| Thm 5.2.1, Conj. 5.2.2 | the logarithmic bracket π_Q{ , } agrees with all ranks and joint spans | `strata/bracket_b.py` | `strata/logs/bracket_b.out` | combinatorial, compared with the exact data | |
+| Prop. 5.3.1 | opposite pair ±(−1,−1,1,1): obstruction of rank 3 in weight 0 | `strata/task1.m` | `t1_*.log` | exact | |
+| Prop. 5.3.2 | (0,−1,−1,2), (−1,0,2,−1): obstructed on exactly 11 of 76 branches | `strata/analyse1.py` | `strata/logs/analyse1.out` | exact | |
+| Rem. 5.5.1 | Grimley Thm 3.9 **as printed**: 132 disagreements in ranks (117 in joint spans), 0 at Q = 1 | `strata/grim.m`; `strata/grimfix/harness.py` | `strata/logs/gr_*.log` (`GRIMDONE`); `grimfix/logs/printed_modp.log` | exact; mod p | |
+| Rem. 5.5.1 | the printed Lemma 3.7 is not a homotopy for n ≥ 2; the corrected one is (n = 2, deg ≤ 6; n = 3, deg ≤ 4; n = 4, deg ≤ 3) | `strata/grimfix/homotopy_exact.py` | `grimfix/logs/lemma37_exact.log` | exact over ℤ[q^{±1}] | ✓ |
+| Rem. 5.5.1 | **corrected** Thm 3.9 (closed form Q′): 0 disagreements in all ranks, joint spans and Q = 1 cases | `strata/grim_corrected.m` (`run_magma.sh grim_corrected gc`); `grimfix/corrected.py`, `closedform.py` | `strata/logs/gc_*.log` (`GRIMCORRDONE`, `JOINTSPANS`); `grimfix/logs/corrected_modp.log`, `closedform_identity.log` | exact (Magma); mod p (Python) | ✓ |
+| Rem. 5.5.1 | Negron–Witherspoon with a numerically solved homotopy: 0 disagreements (independent of the closed form) | `strata/grimfix/nw.py` | `grimfix/logs/nw_*.log` | mod p | |
+| Rem. 5.5.1 (comparison) | corrected bracket = π_Q{ , } after a diagonal rescaling on 2073 of 2105 branches | `strata/grimfix/gauge_branch.py` | `grimfix/logs/gauge_branch.log` | mod p | |
+| Table 4, Prop. 6.1 | F₁, F₂, F₃⁻, G, D₁–D₆: HH²₀ = family rank ⇒ component, at two rational points each | `certificates/ks_all.m2` (`ks_lib.m2`) | `certificates/ks_all.log`: 24 × `COMPONENT` | exact at points | ✓ |
+| Prop. 6.2, Rem. 6.3 | Ore forms: 24 orderings, diamond lemma; conditions on Q (and C) cut out the branch (D₄: both cosets) | `certificates/ore_forms*.m2` (`ore_lib.m2`) | `certificates/ore_forms*.log` | exact over ℚ(Q, t, s) | |
+| Rem. 6.4, Table 5, Rem. 6.5 | F₃^±, G, J: live sets, flatness | `strata/flat.m`, `kuranishi/` (classes b0047, b0048) | `strata/logs/fl_*.log`, `kuranishi/logs/b0047.log`, `b0048.log` | exact | |
+| Table 6, Thm 7.4.1 | strata of dimension ≥ 3 and their components | `kuranishi/make_kur.py` → `kuranishi/jobs/`, `kur_lib.m2` | `kuranishi/logs/b000*.log`, `b0047.log`, `b0048.log` (`KURVERDICT DONE`) | exact over the branch function field | |
+| Prop. 7.2.1 | stratum of ±(−1,−1,1,1) (b1193): 3 components through K_Q, fibre dims 6, 5, 5 | `kuranishi/exact/b1193_qq.m2`; `kuranishi/jobs_gen/b1193_s*.m2` | `kuranishi/exact/b1193_qq.log` (`COMP fibre dim`); `kuranishi/logs_gen/` | exact at a rational point; mod p | ✓ |
+| Lemma 7.3.3, Prop. 7.3.4 | Jordan stratum B_J: obstruction rank 3, dim HH²₀ = 12 (6 + 3 + 3), quadratic obstruction = 2 × 2 minors | `dim2/jordan_obstruction.m` | `dim2/jordan_obstruction.log` | exact over ℚ(q₁₂, q₁₃, q₂₃) | |
+| Table 7, Prop. 7.5.1(1) | D₁–D₇: naive families flat; D₆: corrected family flat, C solved exactly | `dim2/d2.m`, `dim2/t6corr.m` | `dim2/logs/d2_*.log`, `dim2/t6corr.log` | exact | |
+| Prop. 7.5.1(2) | D₇ (all three cosets) and D₈ are components: tangent-space certificate at two rational points | `certificates/ks_D78.m2`, `certificates/ks_D7z.m2` (ℚ(ζ₃)) | `certificates/ks_D78.log`, `ks_D7z.log` | exact at points | ✓ |
+| Rem. 7.5.2 | Ore conditions of the corrected D₆ = its flatness; the pole of C | `certificates/poleC_D6.m2` | `certificates/poleC_D6.log` | exact | |
+| Prop. 6.2(6), App. B | Hilbert functions of A₃ (through degree 6) and D₇ (through degree 5) at two rational points of the branch; point scheme of A₃ (Hesse cubic) smooth at three rational points | `certificates/ore_forms_D7.m2` | `certificates/ore_forms_D7.log` | exact at points | |
+| Rem. 7.5.3 | D₈ = the generic component of the fixed-coordinate Kuranishi fibre of b0028 over ℚ(u, v); flat in degree 3 over ℚ(u, v, s); Hilbert function through degree 5 at three points | `kuranishi/jobs_pt/b0028_fam.m2`, `families/d8_family.m2`, `certificates/ks_D78.m2` | `kuranishi/logs_pt/fam/b0028_fam.log`, `families/d8_family.log` | exact | ✓ |
+| §7.6, Conj. 7.6.1 (evidence) | b0031 (class of D₇): 6 components, 5 through K_Q | `kuranishi/exact/b0031_qq.m2` | `kuranishi/exact/b0031_qq.log` | exact at a rational point | |
+| §7.6, Conj. 7.6.1 (evidence) | b0027: outside q₁₂ = −1 the fibre has dimension 1, so no further component | `kuranishi/jobs_pt/b0027_sat4_*.m2` | `kuranishi/logs_pt/sat/` (`PTVERDICT dim 1`; `p 0` = exact) | exact at 4 rational points; mod p at 3 | |
+| §7.6, Conj. 7.6.1, 7.6.2 (evidence) | relative Kuranishi of b1193, b0031, b0032 at a random point | `kuranishi/jobs_gen/` (`kur_gen_lib.m2`) | `kuranishi/logs_gen/` | mod p | |
+| §7.6 (evidence) | second-order cones of b0027, b0028, b0036; corrected families per subset | `dim2/cone.m`, `cone_sum.py`, `dim2/corr.m2` | `dim2/logs/cone_*.log`, `corr_*.log` | cones exact over the branch, decomposed at a point; `corr` mod p | |
+| Rem. 7.5.3 (evidence) | dimension of the fixed-coordinate fibre for D₈ | `kuranishi/jobs_pt/b0028_*.m2`, `b0027_t1_*.m2` | `kuranishi/logs_pt/t1/`, `b0028_p.log` | mod p (and exact at points) | |
+| Thm B, Table 7 (count of components) | the two cosets of D₄ (b1198, b1199) are not related by a permutation or Galois conjugation (count: eleven) | `strata/d4cosets/d4_perm.py` | `strata/d4cosets/d4_perm.log` | exact over ℚ | ✓ |
+| App. C | membership of our families in the maximal families of the classification; Nakayama strata | `crosscheck/membership/` | `memb_*.log` (`KRESULT`), `eta_*.log` (`KETA`) | exact | |
+| App. C | D₈ is dense in st114_222_6 (tangent spaces at two points) | `crosscheck/d8_dense.m2` | `crosscheck/d8_dense.log` | exact at points | |
+| App. C | screens: in_w of the 91 families (only F₁ has interior K_Q points); degenerations of F₂, F₃₀, F₈₅ (control F₁₅) | `crosscheck/screen/`, `crosscheck/degen/` | `inw_screen_5.log`, `screen/logs/`, `degen/run_*_s*.log` | random points | |
+
+The classification compared with in Appendix C is C. Ingalls, *A classification of four-dimensional Koszul
+Artin–Schelter regular algebras whose Nakayama automorphism has distinct eigenvalues*, with companion repository
+https://github.com/ColinIngalls/ArtinSchelterRegular (release v1.0-dim4, doi:10.5281/zenodo.24792643).

@@ -1,0 +1,7 @@
+p = 1008001 L = 1680
+Grimley Thm 3.9 as printed: pairs agree 19542 disagree 132 | joint spans agree 18485 disagree 117 | Q=1 pairs agree 465 disagree 0
+   dis: branch 6 codim 3 N 1 g (-1, 0, 0, 1) d (1, 0, 0, -1) w (0, 0, 0, 0) formula 4 exact 3
+   dis: branch 7 codim 3 N 1 g (-1, 0, 1, 0) d (1, 0, -1, 0) w (0, 0, 0, 0) formula 4 exact 3
+   dis: branch 10 codim 3 N 1 g (-1, 1, 0, 0) d (1, -1, 0, 0) w (0, 0, 0, 0) formula 4 exact 3
+   dis: branch 15 codim 3 N 1 g (0, -1, 0, 1) d (0, 1, 0, -1) w (0, 0, 0, 0) formula 4 exact 3
+   dis: branch 16 codim 3 N 1 g (0, -1, 1, 0) d (0, 1, -1, 0) w (0, 0, 0, 0) formula 4 exact 3
