@@ -31,6 +31,10 @@ check "Rem 5.5.1: corrected Thm 3.9 vs exact ranks and joint spans (mod p; exact
   "pairs agree 19674 disagree 0 \| joint spans agree 18602 disagree 0" bash -c "cd strata/grimfix && python3 -c 'import harness as H, corrected as C; H.test(C.coef, \"corrected\")'"
 check "Rem 5.5.1: logged exact Magma run of grim_corrected.m: 19674 + 18602 agree, 0 disagree" "^19674 18602 0$" \
   bash -c "cd strata/logs && a=\$(grep -h GRIMCORRDONE gc_*.log | sed 's/.*agree=\([0-9]*\).*disagree=\([0-9]*\)/\1 \2/' | awk '{s+=\$1; d+=\$2} END{print s, d}'); w=\$(grep -h JOINTSPANS gc_*.log | sed 's/.*agree=\([0-9]*\).*disagree=\([0-9]*\)/\1 \2/' | awk '{s+=\$1; d+=\$2} END{print s, d}'); set -- \$a \$w; echo \$1 \$3 \$((\$2+\$4))"
+check "Thm 5.2.1/Conj 5.2.2: corrected bracket = -pi_Q{,} on every locus up to signs, mu-rescaled; = -Schouten at Q = 1 (exact, Z[q])" \
+  "'Q1 ok': 6120.*'U1 ok': 6120, 'U2 ok': 6120" bash -c "cd strata/grimfix && python3 universal_check.py | grep -v FAIL | tail -1"
+check "Conj 5.2.2: diagonal rescaling exists, exact over the stratum fields (sample: strata 40-60; all 2105 in logs/gauge0_exact_*)" \
+  "diagonal rescaling exists on 21 of 21" bash -c "cd strata/grimfix && LO=40 HI=60 python3 exact_gauge0.py | tail -1"
 check "Thm B paragraph: the two cosets of D4 are not related by a permutation" "0 of 24 x 4 tests" \
   bash -c "cd strata/d4cosets && python3 d4_perm.py"
 echo "$((n-fails)) of $n checks pass"

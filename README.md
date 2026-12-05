@@ -62,6 +62,11 @@ of Thm 3.9. With both corrections (`corrected.py`, closed form `closedform.py`, 
 agrees with all ranks and all 18,602 joint spans. `nw.py` recomputes the Negron–Witherspoon bracket with a homotopy
 solved numerically; `gauge_branch.py` compares with the logarithmic bracket π_Q{ , } branch by branch.
 
+With the corrected formula, Conjecture 5.2.2 (the bracket on HH²₀ is π_Q{ , } up to rescaling) is decided for every Q:
+`universal_check.py` (exact over Z[q^±1]: in the basis −(⟨β⟩/⟨α⟩)^{1/2} x^α ε*_β, ⟨a⟩ = ∏_{k<l} q_kl^{a_k a_l}, the bracket is
+π_Q{ , } up to signs ±1), `exact_gauge0.py` + `signs.py` (exact on each of the 2105 strata: the signs are absorbed),
+`refined.py` (the same 2105 strata cover every Q), `cross.py` (the cross terms [u, e_γ] vanish).
+
 ### The two cosets of D4 (`strata/d4cosets/`)
 
 `d4_perm.py`: no permutation of the variables maps one torsion coset of D4 into the other (exact over Q); the number of

@@ -1,4 +1,7 @@
-"""Per branch, at its generic point mod p: corrected bracket on the live HH^2 basis vs log-Schouten (b), both projected
+"""SUPERSEDED (2026-12-05): this greedy mod-p propagation reported 32 strata without a diagonal rescaling; that was an
+artifact (a free scale fixed before a square equation constrained it).  The exact test exact_gauge0.py finds a rescaling on
+all 2105 strata.  Kept for the record.
+Per branch, at its generic point mod p: corrected bracket on the live HH^2 basis vs log-Schouten (b), both projected
 (outputs kept only for live w).  Is there a diagonal rescaling (nonzero scalars per basis element of HH^2_g and HH^3_w)
 with G = S * lam3 / (lam2 lam2')?"""
 import itertools, random, harness as H, corrected as C, schouten as SB

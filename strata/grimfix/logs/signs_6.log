@@ -1,0 +1,265 @@
+STRATUM 1585 N 20 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1586 N 20 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1587 N 20 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1588 N 20 eps (as fractions of a turn) {'1/2': 14, '0': 2} signs-only True
+STRATUM 1589 N 20 eps (as fractions of a turn) {'0': 18, '1/2': 8} signs-only True
+STRATUM 1590 N 20 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1591 N 20 eps (as fractions of a turn) {'1/2': 11, '0': 15} signs-only True
+STRATUM 1592 N 20 eps (as fractions of a turn) {'1/2': 14, '0': 2} signs-only True
+STRATUM 1593 N 8 eps (as fractions of a turn) {'1/2': 9, '0': 8} signs-only True
+STRATUM 1594 N 8 eps (as fractions of a turn) {'1/2': 9, '0': 8} signs-only True
+STRATUM 1595 N 8 eps (as fractions of a turn) {'0': 8, '1/2': 9} signs-only True
+STRATUM 1596 N 8 eps (as fractions of a turn) {'0': 14, '1/2': 3} signs-only True
+STRATUM 1597 N 8 eps (as fractions of a turn) {'0': 8, '1/2': 9} signs-only True
+STRATUM 1598 N 8 eps (as fractions of a turn) {'0': 14, '1/2': 3} signs-only True
+STRATUM 1599 N 8 eps (as fractions of a turn) {'0': 14, '1/2': 3} signs-only True
+STRATUM 1600 N 8 eps (as fractions of a turn) {'0': 14, '1/2': 3} signs-only True
+STRATUM 1601 N 12 eps (as fractions of a turn) {'0': 8, '1/2': 8} signs-only True
+STRATUM 1602 N 12 eps (as fractions of a turn) {'0': 18, '1/2': 8} signs-only True
+STRATUM 1603 N 12 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1604 N 12 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1605 N 12 eps (as fractions of a turn) {'0': 18, '1/2': 8} signs-only True
+STRATUM 1606 N 12 eps (as fractions of a turn) {'0': 8, '1/2': 8} signs-only True
+STRATUM 1607 N 16 eps (as fractions of a turn) {'1/2': 2, '0': 14} signs-only True
+STRATUM 1608 N 16 eps (as fractions of a turn) {'1/2': 5, '0': 21} signs-only True
+STRATUM 1609 N 16 eps (as fractions of a turn) {'1/2': 5, '0': 11} signs-only True
+STRATUM 1610 N 16 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1611 N 16 eps (as fractions of a turn) {'1/2': 11, '0': 15} signs-only True
+STRATUM 1612 N 16 eps (as fractions of a turn) {'1/2': 2, '0': 14} signs-only True
+STRATUM 1613 N 16 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1614 N 16 eps (as fractions of a turn) {'1/2': 11, '0': 15} signs-only True
+STRATUM 1615 N 16 eps (as fractions of a turn) {'1/2': 14, '0': 2} signs-only True
+STRATUM 1616 N 16 eps (as fractions of a turn) {'1/2': 5, '0': 11} signs-only True
+STRATUM 1617 N 16 eps (as fractions of a turn) {'1/2': 17, '0': 9} signs-only True
+STRATUM 1618 N 16 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1619 N 2 eps (as fractions of a turn) {'0': 28} signs-only True
+STRATUM 1620 N 2 eps (as fractions of a turn) {'0': 18, '1/2': 3} signs-only True
+STRATUM 1621 N 5 eps (as fractions of a turn) {'1/2': 5, '0': 11} signs-only True
+STRATUM 1622 N 5 eps (as fractions of a turn) {'1/2': 11, '0': 5} signs-only True
+STRATUM 1623 N 5 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1624 N 5 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1625 N 4 eps (as fractions of a turn) {'1/2': 11, '0': 11} signs-only True
+STRATUM 1626 N 4 eps (as fractions of a turn) {'0': 17, '1/2': 11} signs-only True
+STRATUM 1627 N 4 eps (as fractions of a turn) {'0': 11, '1/2': 11} signs-only True
+STRATUM 1628 N 2 eps (as fractions of a turn) {'0': 15, '1/2': 6} signs-only True
+STRATUM 1629 N 10 eps (as fractions of a turn) {'0': 9, '1/2': 17} signs-only True
+STRATUM 1630 N 10 eps (as fractions of a turn) {'0': 18, '1/2': 8} signs-only True
+STRATUM 1631 N 10 eps (as fractions of a turn) {'0': 18, '1/2': 8} signs-only True
+STRATUM 1632 N 10 eps (as fractions of a turn) {'0': 21, '1/2': 5} signs-only True
+STRATUM 1633 N 2 eps (as fractions of a turn) {'1/2': 9, '0': 12} signs-only True
+STRATUM 1634 N 2 eps (as fractions of a turn) {'1/2': 3, '0': 18} signs-only True
+STRATUM 1635 N 2 eps (as fractions of a turn) {'0': 15, '1/2': 6} signs-only True
+STRATUM 1636 N 6 eps (as fractions of a turn) {'0': 13, '1/2': 13} signs-only True
+STRATUM 1637 N 6 eps (as fractions of a turn) {'0': 13, '1/2': 13} signs-only True
+STRATUM 1638 N 10 eps (as fractions of a turn) {'1/2': 16, '0': 10} signs-only True
+STRATUM 1639 N 10 eps (as fractions of a turn) {'0': 13, '1/2': 13} signs-only True
+STRATUM 1640 N 10 eps (as fractions of a turn) {'0': 13, '1/2': 13} signs-only True
+STRATUM 1641 N 10 eps (as fractions of a turn) {'1/2': 16, '0': 10} signs-only True
+STRATUM 1642 N 4 eps (as fractions of a turn) {'1/2': 11, '0': 11} signs-only True
+STRATUM 1643 N 4 eps (as fractions of a turn) {'0': 17, '1/2': 11} signs-only True
+STRATUM 1644 N 4 eps (as fractions of a turn) {'1/2': 11, '0': 11} signs-only True
+STRATUM 1645 N 3 eps (as fractions of a turn) {'1/2': 10, '0': 6} signs-only True
+STRATUM 1646 N 3 eps (as fractions of a turn) {'0': 6, '1/2': 10} signs-only True
+STRATUM 1647 N 5 eps (as fractions of a turn) {'1/2': 5, '0': 11} signs-only True
+STRATUM 1648 N 5 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1649 N 5 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1650 N 5 eps (as fractions of a turn) {'1/2': 11, '0': 5} signs-only True
+STRATUM 1651 N 2 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1652 N 2 eps (as fractions of a turn) {'0': 7, '1/2': 3} signs-only True
+STRATUM 1653 N 2 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1654 N 2 eps (as fractions of a turn) {'0': 7, '1/2': 3} signs-only True
+STRATUM 1655 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1656 N 1 eps (as fractions of a turn) {'0': 46} signs-only True
+STRATUM 1657 N 1 eps (as fractions of a turn) {'0': 46} signs-only True
+STRATUM 1658 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1659 N 1 eps (as fractions of a turn) {'0': 11} signs-only True
+STRATUM 1660 N 1 eps (as fractions of a turn) {'0': 11} signs-only True
+STRATUM 1661 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1662 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1663 N 3 eps (as fractions of a turn) {'0': 15} signs-only True
+STRATUM 1664 N 3 eps (as fractions of a turn) {'0': 9, '1/2': 6} signs-only True
+STRATUM 1665 N 3 eps (as fractions of a turn) {'0': 9, '1/2': 6} signs-only True
+STRATUM 1666 N 1 eps (as fractions of a turn) {'0': 189} signs-only True
+STRATUM 1667 N 2 eps (as fractions of a turn) {'0': 30, '1/2': 3} signs-only True
+STRATUM 1668 N 2 eps (as fractions of a turn) {'0': 31, '1/2': 2} signs-only True
+STRATUM 1669 N 2 eps (as fractions of a turn) {'0': 28, '1/2': 5} signs-only True
+STRATUM 1670 N 12 eps (as fractions of a turn) {'1/2': 15, '0': 5} signs-only True
+STRATUM 1671 N 12 eps (as fractions of a turn) {'1/2': 12, '0': 18} signs-only True
+STRATUM 1672 N 12 eps (as fractions of a turn) {'0': 8, '1/2': 12} signs-only True
+STRATUM 1673 N 12 eps (as fractions of a turn) {'0': 8, '1/2': 12} signs-only True
+STRATUM 1674 N 12 eps (as fractions of a turn) {'1/2': 12, '0': 18} signs-only True
+STRATUM 1675 N 12 eps (as fractions of a turn) {'1/2': 15, '0': 5} signs-only True
+STRATUM 1676 N 12 eps (as fractions of a turn) {'1/2': 15, '0': 5} signs-only True
+STRATUM 1677 N 12 eps (as fractions of a turn) {'1/2': 11, '0': 19} signs-only True
+STRATUM 1678 N 12 eps (as fractions of a turn) {'0': 8, '1/2': 12} signs-only True
+STRATUM 1679 N 12 eps (as fractions of a turn) {'0': 8, '1/2': 12} signs-only True
+STRATUM 1680 N 12 eps (as fractions of a turn) {'1/2': 11, '0': 19} signs-only True
+STRATUM 1681 N 12 eps (as fractions of a turn) {'1/2': 15, '0': 5} signs-only True
+STRATUM 1682 N 12 eps (as fractions of a turn) {'1/2': 12, '0': 8} signs-only True
+STRATUM 1683 N 12 eps (as fractions of a turn) {'1/2': 15, '0': 5} signs-only True
+STRATUM 1684 N 12 eps (as fractions of a turn) {'1/2': 15, '0': 5} signs-only True
+STRATUM 1685 N 12 eps (as fractions of a turn) {'1/2': 12, '0': 8} signs-only True
+STRATUM 1686 N 12 eps (as fractions of a turn) {'0': 10, '1/2': 10} signs-only True
+STRATUM 1687 N 12 eps (as fractions of a turn) {'0': 7, '1/2': 13} signs-only True
+STRATUM 1688 N 12 eps (as fractions of a turn) {'0': 7, '1/2': 13} signs-only True
+STRATUM 1689 N 12 eps (as fractions of a turn) {'0': 10, '1/2': 10} signs-only True
+STRATUM 1690 N 12 eps (as fractions of a turn) {'1/2': 13, '0': 7} signs-only True
+STRATUM 1691 N 12 eps (as fractions of a turn) {'0': 10, '1/2': 10} signs-only True
+STRATUM 1692 N 12 eps (as fractions of a turn) {'0': 10, '1/2': 10} signs-only True
+STRATUM 1693 N 12 eps (as fractions of a turn) {'1/2': 13, '0': 7} signs-only True
+STRATUM 1694 N 12 eps (as fractions of a turn) {'0': 10, '1/2': 10} signs-only True
+STRATUM 1695 N 12 eps (as fractions of a turn) {'1/2': 13, '0': 7} signs-only True
+STRATUM 1696 N 12 eps (as fractions of a turn) {'1/2': 13, '0': 7} signs-only True
+STRATUM 1697 N 12 eps (as fractions of a turn) {'0': 10, '1/2': 10} signs-only True
+STRATUM 1698 N 4 eps (as fractions of a turn) {'0': 10, '1/2': 5} signs-only True
+STRATUM 1699 N 4 eps (as fractions of a turn) {'0': 10, '1/2': 5} signs-only True
+STRATUM 1700 N 3 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1701 N 3 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1702 N 4 eps (as fractions of a turn) {'1/2': 21, '0': 30} signs-only True
+STRATUM 1703 N 4 eps (as fractions of a turn) {'1/2': 29, '0': 22} signs-only True
+STRATUM 1704 N 4 eps (as fractions of a turn) {'0': 10, '1/2': 5} signs-only True
+STRATUM 1705 N 4 eps (as fractions of a turn) {'0': 10, '1/2': 5} signs-only True
+STRATUM 1706 N 3 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1707 N 3 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1708 N 4 eps (as fractions of a turn) {'1/2': 29, '0': 22} signs-only True
+STRATUM 1709 N 4 eps (as fractions of a turn) {'1/2': 29, '0': 22} signs-only True
+STRATUM 1710 N 16 eps (as fractions of a turn) {'0': 3, '1/2': 13} signs-only True
+STRATUM 1711 N 16 eps (as fractions of a turn) {'0': 6, '1/2': 10} signs-only True
+STRATUM 1712 N 16 eps (as fractions of a turn) {'1/2': 13, '0': 3} signs-only True
+STRATUM 1713 N 16 eps (as fractions of a turn) {'0': 3, '1/2': 13} signs-only True
+STRATUM 1714 N 16 eps (as fractions of a turn) {'0': 9, '1/2': 7} signs-only True
+STRATUM 1715 N 16 eps (as fractions of a turn) {'1/2': 7, '0': 9} signs-only True
+STRATUM 1716 N 16 eps (as fractions of a turn) {'0': 6, '1/2': 10} signs-only True
+STRATUM 1717 N 16 eps (as fractions of a turn) {'0': 9, '1/2': 7} signs-only True
+STRATUM 1718 N 5 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1719 N 5 eps (as fractions of a turn) {'0': 5, '1/2': 11} signs-only True
+STRATUM 1720 N 5 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1721 N 5 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1722 N 16 eps (as fractions of a turn) {'0': 6, '1/2': 10} signs-only True
+STRATUM 1723 N 16 eps (as fractions of a turn) {'0': 3, '1/2': 13} signs-only True
+STRATUM 1724 N 16 eps (as fractions of a turn) {'1/2': 10, '0': 6} signs-only True
+STRATUM 1725 N 16 eps (as fractions of a turn) {'0': 6, '1/2': 10} signs-only True
+STRATUM 1726 N 16 eps (as fractions of a turn) {'0': 6, '1/2': 10} signs-only True
+STRATUM 1727 N 16 eps (as fractions of a turn) {'1/2': 10, '0': 6} signs-only True
+STRATUM 1728 N 16 eps (as fractions of a turn) {'0': 9, '1/2': 7} signs-only True
+STRATUM 1729 N 16 eps (as fractions of a turn) {'0': 6, '1/2': 10} signs-only True
+STRATUM 1730 N 5 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1731 N 5 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1732 N 5 eps (as fractions of a turn) {'0': 5, '1/2': 11} signs-only True
+STRATUM 1733 N 5 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1734 N 20 eps (as fractions of a turn) {'1/2': 7, '0': 8} signs-only True
+STRATUM 1735 N 20 eps (as fractions of a turn) {'1/2': 10, '0': 5} signs-only True
+STRATUM 1736 N 20 eps (as fractions of a turn) {'0': 8, '1/2': 7} signs-only True
+STRATUM 1737 N 20 eps (as fractions of a turn) {'0': 5, '1/2': 10} signs-only True
+STRATUM 1738 N 20 eps (as fractions of a turn) {'0': 5, '1/2': 10} signs-only True
+STRATUM 1739 N 20 eps (as fractions of a turn) {'0': 8, '1/2': 7} signs-only True
+STRATUM 1740 N 20 eps (as fractions of a turn) {'1/2': 10, '0': 5} signs-only True
+STRATUM 1741 N 20 eps (as fractions of a turn) {'1/2': 7, '0': 8} signs-only True
+STRATUM 1742 N 20 eps (as fractions of a turn) {'1/2': 9, '0': 6} signs-only True
+STRATUM 1743 N 20 eps (as fractions of a turn) {'1/2': 12, '0': 3} signs-only True
+STRATUM 1744 N 20 eps (as fractions of a turn) {'0': 6, '1/2': 9} signs-only True
+STRATUM 1745 N 20 eps (as fractions of a turn) {'0': 3, '1/2': 12} signs-only True
+STRATUM 1746 N 20 eps (as fractions of a turn) {'0': 3, '1/2': 12} signs-only True
+STRATUM 1747 N 20 eps (as fractions of a turn) {'0': 6, '1/2': 9} signs-only True
+STRATUM 1748 N 20 eps (as fractions of a turn) {'1/2': 12, '0': 3} signs-only True
+STRATUM 1749 N 20 eps (as fractions of a turn) {'1/2': 9, '0': 6} signs-only True
+STRATUM 1750 N 1 eps (as fractions of a turn) {'0': 64} signs-only True
+STRATUM 1751 N 1 eps (as fractions of a turn) {'0': 46} signs-only True
+STRATUM 1752 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1753 N 1 eps (as fractions of a turn) {'0': 11} signs-only True
+STRATUM 1754 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1755 N 2 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1756 N 2 eps (as fractions of a turn) {'0': 7, '1/2': 3} signs-only True
+STRATUM 1757 N 1 eps (as fractions of a turn) {'0': 46} signs-only True
+STRATUM 1758 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1759 N 1 eps (as fractions of a turn) {'0': 46} signs-only True
+STRATUM 1760 N 1 eps (as fractions of a turn) {'0': 11} signs-only True
+STRATUM 1761 N 2 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1762 N 2 eps (as fractions of a turn) {'0': 7, '1/2': 3} signs-only True
+STRATUM 1763 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1764 N 2 eps (as fractions of a turn) {'0': 30, '1/2': 3} signs-only True
+STRATUM 1765 N 2 eps (as fractions of a turn) {'1/2': 14, '0': 19} signs-only True
+STRATUM 1766 N 2 eps (as fractions of a turn) {'1/2': 17, '0': 16} signs-only True
+STRATUM 1767 N 5 eps (as fractions of a turn) {'0': 10, '1/2': 6} signs-only True
+STRATUM 1768 N 5 eps (as fractions of a turn) {'0': 10, '1/2': 6} signs-only True
+STRATUM 1769 N 5 eps (as fractions of a turn) {'0': 10, '1/2': 6} signs-only True
+STRATUM 1770 N 5 eps (as fractions of a turn) {'0': 16} signs-only True
+STRATUM 1771 N 4 eps (as fractions of a turn) {'0': 10, '1/2': 5} signs-only True
+STRATUM 1772 N 4 eps (as fractions of a turn) {'1/2': 5, '0': 10} signs-only True
+STRATUM 1773 N 20 eps (as fractions of a turn) {'1/2': 2, '0': 13} signs-only True
+STRATUM 1774 N 20 eps (as fractions of a turn) {'1/2': 5, '0': 10} signs-only True
+STRATUM 1775 N 20 eps (as fractions of a turn) {'1/2': 8, '0': 7} signs-only True
+STRATUM 1776 N 20 eps (as fractions of a turn) {'1/2': 11, '0': 4} signs-only True
+STRATUM 1777 N 20 eps (as fractions of a turn) {'1/2': 11, '0': 4} signs-only True
+STRATUM 1778 N 20 eps (as fractions of a turn) {'1/2': 8, '0': 7} signs-only True
+STRATUM 1779 N 20 eps (as fractions of a turn) {'1/2': 5, '0': 10} signs-only True
+STRATUM 1780 N 20 eps (as fractions of a turn) {'1/2': 2, '0': 13} signs-only True
+STRATUM 1781 N 4 eps (as fractions of a turn) {'0': 22, '1/2': 29} signs-only True
+STRATUM 1782 N 4 eps (as fractions of a turn) {'1/2': 29, '0': 22} signs-only True
+STRATUM 1783 N 20 eps (as fractions of a turn) {'1/2': 8, '0': 7} signs-only True
+STRATUM 1784 N 20 eps (as fractions of a turn) {'1/2': 8, '0': 7} signs-only True
+STRATUM 1785 N 20 eps (as fractions of a turn) {'0': 10, '1/2': 5} signs-only True
+STRATUM 1786 N 20 eps (as fractions of a turn) {'0': 10, '1/2': 5} signs-only True
+STRATUM 1787 N 20 eps (as fractions of a turn) {'0': 10, '1/2': 5} signs-only True
+STRATUM 1788 N 20 eps (as fractions of a turn) {'0': 10, '1/2': 5} signs-only True
+STRATUM 1789 N 20 eps (as fractions of a turn) {'1/2': 8, '0': 7} signs-only True
+STRATUM 1790 N 20 eps (as fractions of a turn) {'1/2': 8, '0': 7} signs-only True
+STRATUM 1791 N 16 eps (as fractions of a turn) {'1/2': 9, '0': 7} signs-only True
+STRATUM 1792 N 16 eps (as fractions of a turn) {'0': 10, '1/2': 6} signs-only True
+STRATUM 1793 N 16 eps (as fractions of a turn) {'1/2': 9, '0': 7} signs-only True
+STRATUM 1794 N 16 eps (as fractions of a turn) {'1/2': 9, '0': 7} signs-only True
+STRATUM 1795 N 16 eps (as fractions of a turn) {'0': 13, '1/2': 3} signs-only True
+STRATUM 1796 N 16 eps (as fractions of a turn) {'0': 13, '1/2': 3} signs-only True
+STRATUM 1797 N 16 eps (as fractions of a turn) {'1/2': 6, '0': 10} signs-only True
+STRATUM 1798 N 16 eps (as fractions of a turn) {'0': 13, '1/2': 3} signs-only True
+STRATUM 1799 N 5 eps (as fractions of a turn) {'1/2': 6, '0': 10} signs-only True
+STRATUM 1800 N 5 eps (as fractions of a turn) {'0': 10, '1/2': 6} signs-only True
+STRATUM 1801 N 5 eps (as fractions of a turn) {'0': 10, '1/2': 6} signs-only True
+STRATUM 1802 N 5 eps (as fractions of a turn) {'1/2': 12, '0': 4} signs-only True
+STRATUM 1803 N 3 eps (as fractions of a turn) {'0': 11, '1/2': 5} signs-only True
+STRATUM 1804 N 3 eps (as fractions of a turn) {'1/2': 11, '0': 5} signs-only True
+STRATUM 1805 N 16 eps (as fractions of a turn) {'1/2': 11, '0': 5} signs-only True
+STRATUM 1806 N 16 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1807 N 16 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1808 N 16 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1809 N 16 eps (as fractions of a turn) {'1/2': 2, '0': 14} signs-only True
+STRATUM 1810 N 16 eps (as fractions of a turn) {'1/2': 14, '0': 2} signs-only True
+STRATUM 1811 N 16 eps (as fractions of a turn) {'1/2': 14, '0': 2} signs-only True
+STRATUM 1812 N 16 eps (as fractions of a turn) {'1/2': 11, '0': 5} signs-only True
+STRATUM 1813 N 4 eps (as fractions of a turn) {'1/2': 5, '0': 46} signs-only True
+STRATUM 1814 N 4 eps (as fractions of a turn) {'1/2': 17, '0': 34} signs-only True
+STRATUM 1815 N 4 eps (as fractions of a turn) {'1/2': 6, '0': 9} signs-only True
+STRATUM 1816 N 4 eps (as fractions of a turn) {'1/2': 6, '0': 9} signs-only True
+STRATUM 1817 N 3 eps (as fractions of a turn) {'0': 10, '1/2': 6} signs-only True
+STRATUM 1818 N 3 eps (as fractions of a turn) {'0': 16} signs-only True
+STRATUM 1819 N 1 eps (as fractions of a turn) {'0': 46} signs-only True
+STRATUM 1820 N 1 eps (as fractions of a turn) {'0': 64} signs-only True
+STRATUM 1821 N 2 eps (as fractions of a turn) {'1/2': 2, '0': 31} signs-only True
+STRATUM 1822 N 2 eps (as fractions of a turn) {'0': 30, '1/2': 3} signs-only True
+STRATUM 1823 N 2 eps (as fractions of a turn) {'1/2': 5, '0': 28} signs-only True
+STRATUM 1824 N 1 eps (as fractions of a turn) {'0': 46} signs-only True
+STRATUM 1825 N 1 eps (as fractions of a turn) {'0': 64} signs-only True
+STRATUM 1826 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1827 N 1 eps (as fractions of a turn) {'0': 11} signs-only True
+STRATUM 1828 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1829 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1830 N 1 eps (as fractions of a turn) {'0': 46} signs-only True
+STRATUM 1831 N 2 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1832 N 2 eps (as fractions of a turn) {'0': 7, '1/2': 3} signs-only True
+STRATUM 1833 N 1 eps (as fractions of a turn) {'0': 11} signs-only True
+STRATUM 1834 N 1 eps (as fractions of a turn) {'0': 46} signs-only True
+STRATUM 1835 N 1 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1836 N 2 eps (as fractions of a turn) {'0': 10} signs-only True
+STRATUM 1837 N 2 eps (as fractions of a turn) {'1/2': 3, '0': 7} signs-only True
+STRATUM 1838 N 16 eps (as fractions of a turn) {'1/2': 14, '0': 2} signs-only True
+STRATUM 1839 N 16 eps (as fractions of a turn) {'1/2': 11, '0': 5} signs-only True
+STRATUM 1840 N 16 eps (as fractions of a turn) {'1/2': 8, '0': 8} signs-only True
+STRATUM 1841 N 16 eps (as fractions of a turn) {'1/2': 14, '0': 2} signs-only True
+STRATUM 1842 N 16 eps (as fractions of a turn) {'0': 8, '1/2': 8} signs-only True
+STRATUM 1843 N 16 eps (as fractions of a turn) {'0': 14, '1/2': 2} signs-only True
+STRATUM 1844 N 16 eps (as fractions of a turn) {'0': 5, '1/2': 11} signs-only True
+STRATUM 1845 N 16 eps (as fractions of a turn) {'0': 8, '1/2': 8} signs-only True
+STRATUM 1846 N 20 eps (as fractions of a turn) {'1/2': 13, '0': 2} signs-only True
+STRATUM 1847 N 20 eps (as fractions of a turn) {'1/2': 7, '0': 8} signs-only True
+STRATUM 1848 N 20 eps (as fractions of a turn) {'0': 5, '1/2': 10} signs-only True
+SIGNS strata 1585..1848: {'1/2': 2006, '0': 3443, 'strata with some eps != 1': 223, 'signs alone suffice': 264, 'strata with eps = 1 throughout': 41}

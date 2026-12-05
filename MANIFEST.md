@@ -1,7 +1,7 @@
 # MANIFEST: statements of the paper → scripts → logs
 
 Paper: C. Ingalls, R. Nookala, *Components of the moduli of four-dimensional AS-regular algebras through quantum
-polynomial rings*. **Statement numbers are those of draft v6.** Appendix B of v6 is "Computations"; Appendix A is the
+polynomial rings*. **Statement numbers are those of draft v6 (Section 5: v8, where "branch" is now "stratum" and "live set" is "support").** Appendix B of v6 is "Computations"; Appendix A is the
 table of weights.
 
 **Field** says what the computation proves:
@@ -27,7 +27,11 @@ the commands. ✓ marks the rows rerun by `verify_quick.sh`.
 | Rem. 5.5.1 | the printed Lemma 3.7 is not a homotopy for n ≥ 2; the corrected one is (n = 2, deg ≤ 6; n = 3, deg ≤ 4; n = 4, deg ≤ 3) | `strata/grimfix/homotopy_exact.py` | `grimfix/logs/lemma37_exact.log` | exact over ℤ[q^{±1}] | ✓ |
 | Rem. 5.5.1 | **corrected** Thm 3.9 (closed form Q′): 0 disagreements in all ranks, joint spans and Q = 1 cases | `strata/grim_corrected.m` (`run_magma.sh grim_corrected gc`); `grimfix/corrected.py`, `closedform.py` | `strata/logs/gc_*.log` (`GRIMCORRDONE`, `JOINTSPANS`); `grimfix/logs/corrected_modp.log`, `closedform_identity.log` | exact (Magma); mod p (Python) | ✓ |
 | Rem. 5.5.1 | Negron–Witherspoon with a numerically solved homotopy: 0 disagreements (independent of the closed form) | `strata/grimfix/nw.py` | `grimfix/logs/nw_*.log` | mod p | |
-| Rem. 5.5.1 (comparison) | corrected bracket = π_Q{ , } after a diagonal rescaling on 2073 of 2105 branches | `strata/grimfix/gauge_branch.py` | `grimfix/logs/gauge_branch.log` | mod p | |
+| Thm 5.2.1, Conj. 5.2.2 (now a theorem) | in the basis −(⟨β⟩/⟨α⟩)^{1/2} x^α ε*_β the corrected bracket is π_Q{ , } up to signs ±1 on every locus (incl. weight 0; = −Schouten at Q = 1; weight 0 × 0 vanishes) | `strata/grimfix/universal_check.py` (`residual.py`, `universal.py`, `ansatz.py` found μ) | `grimfix/logs/universal_check.log` | exact over ℤ[q^{±1}] | ✓ |
+| Conj. 5.2.2 | a diagonal rescaling exists on all 2105 strata (weight 0 included); signs ±1 suffice; the stratification refined by target weights is the same 2105 strata (so: every Q) | `strata/grimfix/exact_gauge0.py`, `signs.py`, `refined.py` (`cyc.py`) | `grimfix/logs/gauge0_exact_*.log`, `signs_*.log`, `refined.log` | exact over ℚ(ζ_N)(t) | ✓ (sample) |
+| eq. (ob), Prop. 5.1.2 | [u, e_γ] = 0 for u tangent to the stratum, from the formula (8232 cases) | `strata/grimfix/cross.py` | `grimfix/logs/cross_*.log` | exact | |
+| Rem. 5.5.1 | closed form Q′ = mechanical composition, weight 0 included (3600 pairs); Lemma 3.7′ also for n = 5, 6 | `strata/grimfix/closedform_all.py`, `homotopy_exact.py` | `grimfix/logs/closedform_all.log`, `lemma37_more.log`, `lemma37_n5.log` | exact | |
+| (superseded) | mod-p greedy rescaling search (reported 32 failures: an artifact) | `strata/grimfix/gauge_branch.py` | `grimfix/logs/gauge_branch.log` | mod p | |
 | Table 4, Prop. 6.1 | F₁, F₂, F₃⁻, G, D₁–D₆: HH²₀ = family rank ⇒ component, at two rational points each | `certificates/ks_all.m2` (`ks_lib.m2`) | `certificates/ks_all.log`: 24 × `COMPONENT` | exact at points | ✓ |
 | Prop. 6.2, Rem. 6.3 | Ore forms: 24 orderings, diamond lemma; conditions on Q (and C) cut out the branch (D₄: both cosets) | `certificates/ore_forms*.m2` (`ore_lib.m2`) | `certificates/ore_forms*.log` | exact over ℚ(Q, t, s) | |
 | Rem. 6.4, Table 5, Rem. 6.5 | F₃^±, G, J: live sets, flatness | `strata/flat.m`, `kuranishi/` (classes b0047, b0048) | `strata/logs/fl_*.log`, `kuranishi/logs/b0047.log`, `b0048.log` | exact | |
