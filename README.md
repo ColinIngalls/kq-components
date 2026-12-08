@@ -1,5 +1,7 @@
 # Components of the moduli of 4-dimensional AS-regular algebras through quantum polynomial rings — code
 
+Repository: https://github.com/ColinIngalls/kq-components
+
 Code and data for the paper
 
 > C. Ingalls, R. Nookala, *Components of the moduli of four-dimensional AS-regular algebras through quantum
