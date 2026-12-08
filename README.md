@@ -143,5 +143,5 @@ them.
 
 ## License and citation
 
-**Pending the authors' decision.** `LICENSE` (MIT, code) and `LICENSE-DATA` (CC BY 4.0, data and logs) hold the
-suggested default. Citation: the paper above; a DOI will be added at release.
+Code: MIT (`LICENSE`).  Data and logs: CC BY 4.0 (`LICENSE-DATA`).  Citation: the paper above and this repository
+(`CITATION.cff`); a DOI will be added at release.

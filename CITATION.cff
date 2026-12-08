@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "kq-components: code and data for Components of the moduli of four-dimensional AS-regular algebras through quantum polynomial rings"
+authors:
+  - family-names: Ingalls
+    given-names: Colin
+  - family-names: Nookala
+    given-names: Ravali
+version: "1.0"
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/ColinIngalls/kq-components"
