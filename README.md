@@ -28,7 +28,7 @@ polynomial rings. They work for any quadratic algebra on four generators, given 
 | [Macaulay2](https://macaulay2.com) | 1.25.06 | `*.m2`: Kuranishi charts, certificates, families, Hilbert functions |
 | [Magma](http://magma.maths.usyd.edu.au) | V2.25-7 | `*.m`: exact HH² and obstructions over cyclotomic function fields |
 | Python 3 | 3.13 (standard library only) | `*.py`: stratification (integer Smith forms), tables, bracket formula |
-| SymPy | 1.14.0 | `code_for_repo/` only |
+| SymPy | 1.14.0 | `code_for_repo/ingalls_nookala_checks.py`, `Codim4_checks.py` |
 
 Run every script from its own directory: all paths are relative. Each script comes with the log it produced, either
 next to it or in a `logs/` directory beside it. M2 scripts print to stderr or flush stdout, so `M2 --script foo.m2 >
@@ -37,18 +37,20 @@ foo.log 2>&1` gives the log. Run Magma scripts as `magma foo.m < /dev/null`.
 ## Quick check
 
 ```sh
-./verify_quick.sh    # 20 checks (Python + Macaulay2, no Magma), about 2 minutes; leaves the checkout unchanged
+./verify_quick.sh    # 24 checks (Python + Macaulay2, no Magma), about 2 minutes; leaves the checkout unchanged
 ```
 
 ## Map from the paper to the code
 
-**`MANIFEST.md`** maps every computational statement of the paper (numbering of draft v12) to its script, its log and
+**`MANIFEST.md`** maps every computational statement of the paper (numbering of draft v13) to its script, its log and
 the line to look for, and says whether it is exact, exact at points, or mod p. **`REPRODUCE.md`** lists software
 versions and rerun commands.
 
 "Exact" means the computation is over Q, Q(ζ_N), or a function field over them, so its output is a proof. "Mod p" means
 the computation is done at a random point modulo a large prime, which is correct with high probability. The paper states
-those results as conjectures or evidence. The mod-p computations are:
+those results as conjectures, evidence or checks of proofs done by hand. The mod-p computations are:
+
+- the tangent cone quadrics and the third-order obstruction on B' (`code_for_repo/cone.py`, `order3.py`; App. B);
 
 - relative Kuranishi schemes of b1193, b0031, b0032 at a random point (`kuranishi/jobs_gen/`, `logs_gen/`);
 - the fixed-coordinate fibres of b0027 / b0028 at the random points (`kuranishi/logs_pt/*_p.log`, `sat/b0027_sat4_v4,v5`, `t1/`);
@@ -97,6 +99,15 @@ not enter any proof.
 2026). It does not use the code of this repository and reads no files: it recomputes the strata, the printed circle
 formula, the composition from the diagonal and the homotopy, the sign systems, and the family and tangent space checks
 (Table 5). It needs Python 3.10+ and SymPy 1.14.0; `--bracket` and `--families` run one half.
+
+`Codim4_checks.py`, also written by ChatGPT, checks the 13 S4-orbits and 162 strata of dimension two (Table 8), the
+244 rank-four pairs and triples, and the overlap identities of Lemma 7.4.5 (SymPy 1.14.0). `cone.py` computes the
+quadratic equations of the tangent cone from the rank condition alone and compares them with the ideal K of Thm 7.1.2;
+`order3.py` (which imports `cone.py`) computes the third-order obstruction on B'. Both use one random point of each
+stratum modulo 1000003 and need only Python 3. Their outputs are in `code_for_repo/logs/`.
+
+The relative Kuranishi computations (`kuranishi/`), the second-order cones (`dim2/cone.m`) and the screens
+(`crosscheck/screen`, `crosscheck/degen`) are not used in the paper. They are kept as independent checks.
 
 ## Conventions
 

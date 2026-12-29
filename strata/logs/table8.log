@@ -1,0 +1,14 @@
+D1   orbit 12  ok  branches: Q, F1 x2, F2 x0, F3- x0, D
+D2   orbit 24  ok  branches: Q, F1 x2, F2 x0, F3- x0, D
+D3   orbit 24  ok  branches: Q, F1 x1, F2 x1, F3- x0, D
+D4+  orbit 12  ok  branches: Q, F1 x0, F2 x2, F3- x0, D
+D4-  orbit 12  ok  branches: Q, F1 x0, F2 x2, F3- x0, D
+D5   orbit 24  ok  branches: Q, F1 x1, F2 x1, F3- x0, D
+D6+  orbit 12  ok  branches: Q, F1 x2, F2 x0, F3- x0, D
+D6-  orbit 12  ok  branches: Q, F1 x2, F2 x0, F3- x0, D
+D7   orbit  4  ok  branches: Q, F1 x3, F2 x0, F3- x0, D
+D7z  orbit  8  ok  branches: Q, F1 x3, F2 x0, F3- x0, D
+D8   orbit  6  ok  branches: Q, F1 x2, F2 x1, F3- x1, D
+B'   orbit  6  ok
+B''  orbit  6  ok
+TABLE8 strata of codimension 4: 162, covered 162, orbits 13, sizes [12, 24, 24, 12, 12, 24, 12, 12, 4, 8, 6, 6, 6]: ALL OK

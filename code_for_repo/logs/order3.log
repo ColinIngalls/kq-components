@@ -1,0 +1,12 @@
+P, q12=1 g+h obstructed at order 3
+P, q12=1 g+j obstructed at order 3
+P, q12=1 g+h+j obstructed at order 3
+P, q12=1 h+j lifts to order 3
+P, q12=1 g lifts to order 3
+P, q12=1 g+(-g) obstructed at order 2
+D8, q12=-1 g+h lifts to order 3
+D8, q12=-1 g+j lifts to order 3
+D8, q12=-1 g+h+j lifts to order 3
+D8, q12=-1 h+j lifts to order 3
+D8, q12=-1 g lifts to order 3
+P with B=-A, g+h: lifts to order 3
