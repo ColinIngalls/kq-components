@@ -1,0 +1,86 @@
+Magma V2.25-7     Tue Dec 29 2026 16:58:33 on ottawa   [Seed = 490887964]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "t6_flat.m"
+Loading "kq_lib.m"
+Loading "branches_data.m"
+T6 br=54 dim=0 N=12 sum_live=true flat=false
+T6 br=60 dim=0 N=12 sum_live=false flat=true
+T6 br=69 dim=0 N=4 sum_live=false flat=false
+T6 br=70 dim=0 N=4 sum_live=false flat=false
+T6 br=259 dim=0 N=12 sum_live=true flat=false
+T6 br=262 dim=0 N=12 sum_live=true flat=false
+T6 br=265 dim=0 N=6 sum_live=false flat=true
+T6 br=266 dim=0 N=6 sum_live=false flat=true
+T6 br=347 dim=0 N=12 sum_live=false flat=false
+T6 br=348 dim=0 N=12 sum_live=false flat=false
+T6 br=349 dim=0 N=12 sum_live=false flat=false
+T6 br=350 dim=0 N=12 sum_live=false flat=false
+T6 br=533 dim=0 N=20 sum_live=true flat=false
+T6 br=536 dim=0 N=20 sum_live=true flat=false
+T6 br=539 dim=0 N=20 sum_live=true flat=false
+T6 br=542 dim=0 N=20 sum_live=true flat=false
+T6 br=757 dim=0 N=20 sum_live=false flat=false
+T6 br=758 dim=0 N=20 sum_live=false flat=true
+T6 br=759 dim=0 N=20 sum_live=false flat=false
+T6 br=760 dim=0 N=20 sum_live=false flat=true
+T6 br=761 dim=0 N=20 sum_live=false flat=false
+T6 br=762 dim=0 N=20 sum_live=false flat=false
+T6 br=763 dim=0 N=20 sum_live=false flat=false
+T6 br=764 dim=0 N=20 sum_live=false flat=false
+T6 br=765 dim=0 N=20 sum_live=false flat=true
+T6 br=766 dim=0 N=20 sum_live=false flat=false
+T6 br=767 dim=0 N=20 sum_live=false flat=true
+T6 br=768 dim=0 N=20 sum_live=false flat=false
+T6 br=887 dim=0 N=2 sum_live=true flat=false
+T6 br=891 dim=0 N=16 sum_live=true flat=false
+T6 br=898 dim=0 N=16 sum_live=true flat=false
+T6 br=1106 dim=0 N=2 sum_live=false flat=false
+T6 br=1107 dim=0 N=2 sum_live=false flat=false
+T6 br=1119 dim=1 N=2 sum_live=false flat=false
+T6 br=1120 dim=1 N=2 sum_live=false flat=false
+T6 br=1121 dim=1 N=2 sum_live=false flat=false
+T6 br=1122 dim=1 N=2 sum_live=false flat=false
+T6 br=1123 dim=0 N=2 sum_live=false flat=false
+T6 br=1124 dim=0 N=2 sum_live=false flat=false
+T6 br=1303 dim=1 N=2 sum_live=true flat=false
+T6 br=1482 dim=0 N=16 sum_live=false flat=false
+T6 br=1483 dim=0 N=16 sum_live=false flat=true
+T6 br=1484 dim=0 N=16 sum_live=false flat=false
+T6 br=1485 dim=0 N=16 sum_live=false flat=false
+T6 br=1486 dim=0 N=16 sum_live=false flat=true
+T6 br=1487 dim=0 N=16 sum_live=false flat=false
+T6 br=1488 dim=0 N=16 sum_live=false flat=false
+T6 br=1489 dim=0 N=16 sum_live=false flat=true
+T6 br=1490 dim=0 N=16 sum_live=false flat=false
+T6 br=1491 dim=0 N=16 sum_live=false flat=false
+T6 br=1492 dim=0 N=16 sum_live=false flat=true
+T6 br=1493 dim=0 N=16 sum_live=false flat=false
+T6 br=1671 dim=0 N=12 sum_live=false flat=false
+T6 br=1674 dim=0 N=12 sum_live=false flat=false
+T6 br=1686 dim=0 N=12 sum_live=false flat=false
+T6 br=1687 dim=0 N=12 sum_live=false flat=false
+T6 br=1688 dim=0 N=12 sum_live=false flat=false
+T6 br=1689 dim=0 N=12 sum_live=false flat=false
+T6 br=1831 dim=2 N=2 sum_live=false flat=false
+T6 br=1832 dim=2 N=2 sum_live=false flat=false
+T6 br=1862 dim=0 N=20 sum_live=false flat=false
+T6 br=1863 dim=0 N=20 sum_live=false flat=false
+T6 br=1864 dim=0 N=20 sum_live=false flat=false
+T6 br=1865 dim=0 N=20 sum_live=false flat=false
+T6 br=1866 dim=0 N=20 sum_live=false flat=false
+T6 br=1867 dim=0 N=20 sum_live=false flat=false
+T6 br=1868 dim=0 N=20 sum_live=false flat=false
+T6 br=1869 dim=0 N=20 sum_live=false flat=false
+T6 br=1878 dim=0 N=16 sum_live=false flat=false
+T6 br=1879 dim=0 N=16 sum_live=false flat=false
+T6 br=1880 dim=0 N=16 sum_live=false flat=false
+T6 br=1881 dim=0 N=16 sum_live=false flat=false
+T6 br=1882 dim=0 N=16 sum_live=false flat=false
+T6 br=1883 dim=0 N=16 sum_live=false flat=false
+T6 br=1884 dim=0 N=16 sum_live=false flat=false
+T6 br=1885 dim=0 N=16 sum_live=false flat=false
+T6STRATA 76 obstructed(flat,notflat)=0 11 unobstructed(flat,notflat)=11 54
+T6POINT q=-1 flat=true
+
+Total time: 2.379 seconds, Total memory usage: 32.09MB

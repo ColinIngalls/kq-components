@@ -10,9 +10,9 @@ check() {   # check NAME EXPECTED-REGEX COMMAND...
   local out; out=$("$@" 2>&1)
   if echo "$out" | grep -Eq "$want"; then echo "PASS $n  $name"; else echo "FAIL $n  $name"; echo "$out" | tail -5; fails=$((fails+1)); fi
 }
-check "strata: 2105 branches; by codim 0,2,3,4,5,6: 1 18 21 162 360 1543 (App. B)" \
+check "strata: 2105 strata; by codim 0,2,3,4,5,6: 1 18 21 162 360 1543 (App. B)" \
   "branches per codim \[1, 18, 21, 162, 360, 1543\]" bash -c "cd strata && python3 strata.py > /dev/null && python3 strata_table.py"
-check "Table 2 (strata up to S4 by codim): 1 2 4 10 21 29" "total \[1, 2, 4, 10, 21, 29\]" bash -c "cd strata && python3 strata_table.py"
+check "Table 2 (supports up to S4 by codim): 1 2 4 10 21 29" "total \[1, 2, 4, 10, 21, 29\]" bash -c "cd strata && python3 strata_table.py"
 check "Prop 6.1 / Table 4: every family a component (24 COMPONENT verdicts)" "^24$" \
   bash -c "cd certificates && M2 --script ks_all.m2 2>&1 | grep -c COMPONENT"
 check "Prop 7.5.1(2): D7 and D8 components at two rational points each" "^4$" \
@@ -37,5 +37,15 @@ check "Conj 5.2.2: diagonal rescaling exists, exact over the stratum fields (sam
   "diagonal rescaling exists on 21 of 21" bash -c "cd strata/grimfix && LO=40 HI=60 python3 exact_gauge0.py | tail -1"
 check "Thm B paragraph: the two cosets of D4 are not related by a permutation" "0 of 24 x 4 tests" \
   bash -c "cd strata/d4cosets && python3 d4_perm.py"
+check "Prop 4.1: branches.json: 2105 records, 203 with rho = 0, 1902 with rho != 0" "^2105 203 1902$" \
+  python3 -c 'import json; B = json.load(open("strata/branches.json")); n = sum(any(b["rho"]) for b in B); print(len(B), len(B) - n, n)'
+check "Rem 5.5.1: Lemma 3.7 as literally printed (1 < k <= l) is not a homotopy (n = 2)" "[1-9][0-9]* fail" \
+  bash -c "cd strata/grimfix && python3 homotopy_exact.py 2 3 literal"
+check "Thm 5.3.2: signs solvable with the signs of the E_ij fixed (sample: strata 40-60)" "'solvable with E_ij fixed': 21" \
+  bash -c "cd strata/grimfix && LO=40 HI=60 python3 signs.py | tail -1"
+check "Prop 5.3.2: logged exact Magma run of t6_flat.m: naive family flat on 11 of the 65 unobstructed strata" \
+  "T6STRATA 76 obstructed\(flat,notflat\)=0 11 unobstructed\(flat,notflat\)=11 54" cat strata/logs/t6_flat.log
+check "Rem 7.5.3: D8 with t1, t2, t3 free has degree-three rank 44; specialises to the printed relations" "^2$" \
+  bash -c "cd families && M2 --script d8_free.m2 2>&1 | grep -Ec '= 44  \(want 44\)|that differ \(0-based\): \{\}'"
 echo "$((n-fails)) of $n checks pass"
 exit $fails

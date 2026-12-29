@@ -97,9 +97,11 @@ def phi_basic(beta, alpha, gamma):
             for k in range(l):      c = lp_mul(c, qpow(k, l, alpha[k] * (gamma[l] + 1), minus=True))
             for r in range(l):
                 for s in range(l+1, n): c = lp_mul(c, qpow(r, s, alpha[r]*alpha[s] + alpha[s]*beta[r] + alpha[r]*gamma[s], minus=True))
-        else:   # as printed
+        else:   # 'printed', 'literal': as in Lemma 3.7.  Second product: its statement reads 1 < k <= l ('literal'); the
+                # induction step of her proof reads 1 <= k < l ('printed').  (The k = l factor is 1, since -q_ll = 1.)
             for k in range(l+1, n): c = lp_mul(c, qpow(l, k, alpha[k] * (gamma[l] + 1), minus=True))
-            for k in range(l):      c = lp_mul(c, qpow(k, l, alpha[k] * (beta[l] + 1), minus=True))
+            for k in (range(1, l+1) if VARIANT == 'literal' else range(l)):
+                c = lp_mul(c, qpow(k, l, alpha[k] * (beta[l] + 1), minus=True))
             for r in range(n):
                 for s in range(r+1, n):
                     if l in (r, s): continue

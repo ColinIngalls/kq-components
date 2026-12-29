@@ -36,7 +36,7 @@ foo.log 2>&1` gives the log. Run Magma scripts as `magma foo.m < /dev/null`.
 ## Quick check
 
 ```sh
-./verify_quick.sh    # 12 exact checks (Python + Macaulay2, no Magma), about 2 minutes; leaves the checkout unchanged
+./verify_quick.sh    # 19 checks (Python + Macaulay2, no Magma), about 2 minutes; leaves the checkout unchanged
 ```
 
 ## Map from the paper to the code
@@ -90,13 +90,19 @@ not enter any proof.
 | boundary screen: initial subspaces in_w of the 91 families; only F1 has interior K_Q points | `crosscheck/screen/` (`inw_screen.py`, `kqscreen.m2`) | `inw_screen_5.log`, `screen/logs/` |
 | block-aware degeneration screen of F2, F30, F86 (control F15) | `crosscheck/degen/` (`mk_degen.py`, `degen_lib.m2`, `run_*.m2`) | `run_*_s*.log` |
 
+## Independent review checks (`code_for_repo/`)
+
+`ingalls_nookala_checks.py` was written by ChatGPT as part of its review of a draft of the paper (30 pages, 29 December
+2026). It does not use the code of this repository: it recomputes the strata, the bracket, the sign systems and the
+family checks. It needs Python 3.10+ and SymPy 1.14.0.
+
 ## Conventions
 
 - Relations x_j x_i − q_ij x_i x_j for i < j, in the order of the pairs 12, 13, 14, 23, 24, 34. A relation matrix is
   6 × 16, with column 4(i−1)+(j−1) holding the coefficient of x_i x_j.
 - A weight γ ∈ Z⁴ with |γ| = 0 labels a term x_k x_l added to the relation of (i, j), with γ = e_k + e_l − e_i − e_j.
   The torus G_m⁴ rescales its coefficient by t^γ.
-- Branch: an irreducible component (a coset of a subtorus, often torsion) of the locus where a given set S of weights is
+- Stratum (called a *branch* in file names and code; its *support* is the *live set*): an irreducible component (a coset of a subtorus, often torsion) of the locus where a given set S of weights is
   live. The generic point is Q = ζ^ρ u^E, over Q(ζ_N)(u_1..u_d). `strata/branches.json` lists for each branch its index,
   N, dimension, ρ, E and live set. `branches_data.m` and `dim2/d2_data.m(2)` hold the same data for Magma and M2.
 - Class names `bNNNN` are branch indices (one representative per S4-orbit), as in the paper's comments.

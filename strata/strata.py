@@ -199,7 +199,9 @@ print("weights:", len(G), " (pair,monomial) choices:", sum(len(v) for v in W.val
 print("branches:", len(branches), " distinct live sets:", len({b['live'].__repr__() for b in out}))
 from collections import Counter
 print("branches by codim:", sorted(Counter(b['codim'] for b in out).items()))
-print("torsion branches (N > 1):", sum(1 for b in out if b['N'] > 1), " ker(L_S) reducible:", sum(1 for b in out if b['ncomp_of_kerL'] > 1))
+print("nonidentity translates:", sum(any(b["rho"]) for b in out))
+print("records with N > 1:", sum(b["N"] > 1 for b in out))
+print("ker(L_S) reducible:", sum(b["ncomp_of_kerL"] > 1 for b in out))
 # up to S4: classes of live sets
 cls = {}
 for b in out:

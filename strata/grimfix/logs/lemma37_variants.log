@@ -1,0 +1,9 @@
+EXACT Lemma 3.7 (corrected), n=2, total degree <= 4: 280 basis elements, 0 fail
+EXACT Lemma 3.7 (corrected), n=3, total degree <= 3: 672 basis elements, 0 fail
+EXACT Lemma 3.7 (corrected), n=4, total degree <= 2: 720 basis elements, 0 fail
+EXACT Lemma 3.7 (printed), n=2, total degree <= 4: 280 basis elements, 142 fail
+EXACT Lemma 3.7 (printed), n=3, total degree <= 3: 672 basis elements, 452 fail
+EXACT Lemma 3.7 (printed), n=4, total degree <= 2: 720 basis elements, 576 fail
+EXACT Lemma 3.7 (literal), n=2, total degree <= 4: 280 basis elements, 151 fail
+EXACT Lemma 3.7 (literal), n=3, total degree <= 3: 672 basis elements, 473 fail
+EXACT Lemma 3.7 (literal), n=4, total degree <= 2: 720 basis elements, 597 fail

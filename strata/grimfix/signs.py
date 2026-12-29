@@ -1,6 +1,6 @@
 """EXACT, per stratum: with mu(x^alpha eps*_beta) = prod_{k<l} q_kl^{(beta_k beta_l - alpha_k alpha_l)/2} and square roots
 q_j^{1/2} = zeta_{2N}^{rho_j} t^{E_j/2} on the stratum, every entry of the corrected bracket satisfies
-G = -S * eps * mu_out/(mu_in mu_in') with eps = zeta_{2N}^m a constant root of unity.  Prints the values of eps."""
+G = -S * eps * mu_out/(mu_in mu_in') with eps = zeta_{2N}^m a constant root of unity.  Prints the values of eps, and whether signs suffice (fix-E: with the signs of the six E_ij fixed, Thm 5.3.2)."""
 import os, sys
 from fractions import Fraction as Fr
 from collections import Counter
@@ -46,5 +46,8 @@ for bi in range(LO, HI+1):
         vals[str(Fr(m, N2)) if m is not None else 'not a root of unity'] += 1
     tot.update(vals); tot['strata with eps = 1 throughout' if set(vals) <= {'0'} else 'strata with some eps != 1'] += 1
     sok = f2solve(rows); tot['signs alone suffice' if sok else 'signs alone do NOT suffice'] += 1
-    print("STRATUM %d N %d eps (as fractions of a turn) %s signs-only %s" % (bi, N, dict(vals), sok), flush=True)
+    # fix_E: the same system with the signs of the six weight-0 classes E_ij held at +1
+    fix = [(1 << ids[x], 0) for x in ids if x[0] == '2' and x[1] == (0, 0, 0, 0)]
+    fok = f2solve(rows + fix); tot['solvable with E_ij fixed' if fok else 'NOT solvable with E_ij fixed'] += 1
+    print("STRATUM %d N %d eps (as fractions of a turn) %s signs-only %s fix-E %s" % (bi, N, dict(vals), sok, fok), flush=True)
 print("SIGNS strata %d..%d:" % (LO, HI), dict(tot))
