@@ -6,7 +6,7 @@
 |---|---|---|
 | Magma | V2.25-7 | `*.m`: exact HH², obstructions, Grimley comparison, membership tests |
 | Macaulay2 | 1.25.06 (original runs, pc211), 1.26.06 (reruns, `verify_quick.sh`) | `*.m2`: Kuranishi charts, certificates, families, Hilbert functions |
-| Python | 3.10–3.13, standard library only | `*.py`: stratification, tables, bracket formulas, Grimley analysis |
+| Python | 3.10–3.13, standard library only (`code_for_repo/`: SymPy 1.14.0) | `*.py`: stratification, tables, bracket formulas, Grimley analysis |
 
 Different Macaulay2 versions print rationals differently (for example `((-14*s)/5)` and `(-14*s/5)`). Scripts
 that write Magma files therefore produce byte-different but equal output.
@@ -14,7 +14,7 @@ that write Magma files therefore produce byte-different but equal output.
 ## Quick check (no Magma)
 
 ```sh
-./verify_quick.sh        # 19 checks, about 2 minutes; runs in a temporary copy, leaves the checkout unchanged
+./verify_quick.sh        # 20 checks, about 2 minutes; runs in a temporary copy, leaves the checkout unchanged
 ```
 
 ## Full reruns

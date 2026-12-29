@@ -28,6 +28,7 @@ polynomial rings. They work for any quadratic algebra on four generators, given 
 | [Macaulay2](https://macaulay2.com) | 1.25.06 | `*.m2`: Kuranishi charts, certificates, families, Hilbert functions |
 | [Magma](http://magma.maths.usyd.edu.au) | V2.25-7 | `*.m`: exact HH² and obstructions over cyclotomic function fields |
 | Python 3 | 3.13 (standard library only) | `*.py`: stratification (integer Smith forms), tables, bracket formula |
+| SymPy | 1.14.0 | `code_for_repo/` only |
 
 Run every script from its own directory: all paths are relative. Each script comes with the log it produced, either
 next to it or in a `logs/` directory beside it. M2 scripts print to stderr or flush stdout, so `M2 --script foo.m2 >
@@ -36,12 +37,12 @@ foo.log 2>&1` gives the log. Run Magma scripts as `magma foo.m < /dev/null`.
 ## Quick check
 
 ```sh
-./verify_quick.sh    # 19 checks (Python + Macaulay2, no Magma), about 2 minutes; leaves the checkout unchanged
+./verify_quick.sh    # 20 checks (Python + Macaulay2, no Magma), about 2 minutes; leaves the checkout unchanged
 ```
 
 ## Map from the paper to the code
 
-**`MANIFEST.md`** maps every computational statement of the paper (numbering of draft v6) to its script, its log and
+**`MANIFEST.md`** maps every computational statement of the paper (numbering of draft v12) to its script, its log and
 the line to look for, and says whether it is exact, exact at points, or mod p. **`REPRODUCE.md`** lists software
 versions and rerun commands.
 
@@ -64,7 +65,7 @@ of Thm 3.9. With both corrections (`corrected.py`, closed form `closedform.py`, 
 agrees with all ranks and all 18,602 joint spans. `nw.py` recomputes the Negron–Witherspoon bracket with a homotopy
 solved numerically; `gauge_branch.py` compares with the logarithmic bracket π_Q{ , } branch by branch.
 
-With the corrected formula, Conjecture 5.2.2 (the bracket on HH²₀ is π_Q{ , } up to rescaling) is decided for every Q:
+With the corrected formula, Theorem 5.3.2 (the bracket on HH²₀ is π_Q{ , } up to signs) holds for every Q:
 `universal_check.py` (exact over Z[q^±1]: in the basis −(⟨β⟩/⟨α⟩)^{1/2} x^α ε*_β, ⟨a⟩ = ∏_{k<l} q_kl^{a_k a_l}, the bracket is
 π_Q{ , } up to signs ±1), `exact_gauge0.py` + `signs.py` (exact on each of the 2105 strata: the signs are absorbed),
 `refined.py` (the same 2105 strata cover every Q), `cross.py` (the cross terms [u, e_γ] vanish).
@@ -93,8 +94,9 @@ not enter any proof.
 ## Independent review checks (`code_for_repo/`)
 
 `ingalls_nookala_checks.py` was written by ChatGPT as part of its review of a draft of the paper (30 pages, 29 December
-2026). It does not use the code of this repository: it recomputes the strata, the bracket, the sign systems and the
-family checks. It needs Python 3.10+ and SymPy 1.14.0.
+2026). It does not use the code of this repository and reads no files: it recomputes the strata, the printed circle
+formula, the composition from the diagonal and the homotopy, the sign systems, and the family and tangent space checks
+(Table 5). It needs Python 3.10+ and SymPy 1.14.0; `--bracket` and `--families` run one half.
 
 ## Conventions
 

@@ -20,3 +20,4 @@ T8 (0, -1, -1, 2) (1, -1, 1, -1): branch 1385 dim 2 N 1 HH2 8 extra live []: mix
   ('pair', 'unobstr', 'flat') 372
   ('pair', 'unobstr', 'notflat') 48
   ('self', 'unobstr', 'flat') 30
+pairs g != d on strata of dimension >= 2: {'obstructed': 45, 'unobstructed flat': 168, 'unobstructed not flat': 48}

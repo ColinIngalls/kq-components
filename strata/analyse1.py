@@ -58,3 +58,11 @@ for p in P:
         tot[(('self' if g == d else 'pair'), 'obstructed' if r > 0 else 'unobstr', 'flat' if flat else 'notflat')] += 1
 print("\n== all 465 pairs (incl. g = d) at the generic points of their generated strata (615 branch tests) ==")
 for k, v in sorted(tot.items(), key=str): print(" ", k, v)
+two = Counter()      # the same pairs g != d, restricted to strata of dimension >= 2 (Section 5.5)
+for p in P:
+    g, d = tuple(p['g']), tuple(p['d'])
+    for bi in p['branches']:
+        if g == d or B[bi-1]['dim'] < 2: continue
+        fl = FL.get((bi, g, d))
+        two['obstructed' if rk(bi, g, d) > 0 else 'unobstructed flat' if all(fl) else 'unobstructed not flat'] += 1
+print("pairs g != d on strata of dimension >= 2:", dict(sorted(two.items())))
