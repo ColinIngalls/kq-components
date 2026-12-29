@@ -6,6 +6,6 @@ authors:
     given-names: Colin
   - family-names: Nookala
     given-names: Ravali
-version: "1.0"
+version: "1.1"
 license: [MIT, CC-BY-4.0]
 repository-code: "https://github.com/ColinIngalls/kq-components"
