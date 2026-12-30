@@ -9,3 +9,12 @@ authors:
 version: "1.2.1"
 license: MIT
 repository-code: "https://github.com/ColinIngalls/kq-components"
+doi: "10.5281/zenodo.25782496"
+date-released: "2026-12-30"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25782496"
+    description: "Version DOI of v1.2.1"
+  - type: doi
+    value: "10.5281/zenodo.25782495"
+    description: "Concept DOI (all versions)"

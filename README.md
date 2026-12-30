@@ -163,4 +163,5 @@ them.
 ## License and citation
 
 Code: MIT (`LICENSE`).  Data and logs: CC BY 4.0 (`LICENSE-DATA`).  Citation: the paper above and this repository
-(`CITATION.cff`); a DOI will be added at release.
+(`CITATION.cff`), version 1.2.1, doi:[10.5281/zenodo.25782496](https://doi.org/10.5281/zenodo.25782496)
+(all versions: doi:[10.5281/zenodo.25782495](https://doi.org/10.5281/zenodo.25782495)).
