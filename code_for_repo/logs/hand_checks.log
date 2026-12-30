@@ -1,0 +1,29 @@
+7.5.1 F3-  h = (0, 1, -1, 0) fixes every weight, eigenspaces (2, 1, 1)         ok
+7.5.1 D1   h = (0, 1, -1, 1) fixes every weight, eigenspaces (2, 1, 1)         ok
+7.5.1 D2   h = (0, 1, 2, -2) fixes every weight, eigenspaces (1, 1, 1, 1)      ok
+7.5.1 D3   h = (0, 2, -1, 1) fixes every weight, eigenspaces (1, 1, 1, 1)      ok
+7.5.1 D6   h = (0, 2, -1, 1) fixes every weight, eigenspaces (1, 1, 1, 1)      ok
+7.5.1 D4   h = (0, 1, 1, 0) fixes every weight, eigenspaces (2, 2)             ok
+7.5.1 D5   h = (0, -2, -1, 1) fixes every weight, eigenspaces (1, 1, 1, 1)     ok
+7.5.1 D7   h = (0, 1, 0, 0) fixes every weight, eigenspaces (3, 1)             ok
+7.5.1 D8   h = (0, 0, -1, 1) fixes every weight, eigenspaces (2, 1, 1)         ok
+7.5.1 D8: R cap (U x U) = 0 for U = <x1,x2> (general member)                   ok
+7.5.1 F3-: R cap (U x U) != 0 for U = <x1,x4> (it contains x4x1 + x1x4)        ok
+7.5.1 D7, zeta = 1: sigma = u^-1 diag(zeta, zeta^-1, 1)                        ok
+7.5.1 D7, zeta = zeta: sigma = u^-1 diag(zeta, zeta^-1, 1)                     ok
+7.5.1 D7: x1 <-> x3 maps (u,v,t1,t2,t3) to (u,1/v,-t1/v,t3,t2), zeta -> zeta^-1 ok
+7.5.1 D7: x1 <-> x3 maps (u,v,t1,t2,t3) to (u,1/v,-t1/v,t3,t2), zeta^-1 -> zeta ok
+display after 7.3.3: {a, b} = 2(a2b1-a1b2)E124 + 2(a3b1-a1b3)E134 + (a2b3-a3b2)(E123-E234) ok
+7.4.4: the automorphisms are x -> l x, y -> l(y + l' x)                        ok
+7.4.4: [xy, x] = x^3                                                           ok
+7.4.4: [y^2, x] = 2x^2y + 2x^3                                                 ok
+7.4.4: x^2 y = (y - 2x) x^2                                                    ok
+7.4.4: F x = ln x F with F != 0 forces ln = 1 and F = c x^2                    ok
+7.4.4: F y = (NL)(y) F with F = x^2 gives l' + n' = -2                         ok
+7.4.4: substituting y = Y + x/eps gives Yx = lam xY + x^2                      ok
+7.4.4: L_eps(Y) = l(1 + eps l')Y + l l' x                                      ok
+7.4.4: N_eps(Y) = n_eps Y + (n_eps - n)/eps x                                  ok
+7.4.4: N_eps L_eps = diag(1, lam^-2)                                           ok
+7.4.4: (n_eps - n)/eps -> -n(2 + l') = n n'                                    ok
+7.4.5: w(yx) - (wy)x = a(nu - delta rho) z w^2                                 ok
+HANDCHECKS 28 of 28: ALL OK

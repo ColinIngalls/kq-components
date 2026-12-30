@@ -42,6 +42,7 @@ write to stderr or flush stdout, so `M2 --script foo.m2 > foo.log 2>&1` gives th
 | signs, with E_ij fixed | `strata/grimfix/`: `LO=1 HI=264 python3 signs.py` (per chunk) | 2 min |
 | review checks | `code_for_repo/`: `python3 ingalls_nookala_checks.py` (SymPy 1.14.0) | minutes |
 | Table 8 | `strata/`: `python3 table8.py` | seconds |
+| hand computations (Prop. 7.5.1, Lemmas 7.3.3–7.4.5) | `code_for_repo/`: `python3 hand_checks.py` (SymPy 1.14.0) | seconds |
 | Table 8, Lemma 7.4.5 | `code_for_repo/`: `python3 Codim4_checks.py` (SymPy 1.14.0; do not use `-O`) | seconds |
 | tangent cone, third order | `code_for_repo/`: `python3 cone.py`, `python3 order3.py` | seconds |
 | D₄ cosets | `strata/d4cosets/`: `python3 d4_perm.py` | seconds |

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Fast exact checks (Python 3 + Macaulay2, no Magma; two checks also need SymPy 1.14), a few minutes in total.  Run from the top directory.
+# Fast exact checks (Python 3 + Macaulay2, no Magma; three checks also need SymPy 1.14), a few minutes in total.  Run from the top directory.
 # Each check prints PASS or FAIL; the script exits non-zero if any check fails.
 # Some scripts rewrite their output files (M2 versions format rationals differently), so everything runs in a
 # temporary copy of the repository and the checkout is left untouched.
@@ -53,11 +53,15 @@ check "App. B: tangent cone quadrics from the rank condition = ideal K (mod p, 1
   bash -c "cd code_for_repo && python3 cone.py | awk '{n=\$(NF-4)+0; split(\$0,a,\"computed: \"); if (a[2]==\"(\" n \", \" n \")\") g++; else b++} END{print g+0, b+0}'"
 check "App. B: on B' the pair lifts to order 2, not 3; lifts when alpha + beta = 0 (mod p)" "^2$" \
   bash -c "cd code_for_repo && python3 order3.py | grep -Ec '^P, q12=1 g\+h obstructed at order 3$|^P with B=-A, g\+h: lifts to order 3$'"
+check "§5.5: 585 cases: 165 obstructed, 372 flat, 48 not flat = 24 (D6) + 12 (D8) + 12 (B')" "^3$" \
+  bash -c "cd strata && python3 analyse1.py | grep -Ec \"^cases .*: 585$|^SPLIT48 .*'D6': 24, 'D8': 12}$|^pairs g != d .*'obstructed': 45, 'unobstructed flat': 168, 'unobstructed not flat': 48}$\""
 if python3 -c 'import sympy, sys; sys.exit(sympy.__version__ != "1.14.0")' 2>/dev/null; then
   check "Table 5: tangent space, orbit and parameter derivatives of every family (review script, exact)" \
     "All selected checks passed" bash -c "cd code_for_repo && python3 ingalls_nookala_checks.py --families"
   check "Table 8 / Lemma 7.4.5: 244 rank-four sets, 162 cosets, cubic overlaps (independent script, exact)" \
     "Cubic overlap identities verified" bash -c "cd code_for_repo && python3 Codim4_checks.py"
-else echo "SKIP     Table 5 and Codim4_checks (code_for_repo): need SymPy 1.14.0"; fi
+  check "Prop 7.5.1, Lemmas 7.3.3, 7.4.4, 7.4.5: computations done by hand in the paper (exact)" \
+    "^HANDCHECKS 28 of 28: ALL OK$" bash -c "cd code_for_repo && python3 hand_checks.py"
+else echo "SKIP     Table 5, Codim4_checks and hand_checks (code_for_repo): need SymPy 1.14.0"; fi
 echo "$((n-fails)) of $n checks pass"
 exit $fails

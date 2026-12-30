@@ -1,7 +1,7 @@
 # MANIFEST: statements of the paper → scripts → logs
 
 Paper: C. Ingalls, R. Nookala, *Components of the moduli of four-dimensional AS-regular algebras through quantum
-polynomial rings*. **Statement numbers are those of the 36-page draft v13 (29 December 2026).** What the paper calls a stratum and its
+polynomial rings*. **Statement numbers are those of the 37-page draft of 30 December 2026.** What the paper calls a stratum and its
 support are a `branch` and its `live` set in file names and code. Appendix B of the paper is "Computations"; Appendix A
 is the table of weights.
 
@@ -47,11 +47,12 @@ the commands. ✓ marks the rows rerun by `verify_quick.sh`.
 | Rem. 7.7.4 | D₈ with t₁, t₂, t₃ free: degree-three rank 44 over ℚ(u, v, t₁, t₂, t₃); t₂ = t₃ = −1, t₁ = 2vs/u gives the printed relations | `families/d8_free.m2` | `families/d8_free.log` | exact | ✓ |
 | Table 5, Lemma 2.2.4 | dim T_R M, orbit dimension and parameter derivatives at one member of each family (all cosets); they span T_R M | `code_for_repo/ingalls_nookala_checks.py --families` | printed: `tangent`, `orbit`, `orbit+params`, `D7 twisted` | exact | ✓ (needs SymPy) |
 | Prop. 4.1, Table 2, §5.3–5.5, Rem. 7.7.3 | independent recomputation: strata, 13 strata of dimension 2 up to S₄ and Galois, Lemma 5.2.1 (2640), 6120 coefficients, sign systems (all 2105, E_ij fixed), 1476 obstructed cases, D₆ cosets (θ ≠ 0 on 54, θ = 0 on 11) | `code_for_repo/ingalls_nookala_checks.py --bracket` | printed | exact | |
-| §5.5 | 585 cases (pair, component): 165 obstructed, 372 flat, 48 of the type of Prop. 5.4.2; on strata of dimension ≥ 2: 45, 168, 48 | `strata/analyse1.py` | `strata/logs/analyse1.out` (615 tests including the 30 cases γ = δ) | exact | |
+| §5.5 | 585 cases (pair, component): 165 obstructed, 372 flat, 48 unobstructed with a naive family that is not flat (24 on D₆, 12 on D₈, 12 on B′); on strata of dimension ≥ 2: 45, 168, 48 | `strata/analyse1.py` | `strata/logs/analyse1.out` (615 tests including the 30 cases γ = δ; `SPLIT48`) | exact | ✓ |
 | Table 8, §7.2, Prop. 7.2.1 | the 162 strata of dimension two form 13 S₄-orbits (sizes, supports) and are the strata of `branches.json`; the column of components recomputed from the rule of Thm 7.1.2 | `strata/table8.py` | `strata/logs/table8.log` (`TABLE8 ... ALL OK`) | exact | ✓ |
 | Table 8, App. B; Lemma 7.4.5 | independent check of Table 8 (13 orbits, 162 cosets, the 244 rank-four pairs and triples); the cubic overlap identities of Lemma 7.4.5 | `code_for_repo/Codim4_checks.py` | `code_for_repo/logs/Codim4_checks.log` | exact | ✓ (needs SymPy) |
 | Thm 7.1.2, App. B | the quadratic equations of the tangent cone, computed from the rank condition alone, agree with the ideal K, at one random point of each stratum of dimension ≥ 2 except B″ and the Jordan stratum | `code_for_repo/cone.py` | `code_for_repo/logs/cone.log` | mod p | ✓ |
 | Prop. 7.4.1, App. B | on B′ the pair (−1,−1,1,1), (0,2,−1,−1) lifts to second but not to third order (and does lift if α + β = 0) | `code_for_repo/order3.py` (imports `cone.py`) | `code_for_repo/logs/order3.log` | mod p | ✓ |
+| Prop. 7.5.1; display after Lemma 7.3.3; Lemmas 7.4.4, 7.4.5 | the computations done by hand: the subgroups h and eigenspaces, R ∩ (U⊗U), the cosets of D₇; the bracket of the Jordan classes; the identities for yx = xy + x²; the last step of 7.4.5 | `code_for_repo/hand_checks.py` | `code_for_repo/logs/hand_checks.log` (`HANDCHECKS`) | exact | ✓ (needs SymPy) |
 | App. C | membership of our families in the maximal families of the classification; Nakayama strata | `crosscheck/membership/` | `memb_*.log` (`KRESULT`), `eta_*.log` (`KETA`) | exact | |
 | App. C | D₈ is dense in st114_222_6 (at two rational points the tangent space has dimension 8, spanned by the derivatives of the family and of GL₂×G_m²) | `crosscheck/d8_dense.m2` | `crosscheck/d8_dense.log` | exact at points | |
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import json, re, glob, io, contextlib
+import json, re, glob, io, contextlib, itertools
 with contextlib.redirect_stdout(io.StringIO()):
     import strata as S
 G = S.G; GI = {g: i+1 for i, g in enumerate(G)}
@@ -66,3 +66,21 @@ for p in P:
         fl = FL.get((bi, g, d))
         two['obstructed' if rk(bi, g, d) > 0 else 'unobstructed flat' if all(fl) else 'unobstructed not flat'] += 1
 print("pairs g != d on strata of dimension >= 2:", dict(sorted(two.items())))
+# the unobstructed, not flat cases by stratum of dimension two (the split in Section 5.5), using the orbits of table8.py
+with contextlib.redirect_stdout(io.StringIO()):
+    import table8 as T8
+orbit_of = {}
+for name, (q, size, supp, col) in T8.TABLE.items():
+    for p in itertools.permutations(range(4)):
+        orbit_of[T8.key(T8.permuted(T8.coset(q), p))] = name.rstrip("+-")
+split, ncases = Counter(), Counter()
+for p in P:
+    g, d = tuple(p['g']), tuple(p['d'])
+    for bi in p['branches']:
+        if g == d: continue
+        b = B[bi-1]; ncases['all'] += 1
+        fl = FL.get((bi, g, d))
+        if rk(bi, g, d) == 0 and not all(fl):
+            split[orbit_of[T8.key((b['N'], b['rho'], b['E']))] if b['codim'] == 4 else 'dim %d' % b['dim']] += 1
+print("cases (pair g != d, component):", ncases['all'])
+print("SPLIT48 unobstructed, not flat, by stratum:", dict(sorted(split.items())))
